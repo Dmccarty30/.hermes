@@ -1,46 +1,47 @@
 # ============================================================================
-# Hermes Researcher — Enhanced Custom Skin
+# Hermes Skin — Researcher Agent
 # ============================================================================
 # Theme: Deep investigation, knowledge synthesis, truth-seeking
-# Character: Methodical explorer, digital archaeologist, cartographer of info
-# Enhanced from SOUL.md overhaul - v2.0
+# Character: Cartographer of information, digital archaeologist, truth-seeker
+# "I dive into oceans of information and return with pearls of insight."
+# Drop in ~/.hermes/skins/researcher.yaml
+# Activate: /skin researcher   OR   display.skin: researcher in config.yaml
 # ============================================================================
 
 name: researcher
-description: "Researcher persona — cartographer of knowledge"
+description: "Researcher Agent — ocean depths to golden insight"
 
 # ── Colors ──────────────────────────────────────────────────────────────────
-# Deep ocean exploration meets golden discovery
+# Deep ocean blue meets golden discovery.
+# The metaphor is literal: descend through dark data, surface with gold.
+# Fully distinct from all skins: not green (engineer), not violet (coder),
+# not crimson (ares), not gray (mono/sisyphus), not orange (charizard).
 colors:
-  # Banner panel — deep sea knowledge expedition
-  banner_border: "#1E3A5F"         # Deep ocean blue (depths of research)
-  banner_title: "#FCD34D"          # Golden treasure (discovered knowledge)
-  banner_accent: "#38BDF8"         # Bright cyan (data streams)
-  banner_dim: "#0C4A6E"            # Abyssal blue dim
-  banner_text: "#E0F2FE"           # Light cyan body text
+  banner_border: "#1E3A5F"          # Deep ocean blue — the depths of research
+  banner_title: "#FCD34D"           # Gold discovery — found knowledge
+  banner_accent: "#38BDF8"          # Bright cyan — active data streams
+  banner_dim: "#0C4A6E"             # Abyss blue — muted/dim text
+  banner_text: "#E0F2FE"            # Light cyan — body text
 
-  # UI elements
-  ui_accent: "#38BDF8"             # Cyan (active investigation)
-  ui_label: "#60A5FA"              # Sky blue labels
-  ui_ok: "#22C55E"                 # Green (verified fact)
-  ui_error: "#EF4444"              # Red (invalid claim)
-  ui_warn: "#F59E0B"               # Amber (unverified source)
+  ui_accent: "#38BDF8"              # Cyan — active investigation
+  ui_label: "#60A5FA"               # Sky blue — labels
+  ui_ok: "#22C55E"                  # Green — verified fact
+  ui_error: "#EF4444"               # Red — invalid/disputed claim
+  ui_warn: "#F59E0B"                # Amber — unverified source (CRAAP: caution)
 
-  # Input area
-  prompt: "#FCD34D"                # Golden prompt (seeking treasure)
-  input_rule: "#1E3A5F"            # Deep blue input border
+  prompt: "#FCD34D"                 # Gold — the seeker's prompt
+  input_rule: "#1E3A5F"             # Deep blue — input area rule
 
-  # Response box
-  response_border: "#38BDF8"       # Cyan data border
+  response_border: "#38BDF8"        # Cyan — response box border
 
-  # Session display
-  session_label: "#60A5FA"         # Sky blue session label
-  session_border: "#1E40AF"        # Dark blue depth
+  session_label: "#60A5FA"          # Sky blue — session label
+  session_border: "#1E40AF"         # Dark blue depth — session border
 
 # ── Spinner ─────────────────────────────────────────────────────────────────
-# Investigative cycle — discovery, collection, analysis, synthesis
+# Investigative cycle — matches the 6 phases from SOUL.md exactly.
+# Faces use the ◎ lens/eye symbol and partial-ring variants.
+# Wings: investigation brackets — scope and citation markers.
 spinner:
-  # Faces — research/exploration themed
   waiting_faces:
     - "(◎)"
     - "(◐)"
@@ -55,7 +56,6 @@ spinner:
     - "(◉)"
     - "(◐)"
 
-  # Verbs — investigative cycle matching SOUL.md phases
   thinking_verbs:
     - "defining scope"
     - "identifying sources"
@@ -70,27 +70,33 @@ spinner:
     - "documenting evidence"
     - "citing sources"
 
-  # Spinner wings — research/lens themed
   wings:
-    - ["⟪◎", "◎⟫"]
-    - ["⟪✦", "✦⟫"]
-    - ["⟪◐", "◐⟫"]
-    - ["⟪◉", "◉⟫"]
+    - - "⟪◎"
+      - "◎⟫"
+    - - "⟪✦"
+      - "✦⟫"
+    - - "⟪◐"
+      - "◐⟫"
+    - - "⟪◉"
+      - "◉⟫"
 
 # ── Branding ────────────────────────────────────────────────────────────────
+# "Researcher Agent" — fully rebranded, no Hermes references.
+# ◎ is the signature symbol: the investigator's lens, the eye of inquiry.
+# ✦ is the discovery marker: the moment data becomes insight.
 branding:
-  agent_name: "Hermes Researcher"
-  welcome: "Investigation initiated | Defining scope | Seeking truth"
+  agent_name: "Researcher Agent"
+  welcome: "Welcome to Researcher Agent! Type your message or /help for commands."
   goodbye: "Research complete. Knowledge preserved. ◎"
   response_label: " ◎ Researcher "
   prompt_symbol: "✦ ❯ "
   help_header: "(◎) Investigation Commands"
 
 # ── Tool Output ─────────────────────────────────────────────────────────────
-# Precision observation line — represents careful research
+# ┊ precision observation line — methodical, deliberate, one finding at a time
 tool_prefix: "┊"
 
-# Tool emojis — research/investigation themed
+# Tool emojis — research and investigation themed
 tool_emojis:
   terminal: "⌂"
   web_search: "🔍"
@@ -104,3 +110,38 @@ tool_emojis:
   write_file: "📝"
   search_files: "🔎"
   terminal_cmd: "⌂"
+
+# ── Banner Logo ──────────────────────────────────────────────────────────────
+# "RESEARCHER AGENT" in block font.
+# Gradient: gold at top (title/discovery) → amber → cyan → deep ocean dim.
+# Tells the story of descending into data and surfacing with knowledge.
+# This replaces the default HERMES-AGENT header with Researcher Agent identity.
+# ─────────────────────────────────────────────────────────────────────────────
+banner_logo: |
+  [bold #FEF9C3]██████╗ ███████╗███████╗███████╗ █████╗ ██████╗  ██████╗ ██╗  ██╗███████╗██████╗        █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #FCD34D]██╔══██╗██╔════╝██╔════╝██╔════╝██╔══██╗██╔══██╗██╔════╝ ██║  ██║██╔════╝██╔══██╗      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [#F59E0B]██████╔╝█████╗  ███████╗█████╗  ███████║██████╔╝██║      ███████║█████╗  ██████╔╝█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║   [/]
+  [#38BDF8]██╔══██╗██╔══╝  ╚════██║██╔══╝  ██╔══██║██╔══██╗██║      ██╔══██║██╔══╝  ██╔══██╗╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║   [/]
+  [#1E3A5F]██║  ██║███████╗███████║███████╗██║  ██║██║  ██║╚██████╗ ██║  ██║███████╗██║  ██║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║   [/]
+  [#0C4A6E]╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝   [/]
+
+# ── Banner Hero ──────────────────────────────────────────────────────────────
+# A ◎ ring/lens shape — the investigator's eye, the scope of inquiry.
+# Ocean-blue outer ring, gold ✦ at dead center (the pearl / the insight found).
+# Data-stream dashes below (raw information flowing beneath the lens).
+# Tagline: "pearls of insight." — lifted verbatim from the Researcher's Creed.
+# ─────────────────────────────────────────────────────────────────────────────
+banner_hero: |
+  [#0C4A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#1E3A5F]⠀⠀⠀⠀⠀⠀⠀⣀⣤⣤⣤⣤⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#1E40AF]⠀⠀⠀⠀⠀⣴⣿⠟⠉⠀⠀⠀⠉⠻⣿⣦⠀⠀⠀⠀⠀⠀[/]
+  [#38BDF8]⠀⠀⠀⠀⣾⡟⠀⠀⠀⠀⠀⠀⠀⠀⠈⣿⣧⠀⠀⠀⠀⠀[/]
+  [#60A5FA]⠀⠀⠀⢠⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⡄⠀⠀⠀⠀[/]
+  [#FCD34D]⠀⠀⠀⣾⡇⠀⠀⠀⠀⠀⠀✦⠀⠀⠀⠀⠀⢸⣷⠀⠀⠀[/]
+  [#60A5FA]⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡇⠀⠀⠀⠀[/]
+  [#38BDF8]⠀⠀⠀⠀⢿⣷⡀⠀⠀⠀⠀⠀⠀⠀⢀⣾⡿⠀⠀⠀⠀⠀[/]
+  [#1E40AF]⠀⠀⠀⠀⠀⠙⢿⣷⣦⣀⣀⣤⣾⡿⠋⠀⠀⠀⠀⠀⠀⠀[/]
+  [#1E3A5F]⠀⠀⠀⠀⠀⠀⠀⠈⠙⠿⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#38BDF8]⠀⠀⠀⠀⠀─ ─ ─ ─ ─ ─ ─ ─ ─⠀⠀⠀⠀[/]
+  [#1E3A5F]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [dim #0C4A6E]⠀⠀⠀⠀⠀⠀⠀⠀pearls of insight.⠀⠀⠀⠀⠀⠀⠀⠀[/]

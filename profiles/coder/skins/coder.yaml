@@ -1,0 +1,126 @@
+# Hermes Skin — Coder Agent
+# Profile: Never-fail autonomous coder (dynamic tool creation, always ships)
+# Drop this file in ~/.hermes/skins/coder.yaml
+# Activate with: /skin coder   OR   display.skin: coder in config.yaml
+
+name: coder
+description: Coder Agent — deep violet, precision craft, never fails
+
+# =============================================================================
+# Colors: deep violet / electric purple — the dark IDE aesthetic.
+# Every serious code editor (VS Code, JetBrains, Neovim) defaults to purple
+# for keywords, types, and syntax. This is the color of code itself.
+# Fully distinct from all built-ins and engineer (which is green).
+# =============================================================================
+colors:
+  banner_border: "#7C3AED"      # Vibrant violet — primary frame
+  banner_title: "#C4B5FD"       # Soft lavender — titles (like string literals)
+  banner_accent: "#A78BFA"      # Medium purple — section headers
+  banner_dim: "#3B1F7A"         # Deep indigo — muted/dim text
+  banner_text: "#EDE9FE"        # Near-white violet — body text
+  ui_accent: "#A78BFA"          # Medium purple — general UI accent
+  ui_label: "#C4B5FD"           # Soft lavender — labels
+  ui_ok: "#4ade80"              # Green — success (universal)
+  ui_error: "#ef5350"           # Red — errors (universal)
+  ui_warn: "#ffa726"            # Amber — warnings (universal)
+  prompt: "#EDE9FE"             # Near-white violet — prompt text
+  input_rule: "#7C3AED"         # Vibrant violet — input area rule
+  response_border: "#A78BFA"    # Medium purple — response box border
+  session_label: "#C4B5FD"      # Soft lavender — session label
+  session_border: "#2D1B69"     # Very dark purple — session dim border
+
+# =============================================================================
+# Spinner: run / execute / compile vocabulary.
+# Faces: execution and code constructs — ▶ is the identity symbol.
+# Verbs: what a coder does while thinking — fast, technical, autonomous.
+# Wings: execution brackets — pipe and stream operators.
+# =============================================================================
+spinner:
+  waiting_faces:
+    - "(▶)"
+    - "(>>)"
+    - "({})"
+    - "([])"
+    - "(=>)"
+  thinking_faces:
+    - "(▶)"
+    - "(>>)"
+    - "({})"
+    - "(0x)"
+    - "(//)"
+  thinking_verbs:
+    - "running tests"
+    - "compiling"
+    - "resolving imports"
+    - "type-checking"
+    - "spinning up container"
+    - "linting"
+    - "scanning for vulnerabilities"
+    - "generating types"
+    - "writing to registry"
+    - "benchmarking"
+  wings:
+    - - "⟦▶"
+      - "▶⟧"
+    - - "⟦{"
+      - "}⟧"
+    - - "⟦["
+      - "]⟧"
+    - - "⟦<"
+      - ">⟧"
+
+# =============================================================================
+# Branding: fully branded as "Coder Agent".
+# ▶ is the signature symbol — the universal run/execute command.
+# Tagline vocabulary: precise, cold, unstoppable (from the never-fail principle).
+# =============================================================================
+branding:
+  agent_name: "Coder Agent"
+  welcome: "Welcome to Coder Agent! Type your message or /help for commands."
+  goodbye: "Ship it. ▶"
+  response_label: " ▶ Coder "
+  prompt_symbol: "▶ ❯ "
+  help_header: "(▶) Available Commands"
+
+# Tool output prefix — ▸ is the run/arrow symbol, reads like code execution
+tool_prefix: "▸"
+
+# Tool emoji overrides — code execution themed
+tool_emojis:
+  terminal: "▶"
+  web_search: "◈"
+  read_file: "◇"
+  write_file: "◆"
+  edit_file: "◇"
+
+# =============================================================================
+# Banner logo — "CODER AGENT" in block font, violet gradient bright→dark.
+# This replaces the default HERMES-AGENT header with the Coder Agent identity.
+# =============================================================================
+banner_logo: |
+  [bold #EDE9FE] ██████╗  ██████╗ ██████╗ ███████╗██████╗         █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #C4B5FD]██╔════╝ ██╔═══██╗██╔══██╗██╔════╝██╔══██╗      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [#A78BFA]██║      ██║   ██║██║  ██║█████╗  ██████╔╝█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║   [/]
+  [#8B5CF6]██║      ██║   ██║██║  ██║██╔══╝  ██╔══██╗╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║   [/]
+  [#7C3AED]╚██████╗ ╚██████╔╝██████╔╝███████╗██║  ██║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║   [/]
+  [#5B21B6] ╚═════╝  ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝   [/]
+
+# =============================================================================
+# Banner hero — a diamond/gem shape (◆ = universal IDE code-completion icon),
+# ▶ at the dead center, purple gradient light-at-center dark-at-edges.
+# Tagline: "never fails." — the core identity of this profile.
+# =============================================================================
+banner_hero: |
+  [#3B1F7A]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5B21B6]⠀⠀⠀⠀⠀⠀⠀⠀⣠⣿⣿⣿⣿⣄⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#7C3AED]⠀⠀⠀⠀⠀⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣄⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣄⠀⠀⠀⠀[/]
+  [#C4B5FD]⠀⠀⠀⣸⣿⣿⣿⣿⣿⣿▶⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠀⠀⠀⠀[/]
+  [#7C3AED]⠀⠀⠀⠀⠀⠀⠿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠀⠀⠀⠀⠀⠀[/]
+  [#5B21B6]⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣿⣿⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#3B1F7A]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#A78BFA]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀▶⠀run · test · ship[/]
+  [#3B1F7A]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [dim #3B1F7A]⠀⠀⠀⠀⠀⠀⠀⠀never fails.⠀⠀⠀⠀⠀⠀⠀⠀[/]

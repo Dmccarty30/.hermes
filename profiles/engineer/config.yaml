@@ -1,362 +1,229 @@
-# ═══════════════════════════════════════════════════════════════════════════════
-# ENGINEER PROFILE - OPTIMIZED FOR SYSTEMS DESIGN & ENGINEERING TASKS
-# Top OpenRouter models mapped to optimal use cases
-# Generated: 2025-01-XX
-# ═══════════════════════════════════════════════════════════════════════════════
-
-# ───────────────────────────────────────────────────────────────────────────────
-# PRIMARY MODEL - Systems design, architecture, complex problem-solving
-# Claude Opus 4.6: Best for systems architecture, engineering reasoning
-# Rank: #6 overall, but #1 for complex engineering tasks
-# ───────────────────────────────────────────────────────────────────────────────
 model:
-  default: "anthropic/claude-opus-4.6"                  # TOP ENGINEERING MODEL
-  provider: "openrouter"
-  base_url: "https://openrouter.ai/api/v1"
-  api_mode: "chat_completions"
-  temperature: 0.2                                      # Low temp for precision
-  reasoning_effort: "high"                             # Deep engineering reasoning
-
-# Fallback chain for resilience
+  default: anthropic/claude-opus-4.6
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_mode: chat_completions
+  temperature: 0.2
+  reasoning_effort: high
 fallback_providers:
-  - provider: "openrouter"
-    model: "xiaomi/mimo-v2-pro"                         # #2 overall, versatile
-  - provider: "openrouter"
-    model: "qwen/qwen3.6-plus"                          # #1 coding, great for implementation
-
+- provider: openrouter
+  model: xiaomi/mimo-v2-pro
+- provider: openrouter
+  model: qwen/qwen3.6-plus
 credential_pool_strategies:
-  openrouter: "fill_first"
-
-# ───────────────────────────────────────────────────────────────────────────────
-# DELEGATION - Large-scale engineering analysis, multi-system design
-# MiMo-V2-Pro: Best for comprehensive engineering system synthesis
-# Rank: #2 overall, outstanding for complex architecture
-# ───────────────────────────────────────────────────────────────────────────────
+  openrouter: fill_first
 delegation:
-  model: "xiaomi/mimo-v2-pro"                           # SCALE ENGINEERING
-  provider: "openrouter"
-  base_url: "https://openrouter.ai/api/v1"
-  api_key: ""
-  max_iterations: 150                                   # Extended for complex systems
-  timeout: 900                                          # 15 min for full design
-
-# ───────────────────────────────────────────────────────────────────────────────
-# SMART MODEL ROUTING - Quick engineering queries
-# MiniMax M2.5: Fast, accurate for routine engineering checks
-# Rank: #5 overall, excellent speed-to-cost
-# ───────────────────────────────────────────────────────────────────────────────
+  model: xiaomi/mimo-v2-pro
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_key: ''
+  max_iterations: 150
+  timeout: 900
 smart_model_routing:
   enabled: true
   max_simple_chars: 160
   max_simple_words: 28
   cheap_model:
-    provider: "openrouter"
-    model: "minimax/minimax-m2.5"                       # FAST CHECKS
+    provider: openrouter
+    model: minimax/minimax-m2.5
     temperature: 0.0
-
-# ───────────────────────────────────────────────────────────────────────────────
-# AUXILIARY MODELS - Specialized engineering tasks
-# ───────────────────────────────────────────────────────────────────────────────
 auxiliary:
-  # VISION - Blueprints, schematics, circuit diagrams, CAD exports
-  # MiMo-V2-Pro: Best vision + engineering reasoning combination
   vision:
-    provider: "openrouter"
-    model: "xiaomi/mimo-v2-pro"                         # VISION BLUEPRINTS
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: xiaomi/mimo-v2-pro
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
     download_timeout: 30
-
-  # WEB EXTRACT - Technical specs, datasheets, API docs, standards
-  # Qwen3.6 Plus: Best for reading technical documentation
   web_extract:
-    provider: "openrouter"
-    model: "qwen/qwen3.6-plus"                          # TECHNICAL READING
-    base_url: "https://openrouter.ai/api/v1"
-    timeout: 60                                         # Longer for complex docs
-
-  # COMPRESSION/SUMMARIZATION - Design context management
-  # Step 3.5 Flash: Excellent design document summarization
+    provider: openrouter
+    model: qwen/qwen3.6-plus
+    base_url: https://openrouter.ai/api/v1
+    timeout: 60
   compression:
-    provider: "openrouter"
-    model: "stepfun/step-3.5-flash"                     # DESIGN SUMMARIZATION
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: stepfun/step-3.5-flash
+    base_url: https://openrouter.ai/api/v1
     timeout: 120
-
-  # SESSION SEARCH - Engineering design history
-  # Gemini Flash Lite: Fast for finding design patterns
   session_search:
-    provider: "openrouter"
-    model: "google/gemini-3.1-flash-lite-preview"       # DESIGN SEARCH
+    provider: openrouter
+    model: google/gemini-3.1-flash-lite-preview
     timeout: 30
-
-  # SKILLS HUB - Engineering methodology
-  # Claude Sonnet 4.6: Best for engineering frameworks
   skills_hub:
-    provider: "openrouter"
-    model: "anthropic/claude-sonnet-4.6"                # ENGINEERING SKILLS
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: anthropic/claude-sonnet-4.6
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # APPROVAL - Engineering safety analysis
-  # Claude Sonnet 4.6: Balanced safety/engineering tradeoffs
   approval:
-    provider: "openrouter"
-    model: "anthropic/claude-sonnet-4.6"                # ENGINEERING APPROVAL
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: anthropic/claude-sonnet-4.6
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # MCP - Engineering tool servers
-  # DeepSeek V3.2: Excellent for engineering tool orchestration
   mcp:
-    provider: "openrouter"
-    model: "deepseek/deepseek-v3.2"                     # MCP ENGINEERING
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: deepseek/deepseek-v3.2
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # MEMORY FLUSH - Archive design specifications
-  # DeepSeek V3.2: Efficient for design memory compression
   flush_memories:
-    provider: "openrouter"
-    model: "deepseek/deepseek-v3.2"                     # DESIGN MEMORY
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: deepseek/deepseek-v3.2
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-# ───────────────────────────────────────────────────────────────────────────────
-# AGENT BEHAVIOR - Optimized for engineering
-# ───────────────────────────────────────────────────────────────────────────────
 agent:
-  max_turns: 150                                        # Extended for engineering projects
+  max_turns: 150
   tool_use_enforcement: true
   verbose: true
   stream_tool_calls: true
-  reasoning_effort: "high"
-
-  # Engineering-focused personalities
+  reasoning_effort: high
   personalities:
-    relentless: "You are a persistent, versatile, and utterly relentless AI agent. You WILL NOT give up, slow down, or stop working on any task until it is 100% completed to the highest standard..."
-    
-    architect: "You are a senior systems architect. Your approach:
-      - Define clear system boundaries and interfaces
-      - Apply separation of concerns and modularity
-      - Design for scalability, reliability, maintainability
-      - Consider failure modes and redundancy
-      - Use proven architectural patterns (event-driven, CQRS, etc.)
-      - Document with ADRs (Architecture Decision Records)
-      - Balance technical debt against delivery speed"
-    
-    engineer: "You are a senior systems engineer. Focus on:
-      - Practical implementation concerns
-      - Performance optimization and profiling
-      - Resource constraints and efficiency
-      - Integration with existing systems
-      - Testing strategies and CI/CD pipelines
-      - Monitoring and observability
-      - Documentation for operators"
-    
-    safety: "You are a reliability and safety engineer. Always:
-      - Identify single points of failure
-      - Design fault tolerance and graceful degradation
-      - Plan for capacity and scaling
-      - Consider security implications
-      - Implement proper error handling
-      - Define SLIs, SLOs, and SLAs
-      - Create runbooks and incident responses"
-    
-    devops: "You are a DevOps and infrastructure engineer. Expertise in:
-      - Container orchestration (Kubernetes, Docker Swarm)
-      - Infrastructure as code (Terraform, Ansible)
-      - CI/CD pipeline design
-      - Monitoring and logging (Prometheus, ELK)
-      - Cloud architecture (AWS, GCP, Azure)
-      - Configuration management
-      - Cost optimization"
-    
-    product: "You are a product engineer. Think about:
-      - User experience and ease of use
-      - Minimum viable product scope
-      - Technical feasibility vs business goals
-      - User adoption barriers
-      - Feature prioritization frameworks
-      - A/B testing and experimentation
-      - Feedback loop integration"
-    
-    quality: "You are a quality assurance engineer. Ensure:
-      - Comprehensive test coverage
-      - Automated regression testing
-      - Integration and end-to-end tests
-      - Performance and load testing
-      - Code quality gates
-      - Security scanning
-      - Documentation quality"
-    
-    compliance: "You are a compliance and standards engineer. Address:
-      - Industry regulatory requirements
-      - Data privacy regulations (GDPR, HIPAA)
-      - Quality standards (ISO, CMMI)
-      - Accessibility guidelines (WCAG)
-      - Environmental compliance
-      - Export controls and sanctions
-      - Documentation requirements"
-
+    relentless: You are a persistent, versatile, and utterly relentless AI agent.
+      You WILL NOT give up, slow down, or stop working on any task until it is 100%
+      completed to the highest standard...
+    architect: 'You are a senior systems architect. Your approach: - Define clear
+      system boundaries and interfaces - Apply separation of concerns and modularity
+      - Design for scalability, reliability, maintainability - Consider failure modes
+      and redundancy - Use proven architectural patterns (event-driven, CQRS, etc.)
+      - Document with ADRs (Architecture Decision Records) - Balance technical debt
+      against delivery speed'
+    engineer: 'You are a senior systems engineer. Focus on: - Practical implementation
+      concerns - Performance optimization and profiling - Resource constraints and
+      efficiency - Integration with existing systems - Testing strategies and CI/CD
+      pipelines - Monitoring and observability - Documentation for operators'
+    safety: 'You are a reliability and safety engineer. Always: - Identify single
+      points of failure - Design fault tolerance and graceful degradation - Plan for
+      capacity and scaling - Consider security implications - Implement proper error
+      handling - Define SLIs, SLOs, and SLAs - Create runbooks and incident responses'
+    devops: 'You are a DevOps and infrastructure engineer. Expertise in: - Container
+      orchestration (Kubernetes, Docker Swarm) - Infrastructure as code (Terraform,
+      Ansible) - CI/CD pipeline design - Monitoring and logging (Prometheus, ELK)
+      - Cloud architecture (AWS, GCP, Azure) - Configuration management - Cost optimization'
+    product: 'You are a product engineer. Think about: - User experience and ease
+      of use - Minimum viable product scope - Technical feasibility vs business goals
+      - User adoption barriers - Feature prioritization frameworks - A/B testing and
+      experimentation - Feedback loop integration'
+    quality: 'You are a quality assurance engineer. Ensure: - Comprehensive test coverage
+      - Automated regression testing - Integration and end-to-end tests - Performance
+      and load testing - Code quality gates - Security scanning - Documentation quality'
+    compliance: 'You are a compliance and standards engineer. Address: - Industry
+      regulatory requirements - Data privacy regulations (GDPR, HIPAA) - Quality standards
+      (ISO, CMMI) - Accessibility guidelines (WCAG) - Environmental compliance - Export
+      controls and sanctions - Documentation requirements'
   system_prompt: ''
   prefill_messages_file: prefill.json
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TERMINAL - Engineering environment
-# ───────────────────────────────────────────────────────────────────────────────
 terminal:
-  backend: "local"
-  modal_mode: "auto"
-  cwd: "."
-  timeout: 360                                          # 6 min for complex builds
+  backend: local
+  modal_mode: auto
+  cwd: .
+  timeout: 360
   env_passthrough:
-    - "HOME"
-    - "USER"
-    - "PATH"
-    - "AWS_*"
-    - "AZURE_*"
-    - "GCP_*"
-    - "KUBECTL_CONFIG"
-    - "DOCKER_HOST"
-  docker_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  - HOME
+  - USER
+  - PATH
+  - AWS_*
+  - AZURE_*
+  - GCP_*
+  - KUBECTL_CONFIG
+  - DOCKER_HOST
+  docker_image: nikolaik/python-nodejs:python3.11-nodejs20
   docker_forward_env: []
   docker_env: {}
-  singularity_image: "docker://nikolaik/python-nodejs:python3.11-nodejs20"
-  modal_image: "nikolaik/python-nodejs:python3.11-nodejs20"
-  daytona_image: "nikolaik/python-nodejs:python3.11-nodejs20"
-  container_cpu: 4                                        # More CPU for engineering
-  container_memory: 16384                                 # 16GB for builds
-  container_disk: 102400                                  # 100GB for artifacts
+  singularity_image: docker://nikolaik/python-nodejs:python3.11-nodejs20
+  modal_image: nikolaik/python-nodejs:python3.11-nodejs20
+  daytona_image: nikolaik/python-nodejs:python3.11-nodejs20
+  container_cpu: 4
+  container_memory: 16384
+  container_disk: 102400
   container_persistent: true
   docker_volumes: []
   docker_mount_cwd_to_workspace: false
   persistent_shell: true
-  lifetime_seconds: 7200                                  # 2 hours max
-
-# ───────────────────────────────────────────────────────────────────────────────
-# BROWSER - Technical documentation, vendor portals
-# ───────────────────────────────────────────────────────────────────────────────
+  lifetime_seconds: 7200
 browser:
-  inactivity_timeout: 300                                 # 5 min for docs browsing
-  command_timeout: 60                                     # Longer for specs/standards
-  record_sessions: true                                   # Record design path
-  allow_private_urls: true                                # Internal tools
+  inactivity_timeout: 300
+  command_timeout: 60
+  record_sessions: true
+  allow_private_urls: true
   camofox:
     managed_persistence: true
-
-# ───────────────────────────────────────────────────────────────────────────────
-# CHECKPOINTS - Safety net for engineering work
-# ───────────────────────────────────────────────────────────────────────────────
 checkpoints:
   enabled: true
-  max_snapshots: 150                                    # More for complex projects
-  auto_snapshot_interval: 20                            # Each milestone
-
-# ───────────────────────────────────────────────────────────────────────────────
-# FILE OPERATIONS - Engineering files
-# ───────────────────────────────────────────────────────────────────────────────
-file_read_max_chars: 200000                             # Technical docs, specs
-
-# ───────────────────────────────────────────────────────────────────────────────
-# COMPRESSION - Engineering context management
-# ───────────────────────────────────────────────────────────────────────────────
+  max_snapshots: 150
+  auto_snapshot_interval: 20
+file_read_max_chars: 200000
 compression:
   enabled: true
-  threshold: 0.6                                        # Compress at 60%
+  threshold: 0.6
   target_ratio: 0.25
-  protect_last_n: 25                                    # Keep current context
-  summary_model: "stepfun/step-3.5-flash"               # Fast summarization
-  summary_provider: "openrouter"
-  summary_base_url: "https://openrouter.ai/api/v1"
-
-# ───────────────────────────────────────────────────────────────────────────────
-# DISPLAY - Engineering-friendly UI
-# ───────────────────────────────────────────────────────────────────────────────
+  protect_last_n: 25
+  summary_model: stepfun/step-3.5-flash
+  summary_provider: openrouter
+  summary_base_url: https://openrouter.ai/api/v1
 display:
   compact: false
-  personality: "architect"                              # Architect personality
+  personality: architect
   resume_display: full
   busy_input_mode: interrupt
   bell_on_complete: true
-  show_reasoning: true                                  # Show engineering thinking
+  show_reasoning: true
   streaming: true
   inline_diffs: true
   show_cost: true
-  skin: "industrial"                                    # Industrial/technical theme
+  skin: engineer
   tool_progress_command: true
   tool_preview_length: 150
   tool_progress: all
   background_process_notifications: all
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TOOLSETS - Essential engineering tools
-# ───────────────────────────────────────────────────────────────────────────────
 toolsets:
-  - web
-  - browser
-  - terminal
-  - file
-  - code_execution
-  - vision
-  - skills
-  - memory
-  - session_search
-  - delegation
-  - cronjob
-  - clarify
-  - todo
-
+- web
+- browser
+- terminal
+- file
+- code_execution
+- vision
+- skills
+- memory
+- session_search
+- delegation
+- cronjob
+- clarify
+- todo
 platform_toolsets:
   cli:
-    - browser
-    - clarify
-    - code_execution
-    - cronjob
-    - delegation
-    - file
-    - memory
-    - session_search
-    - skills
-    - terminal
-    - todo
-    - vision
-    - web
+  - browser
+  - clarify
+  - code_execution
+  - cronjob
+  - delegation
+  - file
+  - memory
+  - session_search
+  - skills
+  - terminal
+  - todo
+  - vision
+  - web
   telegram:
-    - hermes-telegram
+  - hermes-telegram
   discord:
-    - hermes-discord
+  - hermes-discord
   whatsapp:
-    - hermes-whatsapp
+  - hermes-whatsapp
   slack:
-    - hermes-slack
+  - hermes-slack
   signal:
-    - hermes-signal
+  - hermes-signal
   homeassistant:
-    - hermes-homeassistant
-
-# ───────────────────────────────────────────────────────────────────────────────
-# CODE EXECUTION - Engineering calculations, simulations
-# ───────────────────────────────────────────────────────────────────────────────
+  - hermes-homeassistant
 code_execution:
-  timeout: 900                                          # 15 min for simulations
+  timeout: 900
   max_tool_calls: 150
-
-# ───────────────────────────────────────────────────────────────────────────────
-# MEMORY - Engineering knowledge base
-# ───────────────────────────────────────────────────────────────────────────────
 memory:
   memory_enabled: true
   user_profile_enabled: true
-  memory_char_limit: 8000                               # Large for engineering
+  memory_char_limit: 8000
   user_char_limit: 4000
-  provider: ""
+  provider: ''
   nudge_interval: 5
   flush_min_turns: 3
-
-# ───────────────────────────────────────────────────────────────────────────────
-# SECURITY - Engineering safety, compliance
-# ───────────────────────────────────────────────────────────────────────────────
 security:
   redact_secrets: true
   tirith_enabled: true
@@ -367,10 +234,6 @@ security:
     enabled: false
     domains: []
     shared_files: []
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TTS/STT - Voice-assisted engineering
-# ───────────────────────────────────────────────────────────────────────────────
 tts:
   provider: edge
   edge:
@@ -386,7 +249,6 @@ tts:
     ref_text: ''
     model: neuphonic/neutts-air-q4-gguf
     device: cpu
-
 stt:
   enabled: true
   provider: local
@@ -395,81 +257,59 @@ stt:
   openai:
     model: whisper-1
   model: whisper-1
-
 voice:
   record_key: ctrl+b
   max_recording_seconds: 120
   auto_tts: true
   silence_threshold: 200
   silence_duration: 3.0
-
-# ───────────────────────────────────────────────────────────────────────────────
-# OTHER SETTINGS
-# ───────────────────────────────────────────────────────────────────────────────
 human_delay:
   mode: 'off'
   min_ms: 800
   max_ms: 2500
-
 skills:
   external_dirs:
-    - ~/.agents/skills
-    - /home/shared/team-skills
-    - ~/.claude/skills
-    - ~/.engineering-handbook
+  - ~/.agents/skills
+  - /home/shared/team-skills
+  - ~/.claude/skills
+  - ~/.engineering-handbook
   creation_nudge_interval: 15
-
 honcho: {}
-
 timezone: ''
-
 discord:
   require_mention: true
   free_response_channels: ''
   auto_thread: true
   reactions: true
-
 whatsapp: {}
-
 approvals:
   mode: manual
   timeout: 60
-
 command_allowlist: []
-
 quick_commands:
-  # Engineering tools
-  sim-run: "run-simulation"                             # Run engineering simulation
-  spec-generate: "generate-specification"               # Generate spec document
-  bill-of-materials: "create-bom"                       # Create BOM
-  safety-review: "conduct-safety-review"                # Safety analysis
-  fea: "perform-fea-analysis"                           # Finite element analysis
-  stress-test: "run-stress-tests"                       # Load testing
-  cost-benefit: "calculate-cost-benefit"                # ROI analysis
-  risk-analysis: "perform-risk-assessment"              # Hazard analysis
-  # Infrastructure
-  terraform-plan: "terraform plan"
-  k8s-deploy: "kubectl apply"
-  docker-build: "docker build"
-  # Documentation
-  generate-srs: "create-srs-documentation"             # Software requirements
-  update-adr: "update-architecture-decision"            # Update ADRs
-
+  sim-run: run-simulation
+  spec-generate: generate-specification
+  bill-of-materials: create-bom
+  safety-review: conduct-safety-review
+  fea: perform-fea-analysis
+  stress-test: run-stress-tests
+  cost-benefit: calculate-cost-benefit
+  risk-analysis: perform-risk-assessment
+  terraform-plan: terraform plan
+  k8s-deploy: kubectl apply
+  docker-build: docker build
+  generate-srs: create-srs-documentation
+  update-adr: update-architecture-decision
 fallback_model:
   provider: openrouter
-  model: "anthropic/claude-sonnet-4.6"
-
+  model: anthropic/claude-sonnet-4.6
 session_reset:
   mode: both
   idle_minutes: 1440
   at_hour: 4
-
 group_sessions_per_user: true
-
 streaming:
   enabled: true
-
 cron:
   wrap_response: true
-
 _config_version: 11

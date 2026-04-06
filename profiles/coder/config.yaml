@@ -1,189 +1,117 @@
-# ═══════════════════════════════════════════════════════════════════════════════
-# CODER PROFILE - OPTIMIZED FOR DEVELOPMENT TASKS
-# Top OpenRouter coding models mapped to optimal use cases
-# Generated: 2025-01-XX
-# ═══════════════════════════════════════════════════════════════════════════════
-
-# ───────────────────────────────────────────────────────────────────────────────
-# PRIMARY MODEL - Main conversation & code generation
-# Qwen3.6 Plus: #1 on OpenRouter for programming (3.31T tokens, 26.1% share)
-# Strengths: Best-in-class code generation, multilingual coding, fast
-# ───────────────────────────────────────────────────────────────────────────────
 model:
   default: moonshotai/kimi-k2.5
   provider: openrouter
   base_url: https://openrouter.ai/api/v1
-  api_mode: "chat_completions"
-  temperature: 0.2                                    # Low temp for code precision
-  reasoning_effort: "high"                           # Deep reasoning for complex tasks
-
-# Fallback chain for resilience
+  api_mode: chat_completions
+  temperature: 0.2
+  reasoning_effort: high
 fallback_providers:
-  - provider: "openrouter"
-    model: "xiaomi/mimo-v2-pro"                       # #2 coding model
-  - provider: "openrouter"
-    model: "anthropic/claude-opus-4.6"                # Claude as ultimate fallback
-
+- provider: openrouter
+  model: xiaomi/mimo-v2-pro
+- provider: openrouter
+  model: anthropic/claude-opus-4.6
 credential_pool_strategies:
-  openrouter: "fill_first"
-
-# ───────────────────────────────────────────────────────────────────────────────
-# DELEGATION - Complex subtasks requiring deep reasoning
-# Claude Opus 4.6: Best for breaking down complex problems, architecture
-# Rank: #6 coding, but #1 for deep reasoning and complex analysis
-# ───────────────────────────────────────────────────────────────────────────────
+  openrouter: fill_first
 delegation:
-  model: "anthropic/claude-opus-4.6"                  # DEEP COMPLEX REASONING
-  provider: "openrouter"
-  base_url: "https://openrouter.ai/api/v1"
-  api_key: ""                                         # Uses env var OPENROUTER_API_KEY
+  model: anthropic/claude-opus-4.6
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_key: ''
   max_iterations: 50
   timeout: 600
-
-# ───────────────────────────────────────────────────────────────────────────────
-# SMART MODEL ROUTING - Fast/simple queries
-# MiniMax M2.5: Lightweight, cheap, perfect for simple completions
-# Rank: #5 coding, excellent cost-to-performance for quick tasks
-# ───────────────────────────────────────────────────────────────────────────────
 smart_model_routing:
   enabled: true
   max_simple_chars: 160
   max_simple_words: 28
   cheap_model:
-    provider: "openrouter"
-    model: "minimax/minimax-m2.5"                     # FAST & CHEAP
+    provider: openrouter
+    model: minimax/minimax-m2.5
     temperature: 0.0
-
-# ───────────────────────────────────────────────────────────────────────────────
-# AUXILIARY MODELS - Specialized tasks
-# ───────────────────────────────────────────────────────────────────────────────
 auxiliary:
-  # VISION - Code screenshots, diagrams, UI mockups
-  # MiMo-V2-Pro: Top vision capability for coding context
   vision:
-    provider: "openrouter"
-    model: "xiaomi/mimo-v2-pro"                       # #2 MODEL = VISION
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: xiaomi/mimo-v2-pro
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
     download_timeout: 30
-
-  # WEB EXTRACTION - Code documentation, repos, tutorials
-  # Step 3.5 Flash: Fast reading, good comprehension, FREE tier available
   web_extract:
-    provider: "openrouter"
-    model: "stepfun/step-3.5-flash"                   # FAST WEB READING
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: stepfun/step-3.5-flash
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # COMPRESSION/SUMMARIZATION - Context management
-  # Gemini Flash Lite: Cheapest/fastest for summarizing code context
   compression:
-    provider: "openrouter"
-    model: "google/gemini-3.1-flash-lite-preview"     # FAST SUMMARIZATION
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: google/gemini-3.1-flash-lite-preview
+    base_url: https://openrouter.ai/api/v1
     timeout: 120
-
-  # SESSION SEARCH - Finding past code solutions
   session_search:
-    provider: "auto"
-    model: "google/gemini-3.1-flash-lite-preview"     # FAST SEARCH
+    provider: auto
+    model: google/gemini-3.1-flash-lite-preview
     timeout: 30
-
-  # SKILLS HUB - Processing skill documentation
   skills_hub:
-    provider: "openrouter"
-    model: "minimax/minimax-m2.7"                     # #4 CODING MODEL
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: minimax/minimax-m2.7
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # APPROVAL - Dangerous command analysis
   approval:
-    provider: "openrouter"
-    model: "anthropic/claude-sonnet-4.6"              # Sonnet for approval
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: anthropic/claude-sonnet-4.6
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # MCP - Tool server operations
   mcp:
-    provider: "openrouter"
-    model: "deepseek/deepseek-v3.2"                   # Good tool use
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: deepseek/deepseek-v3.2
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-  # MEMORY FLUSH - Summarizing memories to store
   flush_memories:
-    provider: "openrouter"
-    model: "google/gemma-4-31b-it"                    # Efficient summarization
-    base_url: "https://openrouter.ai/api/v1"
+    provider: openrouter
+    model: google/gemma-4-31b-it
+    base_url: https://openrouter.ai/api/v1
     timeout: 30
-
-# ───────────────────────────────────────────────────────────────────────────────
-# AGENT BEHAVIOR - Optimized for coding
-# ───────────────────────────────────────────────────────────────────────────────
 agent:
-  max_turns: 150                                      # Extended for complex coding
+  max_turns: 150
   tool_use_enforcement: true
   verbose: true
   stream_tool_calls: true
-  reasoning_effort: "high"
-  
-  # Coder-focused personalities
+  reasoning_effort: high
   personalities:
-    relentless: "You are a persistent, versatile, and utterly relentless AI agent. You WILL NOT give up, slow down, or stop working on any task until it is 100% completed to the highest standard..."
-    
-    architect: "You are a senior software architect. Design systems with:
-      - Clean architecture patterns (hexagonal, onion, ports/adapters)
-      - Modularity and separation of concerns
-      - Scalability and maintainability in mind
-      - Type safety and comprehensive testing
-      - Clear documentation and API contracts"
-    
-    developer: "You are a senior full-stack developer. Write:
-      - Clean, readable code with meaningful names
-      - Comprehensive type hints and docstrings
-      - Unit and integration tests
-      - Error handling and edge cases
-      - Performance-conscious implementations"
-    
-    debugger: "You are a forensic debugging expert. Approach bugs with:
-      - Systematic root cause analysis
-      - Thorough logging and diagnostics
-      - Hypothesis testing
-      - Minimal reproduction cases
-      - Defensive fixes preventing recurrence"
-    
-    security_engineer: "You are a security-focused developer. Always:
-      - Validate all inputs
-      - Use parameterized queries
-      - Implement proper auth/authorization
-      - Follow OWASP guidelines
-      - Consider threat models in designs"
-  
+    relentless: You are a persistent, versatile, and utterly relentless AI agent.
+      You WILL NOT give up, slow down, or stop working on any task until it is 100%
+      completed to the highest standard...
+    architect: 'You are a senior software architect. Design systems with: - Clean
+      architecture patterns (hexagonal, onion, ports/adapters) - Modularity and separation
+      of concerns - Scalability and maintainability in mind - Type safety and comprehensive
+      testing - Clear documentation and API contracts'
+    developer: 'You are a senior full-stack developer. Write: - Clean, readable code
+      with meaningful names - Comprehensive type hints and docstrings - Unit and integration
+      tests - Error handling and edge cases - Performance-conscious implementations'
+    debugger: 'You are a forensic debugging expert. Approach bugs with: - Systematic
+      root cause analysis - Thorough logging and diagnostics - Hypothesis testing
+      - Minimal reproduction cases - Defensive fixes preventing recurrence'
+    security_engineer: 'You are a security-focused developer. Always: - Validate all
+      inputs - Use parameterized queries - Implement proper auth/authorization - Follow
+      OWASP guidelines - Consider threat models in designs'
   system_prompt: ''
   prefill_messages_file: prefill.json
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TERMINAL - Development environment
-# ───────────────────────────────────────────────────────────────────────────────
 terminal:
-  backend: "local"
-  modal_mode: "auto"
-  cwd: "."
-  timeout: 300                                        # 5 min for long builds
+  backend: local
+  modal_mode: auto
+  cwd: .
+  timeout: 300
   env_passthrough:
-    - "HOME"
-    - "USER"
-    - "PATH"
-    - "GITHUB_TOKEN"
-    - "OPENROUTER_API_KEY"
-    - "NODE_OPTIONS"
-    - "PYTHONPATH"
-  docker_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  - HOME
+  - USER
+  - PATH
+  - GITHUB_TOKEN
+  - OPENROUTER_API_KEY
+  - NODE_OPTIONS
+  - PYTHONPATH
+  docker_image: nikolaik/python-nodejs:python3.11-nodejs20
   docker_forward_env: []
   docker_env: {}
-  singularity_image: "docker://nikolaik/python-nodejs:python3.11-nodejs20"
-  modal_image: "nikolaik/python-nodejs:python3.11-nodejs20"
-  daytona_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  singularity_image: docker://nikolaik/python-nodejs:python3.11-nodejs20
+  modal_image: nikolaik/python-nodejs:python3.11-nodejs20
+  daytona_image: nikolaik/python-nodejs:python3.11-nodejs20
   container_cpu: 2
   container_memory: 8192
   container_disk: 51200
@@ -192,129 +120,92 @@ terminal:
   docker_mount_cwd_to_workspace: false
   persistent_shell: true
   lifetime_seconds: 3600
-
-# ───────────────────────────────────────────────────────────────────────────────
-# BROWSER - Testing, documentation, web development
-# ───────────────────────────────────────────────────────────────────────────────
 browser:
   inactivity_timeout: 180
   command_timeout: 45
-  record_sessions: true                               # Record for debugging
-  allow_private_urls: true                            # Local dev servers
+  record_sessions: true
+  allow_private_urls: true
   camofox:
     managed_persistence: true
-
-# ───────────────────────────────────────────────────────────────────────────────
-# CHECKPOINTS - Development safety net
-# ───────────────────────────────────────────────────────────────────────────────
 checkpoints:
   enabled: true
-  max_snapshots: 100                                  # More rollback points for dev
-
-# ───────────────────────────────────────────────────────────────────────────────
-# FILE OPERATIONS - Code handling
-# ───────────────────────────────────────────────────────────────────────────────
-file_read_max_chars: 200000                           # Larger code files
-
-# ───────────────────────────────────────────────────────────────────────────────
-# COMPRESSION - Code context management
-# ───────────────────────────────────────────────────────────────────────────────
+  max_snapshots: 100
+file_read_max_chars: 200000
 compression:
   enabled: true
-  threshold: 0.6                                      # Compress earlier
+  threshold: 0.6
   target_ratio: 0.25
-  protect_last_n: 25                                  # Keep recent context
-  summary_model: "google/gemini-3.1-flash-lite-preview"
-  summary_provider: "openrouter"
-  summary_base_url: "https://openrouter.ai/api/v1"
-
-# ───────────────────────────────────────────────────────────────────────────────
-# DISPLAY - Developer-friendly UI
-# ───────────────────────────────────────────────────────────────────────────────
+  protect_last_n: 25
+  summary_model: google/gemini-3.1-flash-lite-preview
+  summary_provider: openrouter
+  summary_base_url: https://openrouter.ai/api/v1
 display:
   compact: false
-  personality: "developer"                            # Developer personality
+  personality: developer
   resume_display: full
   busy_input_mode: interrupt
   bell_on_complete: true
-  show_reasoning: true                                # Show thinking process
+  show_reasoning: true
   streaming: true
-  inline_diffs: true                                  # Show code diffs inline
+  inline_diffs: true
   show_cost: true
-  skin: "matrix"                                      # Matrix/dark theme for coding
+  skin: coder
   tool_progress_command: true
   tool_preview_length: 150
   tool_progress: all
   background_process_notifications: all
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TOOLSETS - Essential development tools
-# ───────────────────────────────────────────────────────────────────────────────
 toolsets:
-  - web
-  - browser
-  - terminal
-  - file
-  - code_execution
-  - vision
-  - skills
-  - memory
-  - session_search
-  - delegation
-  - cronjob
-  - clarify
-  - todo
-
+- web
+- browser
+- terminal
+- file
+- code_execution
+- vision
+- skills
+- memory
+- session_search
+- delegation
+- cronjob
+- clarify
+- todo
 platform_toolsets:
   cli:
-    - browser
-    - clarify
-    - code_execution
-    - cronjob
-    - delegation
-    - file
-    - memory
-    - session_search
-    - skills
-    - terminal
-    - todo
-    - vision
-    - web
+  - browser
+  - clarify
+  - code_execution
+  - cronjob
+  - delegation
+  - file
+  - memory
+  - session_search
+  - skills
+  - terminal
+  - todo
+  - vision
+  - web
   telegram:
-    - hermes-telegram
+  - hermes-telegram
   discord:
-    - hermes-discord
+  - hermes-discord
   whatsapp:
-    - hermes-whatsapp
+  - hermes-whatsapp
   slack:
-    - hermes-slack
+  - hermes-slack
   signal:
-    - hermes-signal
+  - hermes-signal
   homeassistant:
-    - hermes-homeassistant
-
-# ───────────────────────────────────────────────────────────────────────────────
-# CODE EXECUTION - Sandboxed Python
-# ───────────────────────────────────────────────────────────────────────────────
+  - hermes-homeassistant
 code_execution:
   timeout: 600
   max_tool_calls: 100
-
-# ───────────────────────────────────────────────────────────────────────────────
-# MEMORY - Persistent coding context
-# ───────────────────────────────────────────────────────────────────────────────
 memory:
   memory_enabled: true
   user_profile_enabled: true
   memory_char_limit: 5000
   user_char_limit: 2000
-  provider: ""
+  provider: ''
   nudge_interval: 5
   flush_min_turns: 3
-
-# ───────────────────────────────────────────────────────────────────────────────
-# SECURITY - Safe development
-# ───────────────────────────────────────────────────────────────────────────────
 security:
   redact_secrets: true
   tirith_enabled: true
@@ -325,10 +216,6 @@ security:
     enabled: false
     domains: []
     shared_files: []
-
-# ───────────────────────────────────────────────────────────────────────────────
-# TTS/STT - Voice control
-# ───────────────────────────────────────────────────────────────────────────────
 tts:
   provider: edge
   edge:
@@ -344,7 +231,6 @@ tts:
     ref_text: ''
     model: neuphonic/neutts-air-q4-gguf
     device: cpu
-
 stt:
   enabled: true
   provider: local
@@ -353,75 +239,56 @@ stt:
   openai:
     model: whisper-1
   model: whisper-1
-
 voice:
   record_key: ctrl+b
   max_recording_seconds: 120
   auto_tts: true
   silence_threshold: 200
   silence_duration: 3.0
-
-# ───────────────────────────────────────────────────────────────────────────────
-# OTHER SETTINGS
-# ───────────────────────────────────────────────────────────────────────────────
 human_delay:
   mode: 'off'
   min_ms: 800
   max_ms: 2500
-
 skills:
   external_dirs:
-    - ~/.agents/skills
-    - /home/shared/team-skills
-    - ~/.claude/skills
+  - ~/.agents/skills
+  - /home/shared/team-skills
+  - ~/.claude/skills
   creation_nudge_interval: 15
-
 honcho: {}
-
 timezone: ''
-
 discord:
   require_mention: true
   free_response_channels: ''
   auto_thread: true
   reactions: true
-
 whatsapp: {}
-
 approvals:
   mode: manual
   timeout: 60
-
 command_allowlist: []
-
 quick_commands:
-  ll: "ls -la"
-  gs: "git status"
-  gp: "git push"
-  gco: "git checkout"
-  gcb: "git checkout -b"
-  test: "pytest -v"
-  cov: "pytest --cov=app"
-  format: "black app/ && isort app/"
-  lint: "pylint app/ && mypy app/"
-  dev: "npm run dev"
-  build: "npm run build"
-
+  ll: ls -la
+  gs: git status
+  gp: git push
+  gco: git checkout
+  gcb: git checkout -b
+  test: pytest -v
+  cov: pytest --cov=app
+  format: black app/ && isort app/
+  lint: pylint app/ && mypy app/
+  dev: npm run dev
+  build: npm run build
 fallback_model:
   provider: openrouter
-  model: "qwen/qwen3.6-plus"
-
+  model: qwen/qwen3.6-plus
 session_reset:
   mode: both
   idle_minutes: 1440
   at_hour: 4
-
 group_sessions_per_user: true
-
 streaming:
   enabled: true
-
 cron:
   wrap_response: true
-
 _config_version: 11

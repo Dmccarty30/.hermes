@@ -18,3 +18,5 @@
 20:49:46 ENTER: queued interrupt msg='\\', agent_running=True
 20:49:58 interrupt fired: msg='stop', children=0, parent._interrupt=True
 20:49:58 ENTER: queued interrupt msg='stop', agent_running=True
+13:09:18 ENTER: queued interrupt msg='hermes profile list', agent_running=True
+13:09:18 interrupt fired: msg='hermes profile list', children=0, parent._interrupt=True

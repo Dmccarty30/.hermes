@@ -209,6 +209,7 @@ display:
   - all
 privacy:
   redact_pii: false
+worktree: false
 tts:
   provider: edge
   edge:

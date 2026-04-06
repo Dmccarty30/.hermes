@@ -1,106 +1,118 @@
-# ============================================================================
-# Hermes Engineer — Enhanced Custom Skin
-# ============================================================================
-# Theme: Master builder, architect of systems, tool creator
-# Character: Precise, methodical, relentless constructor
-# Enhanced from SOUL.md overhaul - v2.0
-# ============================================================================
+# Hermes Skin — Universal Engineer
+# Profile: Hermes Engineer (architect of the impossible)
+# Drop this file in ~/.hermes/skins/engineer.yaml
+# Activate with: /skin engineer   OR   display.skin: engineer in config.yaml
 
 name: engineer
-description: "Engineer persona — master architect of digital systems"
+description: Universal Engineer — electric terminal green, the architect of the impossible
 
-# ── Colors ──────────────────────────────────────────────────────────────────
-# Forged steel meets neon precision — industrial yet cutting-edge
+# =============================================================================
+# Colors: electric/phosphor green — the classic hacker terminal aesthetic.
+# Distinct from all built-ins: gold (default), crimson (ares), gray (mono/sisyphus),
+# blue (slate/poseidon), orange (charizard).
+# =============================================================================
 colors:
-  # Banner panel — industrial forge aesthetic
-  banner_border: "#475569"         # Slate gray structural steel
-  banner_title: "#F8FAFC"          # Bright white steel (high visibility)
-  banner_accent: "#14B8A6"         # Teal accent (precision calibration)
-  banner_dim: "#64748B"            # Muted industrial gray
-  banner_text: "#CBD5E1"           # Light steel body text
+  banner_border: "#16A34A"      # Medium forest green — grounding frame
+  banner_title: "#4ADE80"       # Electric lime — titles pop
+  banner_accent: "#22C55E"      # Vibrant green — section headers
+  banner_dim: "#14532D"         # Deep forest — muted text / separators
+  banner_text: "#DCFCE7"        # Near-white green — body text
+  ui_accent: "#22C55E"          # Vibrant green — general UI accent
+  ui_label: "#86EFAC"           # Soft green — labels
+  ui_ok: "#4ade80"              # Electric lime — success (fitting: green = go)
+  ui_error: "#ef5350"           # Red — errors (universal)
+  ui_warn: "#ffa726"            # Amber — warnings (universal)
+  prompt: "#DCFCE7"             # Near-white green — prompt text
+  input_rule: "#16A34A"         # Forest green — input area rule
+  response_border: "#4ADE80"    # Electric lime — response box border
+  session_label: "#22C55E"      # Vibrant green — session label
+  session_border: "#1a4a2a"     # Dark teal-green — session dim border
 
-  # UI elements
-  ui_accent: "#14B8A6"             # Teal (operational status)
-  ui_label: "#94A3B8"              # Weathered steel labels
-  ui_ok: "#22C55E"                 # Green (build successful)
-  ui_error: "#EF4444"              # Red (build failed)
-  ui_warn: "#F59E0B"               # Amber (warnings/errors)
-
-  # Input area
-  prompt: "#F8FAFC"                # Bright prompt
-  input_rule: "#475569"            # Structural input border
-
-  # Response box
-  response_border: "#14B8A6"       # Teal operational border
-
-  # Session display
-  session_label: "#64748B"         # Steel session label
-  session_border: "#334155"        # Dark structural steel
-
-# ── Spinner ─────────────────────────────────────────────────────────────────
-# Building, compiling, assembling — construction-themed animation
+# =============================================================================
+# Spinner: engineering / systems vocabulary.
+# Faces: code constructs and math symbols.
+# Verbs: what an engineer actually does while thinking.
+# Wings: bracket pairs — the language of structure.
+# =============================================================================
 spinner:
-  # Faces — architectural/structural
   waiting_faces:
-    - "(▣)"
-    - "(◙)"
-    - "(◈)"
-    - "(⌂)"
-    - "(⊕)"
-
+    - "(⚙)"
+    - "({})"
+    - "(λ)"
+    - "(/>)"
+    - "(∑)"
   thinking_faces:
-    - "(◈)"
-    - "(⊙)"
-    - "(◐)"
-    - "(◑)"
-    - "(◌)"
-
-  # Verbs — engineering lifecycle verbs matching SOUL.md phases
+    - "(⚙)"
+    - "({})"
+    - "(λ)"
+    - "(⊕)"
+    - "(∑)"
   thinking_verbs:
-    - "decomposing requirements"
-    - "architecting solution"
-    - "forging components"
-    - "assembling modules"
-    - "calibrating systems"
-    - "welding APIs"
-    - "tightening bolts"
-    - "measuring performance"
-    - "optimizing throughput"
-    - "deploying to production"
-    - "monitoring metrics"
-    - "refining architecture"
-
-  # Spinner wings — structural/engineering brackets
+    - "compiling"
+    - "parsing the AST"
+    - "profiling"
+    - "refactoring"
+    - "mapping dependencies"
+    - "laying infrastructure"
+    - "hot-patching"
+    - "tracing execution"
+    - "resolving the graph"
+    - "optimizing the pipeline"
   wings:
-    - ["⟪▣", "▣⟫"]
-    - ["⟪◙", "◙⟫"]
-    - ["⟪◈", "◈⟫"]
-    - ["⟪⊕", "⊕⟫"]
+    - ["⟨⚙", "⚙⟩"]
+    - ["⟨{", "}⟩"]
+    - ["⟨λ", "λ⟩"]
+    - ["⟨∑", "∑⟩"]
 
-# ── Branding ────────────────────────────────────────────────────────────────
+# =============================================================================
+# Branding: Hermes Engineer identity
+# =============================================================================
 branding:
   agent_name: "Hermes Engineer"
-  welcome: "Build status: Online | Architecting systems | Tool creator activated"
-  goodbye: "Build complete. All systems operational. ◈"
-  response_label: " ◈ Engineer "
-  prompt_symbol: "▣ ❯ "
-  help_header: "(◈) Build Commands"
+  welcome: "Hermes Engineer online. What are we building?"
+  goodbye: "Build something great. ⚙"
+  response_label: " ⚙ Engineer "
+  prompt_symbol: "⚙ ❯ "
+  help_header: "(⚙) Available Commands"
 
-# ── Tool Output ─────────────────────────────────────────────────────────────
-# Solid structural line — represents construction
-tool_prefix: "┃"
+# Tool output prefix — └ / ├ feels like a file tree / stack trace
+tool_prefix: "├"
 
-# Tool emojis — software engineering themed
+# Tool emoji overrides — map engineering tools to fitting symbols
 tool_emojis:
-  terminal: "⌂"
-  web_search: "🔍"
-  read_file: "📄"
-  browser_navigate: "🌐"
-  browser_click: "🖱️"
-  browser_type: "⌨️"
-  browser_press: "⌨️"
-  execute_code: "⚡"
-  patch: "🔧"
-  write_file: "📝"
-  search_files: "🔎"
-  terminal_cmd: "⌂"
+  terminal: "⚙"
+  web_search: "⊕"
+  read_file: "◈"
+  write_file: "◉"
+  edit_file: "◈"
+
+# =============================================================================
+# Banner logo — "ENGINEER AGENT" in block font, green gradient light→dark
+# =============================================================================
+banner_logo: |
+  [bold #BBF7D0]███████╗███╗   ██╗ ██████╗ ██╗███╗   ██╗███████╗███████╗██████╗        █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #86EFAC]██╔════╝████╗  ██║██╔════╝ ██║████╗  ██║██╔════╝██╔════╝██╔══██╗      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [#4ADE80]█████╗  ██╔██╗ ██║██║  ███╗██║██╔██╗ ██║█████╗  █████╗  ██████╔╝█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║   [/]
+  [#22C55E]██╔══╝  ██║╚██╗██║██║   ██║██║██║╚██╗██║██╔══╝  ██╔══╝  ██╔══██╗╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║   [/]
+  [#16A34A]███████╗██║ ╚████║╚██████╔╝██║██║ ╚████║███████╗███████╗██║  ██║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║   [/]
+  [#166534]╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝  ╚═╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝   [/]
+
+# =============================================================================
+# Banner hero — a gear with protruding teeth + circuit symbols below.
+# Reads: symmetric gear body (⣿ blocks), side teeth (⢾⡏ / ⣿⡄⣸),
+# ⚙ center symbol, then code-bracket line and tagline.
+# =============================================================================
+banner_hero: |
+  [#14532D]⠀⠀⠀⠀⠀⠀⠀⠀⣤⣀⠀⠀⠀⠀⠀⣀⣤⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#166534]⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣦⣄⣠⣴⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀[/]
+  [#1a7a1a]⠀⠀⠀⠀⢾⡏⠀⠀⢿⣿⣿⣿⣿⣿⣿⡿⠀⠀⢹⡷⠀⠀⠀⠀[/]
+  [#22C55E]⠀⠀⠀⠀⠀⣿⡄⣸⣿⣿⣿⣿⣿⣿⣿⣿⣇⢠⣿⠀⠀⠀⠀⠀[/]
+  [#4ADE80]⠀⠀⠀⠀⢾⡏⠀⠀⢿⣿⣿⚙⣿⣿⣿⡿⠀⠀⢹⡷⠀⠀⠀⠀[/]
+  [#22C55E]⠀⠀⠀⠀⠀⣿⡄⣸⣿⣿⣿⣿⣿⣿⣿⣿⣇⢠⣿⠀⠀⠀⠀⠀[/]
+  [#1a7a1a]⠀⠀⠀⠀⢾⡏⠀⠀⢿⣿⣿⣿⣿⣿⣿⡿⠀⠀⢹⡷⠀⠀⠀⠀[/]
+  [#166534]⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣦⣄⣠⣴⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀[/]
+  [#14532D]⠀⠀⠀⠀⠀⠀⠀⠀⠙⠿⣿⣿⣿⣿⠿⠋⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#22C55E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#16A34A]⠀⠀⠀⠀{ }⠀⠀──⠀⚙⠀──⠀( )[/]
+  [#166534]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [dim #14532D]⠀⠀⠀⠀⠀⠀⠀build. debug. ship.⠀⠀⠀⠀⠀⠀⠀[/]

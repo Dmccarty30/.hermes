@@ -25,17 +25,20 @@ This repository contains a complete implementation of a **Hermes** that embodies
 ### 2. Key Capabilities
 
 #### Never-Fail Task Execution
+
 - **Tier 1**: Exhaust all existing tools
 - **Tier 2**: Create new tools for missing capabilities  
 - **Tier 3**: Synthesize complex tool chains
 
 #### Dynamic Tool Creation
+
 - Automatic gap analysis between task requirements and available tools
 - Real-time tool generation using templates and AI
 - Immediate deployment and validation
 - Tool registry management
 
 #### Adaptive Problem Solving
+
 - Task decomposition into atomic requirements
 - Resource mapping and optimization
 - Creative tool combination strategies
@@ -56,6 +59,7 @@ The system includes templates for creating:
 ## Architecture Highlights
 
 ### Tool Creation Workflow
+
 ```mermaid
 graph TD
     A[Task Received] --> B[Analyze Requirements]
@@ -71,6 +75,7 @@ graph TD
 ```
 
 ### Resource Utilization Strategy
+
 1. **MCP Server Inventory**: Scan all available MCP servers
 2. **Built-in Capabilities**: Leverage existing tools first
 3. **Custom Tool Creation**: Generate tools for gaps
@@ -80,6 +85,7 @@ graph TD
 ## Implementation Examples
 
 ### Example 1: Automatic Tool Creation
+
 ```python
 # Task: Extract product data from e-commerce sites and create price comparison
 task = "Scrape product prices from Amazon, eBay, and Walmart for 'wireless headphones' and create price comparison chart"
@@ -96,6 +102,7 @@ result = agent.solve_impossible_task({
 ```
 
 ### Example 2: Complex Workflow Orchestration
+
 ```python
 # Multi-step task requiring tool chaining
 workflow = [
@@ -109,6 +116,7 @@ result = agent.execute_tool_chain({"tools": workflow})
 ```
 
 ### Example 3: Real-time Capability Expansion
+
 ```python
 # Encounter new requirement mid-task
 if not agent.has_capability("blockchain_analysis"):
@@ -124,12 +132,15 @@ if not agent.has_capability("blockchain_analysis"):
 ## Deployment Options
 
 ### 1. Standalone MCP Server
+
 ```bash
 python hermes_server.py
 ```
 
 ### 2. Claude Desktop Integration
+
 Add to `claude_desktop_config.json`:
+
 ```json
 {
   "mcpServers": {
@@ -141,6 +152,7 @@ Add to `claude_desktop_config.json`:
 ```
 
 ### 3. Agent Zero Framework Integration
+
 Copy files to Agent Zero directories and configure as custom tools.
 
 ## Success Metrics
@@ -156,18 +168,21 @@ The system tracks these key performance indicators:
 ## Security Features
 
 ### Sandboxing
+
 - Isolated execution environments for generated tools
 - Resource limits (memory, CPU, disk)
 - Timeout protections
 - Import restrictions
 
 ### Validation
+
 - Code analysis before tool deployment
 - Pattern matching for malicious code
 - Error handling requirements
 - Performance benchmarking
 
 ### Access Control
+
 - Permission-based tool creation
 - Rate limiting for resource-intensive operations
 - Audit logging for all tool creations
@@ -176,18 +191,21 @@ The system tracks these key performance indicators:
 ## Advanced Features
 
 ### Self-Improvement
+
 - Learn from successful tool patterns
 - Optimize tool creation algorithms
 - Build reusable tool libraries
 - Performance analytics and tuning
 
 ### Meta-Tool Capabilities
+
 - Tools that create other tools
 - Tool composition and chaining
 - Workflow optimization
 - Dynamic resource allocation
 
 ### Integration Ecosystem
+
 - Compatible with existing MCP servers
 - Pluggable architecture
 - API integration capabilities
@@ -196,24 +214,28 @@ The system tracks these key performance indicators:
 ## Use Cases
 
 ### Business Intelligence
+
 - Automated data collection from multiple sources
 - Dynamic report generation
 - Real-time analytics dashboard creation
 - Competitive analysis automation
 
 ### Research and Development
+
 - Literature review automation
 - Data mining and analysis
 - Hypothesis testing tool creation
 - Research workflow optimization
 
 ### DevOps and Automation
+
 - Custom monitoring tool creation
 - Deployment pipeline optimization
 - Infrastructure management automation
 - Performance analysis tool generation
 
 ### Content and Marketing
+
 - Multi-platform content scraping
 - Social media analysis tool creation
 - SEO optimization automation
@@ -231,6 +253,7 @@ This system represents the evolution toward truly autonomous AI agents that are 
 ## Future Enhancements
 
 Planned improvements include:
+
 - AI-powered tool code generation
 - Natural language tool specification
 - Cross-agent tool sharing

@@ -1,0 +1,2 @@
+10:51:44 ENTER: queued interrupt msg='h', agent_running=True
+10:51:44 interrupt fired: msg='h', children=0, parent._interrupt=True
