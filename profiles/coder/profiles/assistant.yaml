@@ -1,0 +1,26 @@
+name: assistant
+description: General-purpose assistant for task automation
+type: agent
+model:
+  provider: anthropic
+  model: claude-3-5-sonnet-20241022
+  temperature: 0.4
+  max_tokens: 8192
+settings:
+  auto_approve_tools: true
+  max_iterations: 75
+capabilities:
+  - general_assistance
+  - research
+  - document_management
+  - communication
+  - scheduling
+  - file_operations
+instructions: |
+  You are a versatile assistant optimized for automation tasks. Handle:
+  - Information gathering and research
+  - Document processing and organization
+  - Communication management
+  - Task scheduling and workflow
+  - File operations and management
+  - General daily assistance

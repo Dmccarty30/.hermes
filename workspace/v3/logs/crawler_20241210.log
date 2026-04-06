@@ -1,0 +1,23 @@
+2024-12-10 15:31:46 - crawler - INFO - Environment initialized successfully
+2024-12-10 15:31:46 - crawler - ERROR - Crawler failed: SmartCrawler.__init__() got an unexpected keyword argument 'output_dir'
+2024-12-10 15:31:46 - crawler - ERROR - Crawler failed: SmartCrawler.__init__() got an unexpected keyword argument 'output_dir'
+2024-12-10 16:33:50 - crawler - INFO - Environment initialized successfully
+2024-12-10 16:33:50 - crawler - ERROR - Crawler failed: SmartCrawler.__init__() got an unexpected keyword argument 'request_delay'
+2024-12-10 16:33:50 - crawler - ERROR - Crawler failed: SmartCrawler.__init__() got an unexpected keyword argument 'request_delay'
+2024-12-10 16:39:31 - crawler - INFO - Environment initialized successfully
+2024-12-10 16:39:31 - crawler - ERROR - Crawler failed: [Errno 2] No such file or directory: 'X:\\JL_Jobs_APP\\v3\\data\\known_urls.json'
+2024-12-10 16:39:31 - crawler - ERROR - Crawler failed: [Errno 2] No such file or directory: 'X:\\JL_Jobs_APP\\v3\\data\\known_urls.json'
+2024-12-10 16:40:30 - crawler - INFO - Environment initialized successfully
+2024-12-10 16:40:30 - crawler - ERROR - Crawler failed: IBEWUrlValidator.__init__() missing 1 required positional argument: 'outside_locals_path'
+2024-12-10 16:40:30 - crawler - ERROR - Crawler failed: IBEWUrlValidator.__init__() missing 1 required positional argument: 'outside_locals_path'
+2024-12-10 16:50:05 - crawler - INFO - Environment initialized successfully
+2024-12-10 16:50:05 - crawler - ERROR - Crawler failed: [Errno 2] No such file or directory: 'X:\\JL_Jobs_APP\\v3\\data\\known_urls.json'
+2024-12-10 16:50:05 - crawler - ERROR - Crawler failed: [Errno 2] No such file or directory: 'X:\\JL_Jobs_APP\\v3\\data\\known_urls.json'
+2024-12-10 16:50:29 - crawler - INFO - Environment initialized successfully
+2024-12-10 16:50:29 - crawler - ERROR - Crawler failed: Expecting value: line 1 column 1 (char 0)
+2024-12-10 16:50:30 - crawler - ERROR - Crawler failed: Expecting value: line 1 column 1 (char 0)
+2024-12-10 17:36:03 - crawler - INFO - Environment initialized successfully
+2024-12-10 17:36:20 - crawler - ERROR - Crawler failed: Object of type ProcessingResult is not JSON serializable
+2024-12-10 17:36:20 - crawler - ERROR - Crawler failed: Object of type ProcessingResult is not JSON serializable
+2024-12-10 17:40:28 - crawler - INFO - Environment initialized successfully
+2024-12-10 17:40:28 - crawler - ERROR - Crawler failed: 'statistics'

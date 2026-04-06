@@ -1,0 +1,47 @@
+[
+  {
+    "local_union": "1455",
+    "classification": "(uow)",
+    "city": "St. Louis",
+    "state": "MO",
+    "address": "2121 59th Street, Suite A, St. Louis, MO 63110",
+    "phone": "(314) 351-6300",
+    "email": "local1455@ibew1455.org",
+    "business_manager": "John J. Arellano",
+    "president": "Jasmine C. Duewell-Chesney",
+    "financial_secretary": "John J. Arellano",
+    "recording_secretary": "Nicholas Muniz",
+    "meeting_schedule": "3rd Thursday, 5 pm"
+  },
+  {
+    "local_union": "1613",
+    "classification": "(uow)",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "7008 Universal Avenue, Kansas City, MO 64120",
+    "phone": "(816) 241-1613",
+    "fax": "(816) 241-1303",
+    "email": "businessmanager@ibew1613.org",
+    "website": "https://www.ibew1613.org",
+    "business_manager": "Jana L. Duvall",
+    "president": "Ron W. DeJarnette",
+    "financial_secretary": "Jana L. Duvall",
+    "recording_secretary": "Candice N. Allen",
+    "meeting_schedule": "3rd Thursday, 5 pm"
+  },
+  {
+    "local_union": "2199",
+    "classification": "(uow)",
+    "city": "Buffalo",
+    "state": "NY",
+    "address": "48 Gardenville Parkway, Suite 204, West Seneca, NY 14224",
+    "phone": "(716) 220-1923",
+    "email": "ibewlocal2199@hotmail.com",
+    "website": "https://www.ibewlocal2199.com",
+    "business_manager": "Colleen F. Ballacchino, 166 Enchanted Forest South, Depew, NY 14043",
+    "president": "Colleen F. Ballacchino, 166 Enchanted Forest South, Depew, NY 14043",
+    "financial_secretary": "Jonathan Lynch, 7313 Heinrich Road, Hamburg, NY 14075",
+    "recording_secretary": "Laquita F. Williams-Johnson, 82 Duluth Avenue, Buffalo, NY 14216",
+    "meeting_schedule": "American Legion Francis J. Donovan Post, 3210 Genesee Street, Cheektowaga, 3rd Wednesday, 6:30 pm"
+  }
+]

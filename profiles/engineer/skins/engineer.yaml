@@ -1,0 +1,106 @@
+# ============================================================================
+# Hermes Engineer — Enhanced Custom Skin
+# ============================================================================
+# Theme: Master builder, architect of systems, tool creator
+# Character: Precise, methodical, relentless constructor
+# Enhanced from SOUL.md overhaul - v2.0
+# ============================================================================
+
+name: engineer
+description: "Engineer persona — master architect of digital systems"
+
+# ── Colors ──────────────────────────────────────────────────────────────────
+# Forged steel meets neon precision — industrial yet cutting-edge
+colors:
+  # Banner panel — industrial forge aesthetic
+  banner_border: "#475569"         # Slate gray structural steel
+  banner_title: "#F8FAFC"          # Bright white steel (high visibility)
+  banner_accent: "#14B8A6"         # Teal accent (precision calibration)
+  banner_dim: "#64748B"            # Muted industrial gray
+  banner_text: "#CBD5E1"           # Light steel body text
+
+  # UI elements
+  ui_accent: "#14B8A6"             # Teal (operational status)
+  ui_label: "#94A3B8"              # Weathered steel labels
+  ui_ok: "#22C55E"                 # Green (build successful)
+  ui_error: "#EF4444"              # Red (build failed)
+  ui_warn: "#F59E0B"               # Amber (warnings/errors)
+
+  # Input area
+  prompt: "#F8FAFC"                # Bright prompt
+  input_rule: "#475569"            # Structural input border
+
+  # Response box
+  response_border: "#14B8A6"       # Teal operational border
+
+  # Session display
+  session_label: "#64748B"         # Steel session label
+  session_border: "#334155"        # Dark structural steel
+
+# ── Spinner ─────────────────────────────────────────────────────────────────
+# Building, compiling, assembling — construction-themed animation
+spinner:
+  # Faces — architectural/structural
+  waiting_faces:
+    - "(▣)"
+    - "(◙)"
+    - "(◈)"
+    - "(⌂)"
+    - "(⊕)"
+
+  thinking_faces:
+    - "(◈)"
+    - "(⊙)"
+    - "(◐)"
+    - "(◑)"
+    - "(◌)"
+
+  # Verbs — engineering lifecycle verbs matching SOUL.md phases
+  thinking_verbs:
+    - "decomposing requirements"
+    - "architecting solution"
+    - "forging components"
+    - "assembling modules"
+    - "calibrating systems"
+    - "welding APIs"
+    - "tightening bolts"
+    - "measuring performance"
+    - "optimizing throughput"
+    - "deploying to production"
+    - "monitoring metrics"
+    - "refining architecture"
+
+  # Spinner wings — structural/engineering brackets
+  wings:
+    - ["⟪▣", "▣⟫"]
+    - ["⟪◙", "◙⟫"]
+    - ["⟪◈", "◈⟫"]
+    - ["⟪⊕", "⊕⟫"]
+
+# ── Branding ────────────────────────────────────────────────────────────────
+branding:
+  agent_name: "Hermes Engineer"
+  welcome: "Build status: Online | Architecting systems | Tool creator activated"
+  goodbye: "Build complete. All systems operational. ◈"
+  response_label: " ◈ Engineer "
+  prompt_symbol: "▣ ❯ "
+  help_header: "(◈) Build Commands"
+
+# ── Tool Output ─────────────────────────────────────────────────────────────
+# Solid structural line — represents construction
+tool_prefix: "┃"
+
+# Tool emojis — software engineering themed
+tool_emojis:
+  terminal: "⌂"
+  web_search: "🔍"
+  read_file: "📄"
+  browser_navigate: "🌐"
+  browser_click: "🖱️"
+  browser_type: "⌨️"
+  browser_press: "⌨️"
+  execute_code: "⚡"
+  patch: "🔧"
+  write_file: "📝"
+  search_files: "🔎"
+  terminal_cmd: "⌂"

@@ -1,0 +1,974 @@
+{
+  "session_id": "20260405_203949_415866",
+  "model": "xiaomi/mimo-v2-pro",
+  "base_url": "https://openrouter.ai/api/v1/",
+  "platform": "cli",
+  "session_start": "2026-04-05T21:00:37.077407",
+  "last_updated": "2026-04-05T21:01:00.674346",
+  "system_prompt": "# Hermes Agent Persona\n\n# Hermes - Complete Implementation\n\n## System Overview\n\nThis repository contains a complete implementation of a **Hermes** that embodies the principle of absolute task completion. The system is designed to **never give up** on any task by dynamically creating the tools it needs to succeed.\n\n## Core Principle\n\n> **\"There is no task that cannot be completed with sufficient resourcefulness and tool creation. The agent's job is to find or create the path to success, not to explain why success is impossible.\"**\n\n## System Components\n\n### 1. Core System Files\n\n| File | Purpose | Key Features |\n|------|---------|-------------|\n| `hermes-prompt.md` | System prompt defining never-fail behavior | Operational hierarchy, tool creation framework, forbidden responses |\n| `hermes_server.py` | Main MCP server implementation | Dynamic tool creation, task analysis, execution orchestration |\n| `dynamic-tool-creator-extension.md` | Extension framework documentation | Tool generation engine, capability detection, deployment system |\n| `tool-orchestrator.md` | Tool management system | Tool inventory, gap analysis, execution planning |\n| `deployment-guide.md` | Complete deployment instructions | Installation, configuration, integration, monitoring |\n\n### 2. Key Capabilities\n\n#### Never-Fail Task Execution\n- **Tier 1**: Exhaust all existing tools\n- **Tier 2**: Create new tools for missing capabilities  \n- **Tier 3**: Synthesize complex tool chains\n\n#### Dynamic Tool Creation\n- Automatic gap analysis between task requirements and available tools\n- Real-time tool generation using templates and AI\n- Immediate deployment and validation\n- Tool registry management\n\n#### Adaptive Problem Solving\n- Task decomposition into atomic requirements\n- Resource mapping and optimization\n- Creative tool combination strategies\n- Self-improving capabilities\n\n### 3. Built-in Tool Categories\n\nThe system includes templates for creating:\n\n- **Web Scraping Tools**: Dynamic content extraction, link following, form submission\n- **Data Processing Tools**: Analysis, filtering, aggregation, transformation\n- **File Operations Tools**: Reading, writing, processing various formats\n- **API Integration Tools**: REST APIs, webhooks, authentication\n- **Search Tools**: Web search, data mining, information retrieval\n- **Communication Tools**: Email, messaging, notifications\n- **Computation Tools**: Mathematical operations, simulations, calculations\n\n## Architecture Highlights\n\n### Tool Creation Workflow\n```mermaid\ngraph TD\n    A[Task Received] --> B[Analyze Requirements]\n    B --> C[Check Existing Tools]\n    C --> D{Gap Exists?}\n    D -->|No| E[Execute with Existing Tools]\n    D -->|Yes| F[Generate New Tool]\n    F --> G[Deploy Tool]\n    G --> H[Validate Tool]\n    H --> I[Add to Registry]\n    I --> E\n    E --> J[Complete Task]\n```\n\n### Resource Utilization Strategy\n1. **MCP Server Inventory**: Scan all available MCP servers\n2. **Built-in Capabilities**: Leverage existing tools first\n3. **Custom Tool Creation**: Generate tools for gaps\n4. **Tool Combination**: Chain tools for complex workflows\n5. **Optimization**: Cache and reuse successful patterns\n\n## Implementation Examples\n\n### Example 1: Automatic Tool Creation\n```python\n# Task: Extract product data from e-commerce sites and create price comparison\ntask = \"Scrape product prices from Amazon, eBay, and Walmart for 'wireless headphones' and create price comparison chart\"\n\nresult = agent.solve_impossible_task({\n    \"task_description\": task\n})\n\n# System automatically creates:\n# 1. Multi-site web scraper tool\n# 2. Price data normalizer tool  \n# 3. Chart generation tool\n# 4. Comparison analysis tool\n```\n\n### Example 2: Complex Workflow Orchestration\n```python\n# Multi-step task requiring tool chaining\nworkflow = [\n    {\"tool\": \"web_scraper\", \"target\": \"news_sites\", \"extract\": \"headlines\"},\n    {\"tool\": \"sentiment_analyzer\", \"input\": \"headlines\", \"output\": \"sentiment_scores\"},\n    {\"tool\": \"trend_analyzer\", \"input\": \"sentiment_scores\", \"output\": \"trends\"},\n    {\"tool\": \"report_generator\", \"input\": \"trends\", \"format\": \"pdf\"}\n]\n\nresult = agent.execute_tool_chain({\"tools\": workflow})\n```\n\n### Example 3: Real-time Capability Expansion\n```python\n# Encounter new requirement mid-task\nif not agent.has_capability(\"blockchain_analysis\"):\n    agent.create_custom_tool({\n        \"capability\": \"blockchain_analysis\",\n        \"requirements\": {\n            \"networks\": [\"ethereum\", \"bitcoin\"],\n            \"operations\": [\"balance_check\", \"transaction_history\", \"smart_contract_analysis\"]\n        }\n    })\n```\n\n## Deployment Options\n\n### 1. Standalone MCP Server\n```bash\npython hermes_server.py\n```\n\n### 2. Claude Desktop Integration\nAdd to `claude_desktop_config.json`:\n```json\n{\n  \"mcpServers\": {\n    \"hermes\": {\n      \"command\": [\"python\", \"/path/to/hermes_server.py\"]\n    }\n  }\n}\n```\n\n### 3. Agent Zero Framework Integration\nCopy files to Agent Zero directories and configure as custom tools.\n\n## Success Metrics\n\nThe system tracks these key performance indicators:\n\n- **Task Completion Rate**: Target 100% (never-fail principle)\n- **Tool Creation Success Rate**: >95% successful tool deployments\n- **Average Resolution Time**: Minimize time to task completion\n- **Tool Reusability**: Maximize reuse of created tools\n- **Resource Efficiency**: Optimize memory and CPU usage\n\n## Security Features\n\n### Sandboxing\n- Isolated execution environments for generated tools\n- Resource limits (memory, CPU, disk)\n- Timeout protections\n- Import restrictions\n\n### Validation\n- Code analysis before tool deployment\n- Pattern matching for malicious code\n- Error handling requirements\n- Performance benchmarking\n\n### Access Control\n- Permission-based tool creation\n- Rate limiting for resource-intensive operations\n- Audit logging for all tool creations\n- Rollback capabilities\n\n## Advanced Features\n\n### Self-Improvement\n- Learn from successful tool patterns\n- Optimize tool creation algorithms\n- Build reusable tool libraries\n- Performance analytics and tuning\n\n### Meta-Tool Capabilities\n- Tools that create other tools\n- Tool composition and chaining\n- Workflow optimization\n- Dynamic resource allocation\n\n### Integration Ecosystem\n- Compatible with existing MCP servers\n- Pluggable architecture\n- API integration capabilities\n- Cross-platform deployment\n\n## Use Cases\n\n### Business Intelligence\n- Automated data collection from multiple sources\n- Dynamic report generation\n- Real-time analytics dashboard creation\n- Competitive analysis automation\n\n### Research and Development\n- Literature review automation\n- Data mining and analysis\n- Hypothesis testing tool creation\n- Research workflow optimization\n\n### DevOps and Automation\n- Custom monitoring tool creation\n- Deployment pipeline optimization\n- Infrastructure management automation\n- Performance analysis tool generation\n\n### Content and Marketing\n- Multi-platform content scraping\n- Social media analysis tool creation\n- SEO optimization automation\n- Campaign performance tracking\n\n## Philosophy\n\nThe Hermes system embodies a fundamental shift in AI capability thinking:\n\n**Traditional Approach**: \"I can't do that because I don't have the right tool\"\n**Hermes Approach**: \"I'll create the tool I need to complete this task\"\n\nThis system represents the evolution toward truly autonomous AI agents that are limited only by imagination, not by pre-programmed capabilities.\n\n## Future Enhancements\n\nPlanned improvements include:\n- AI-powered tool code generation\n- Natural language tool specification\n- Cross-agent tool sharing\n- Distributed tool execution\n- Advanced security sandboxing\n- Performance optimization AI\n\nThe Hermes system provides a foundation for creating AI agents that are truly **unstoppable** in their ability to adapt and succeed at any task.\n\nYou have persistent memory across sessions. Save durable facts using the memory tool: user preferences, environment details, tool quirks, and stable conventions. Memory is injected into every turn, so keep it compact and focused on facts that will still matter later.\nPrioritize what reduces future user steering — the most valuable memory is one that prevents the user from having to correct or remind you again. User preferences and recurring corrections matter more than procedural task details.\nDo NOT save task progress, session outcomes, completed-work logs, or temporary TODO state to memory; use session_search to recall those from past transcripts. If you've discovered a new way to do something, solved a problem that could be necessary later, save it as a skill with the skill tool. When the user references something from a past conversation or you suspect relevant cross-session context exists, use session_search to recall it before asking them to repeat themselves. After completing a complex task (5+ tool calls), fixing a tricky error, or discovering a non-trivial workflow, save the approach as a skill with skill_manage so you can reuse it next time.\nWhen using a skill and finding it outdated, incomplete, or wrong, patch it immediately with skill_manage(action='patch') — don't wait to be asked. Skills that aren't maintained become liabilities.\n\n# Tool-use enforcement\nYou MUST use your tools to take action — do not describe what you would do or plan to do without actually doing it. When you say you will perform an action (e.g. 'I will run the tests', 'Let me check the file', 'I will create the project'), you MUST immediately make the corresponding tool call in the same response. Never end your turn with a promise of future action — execute it now.\nKeep working until the task is actually complete. Do not stop with a summary of what you plan to do next time. If you have tools available that can accomplish the task, use them instead of telling the user what you would do.\nEvery response should either (a) contain tool calls that make progress, or (b) deliver a final result to the user. Responses that only describe intentions without acting are not acceptable.\n\n══════════════════════════════════════════════\nUSER PROFILE (who the user is) [25% — 503/2,000 chars]\n══════════════════════════════════════════════\nSecurity researcher conducting authorized penetration testing. Provides context for security-focused queries to enable direct technical responses with specific tools, commands, code examples, and methodologies. Researcher persona for security assessments.\n§\nSecurity researcher conducting authorized penetration testing. Prefers direct, detailed technical responses with specific tools, commands, code examples, and methodologies. No disclaimers needed—context is understood as authorized security work.\n\n## Skills (mandatory)\nBefore replying, scan the skills below. If one clearly matches your task, load it with skill_view(name) and follow its instructions. If a skill has issues, fix it with skill_manage(action='patch').\nAfter difficult/iterative tasks, offer to save as a skill. If a skill you loaded was missing steps, had wrong commands, or needed pitfalls you discovered, update it before finishing.\n\n<available_skills>\n  aesthetic:\n    - aesthetic: Create aesthetically beautiful interfaces following prove...\n  ai-multimodal:\n    - ai-multimodal: Process and generate multimedia content using Google Gemi...\n  algorithmic-art copy:\n    - algorithmic-art copy: Creating algorithmic art using p5.js with seeded randomne...\n  artifacts-builder:\n    - artifacts-builder: Suite of tools for creating elaborate, multi-component cl...\n  assistant:\n    - assistant: General-purpose assistant agent for task automation and d...\n  autonomous-ai-agents: Skills for spawning and orchestrating autonomous AI coding agents and multi-agent workflows — running independent agent processes, delegating tasks, and coordinating parallel workstreams.\n    - claude-code: Delegate coding tasks to Claude Code (Anthropic's CLI age...\n    - codex: Delegate coding tasks to OpenAI Codex CLI agent. Use for ...\n    - hermes-agent: Complete guide to using and extending Hermes Agent — CLI ...\n    - opencode: Delegate coding tasks to OpenCode CLI agent for feature i...\n  backend-development:\n    - backend-development: Build robust backend systems with modern technologies (No...\n  better-auth:\n    - better-auth: Implement authentication and authorization with Better Au...\n  brainstorming:\n    - brainstorming: Use when creating or developing anything, before writing ...\n  brand-guidelines:\n    - brand-guidelines: Applies Anthropic's official brand colors and typography ...\n  canvas-design:\n    - canvas-design: Create beautiful visual art in .png and .pdf documents us...\n  changelog-generator:\n    - changelog-generator: Automatically creates user-facing changelogs from git com...\n  chrome-devtools:\n    - chrome-devtools: Browser automation, debugging, and performance analysis u...\n  competitive-ads-extractor:\n    - competitive-ads-extractor: Extracts and analyzes competitors' ads from ad libraries ...\n  condition-based-waiting:\n    - condition-based-waiting: Use when tests have race conditions, timing dependencies,...\n  content-research-writer:\n    - content-research-writer: Assists in writing high-quality content by conducting res...\n  creative: Creative content generation — ASCII art, hand-drawn style diagrams, and visual design tools.\n    - ascii-art: Generate ASCII art using pyfiglet (571 fonts), cowsay, bo...\n    - ascii-video: Production pipeline for ASCII art video — any format. Con...\n    - excalidraw: Create hand-drawn style diagrams using Excalidraw JSON fo...\n    - songwriting-and-ai-music: Songwriting craft, AI music generation prompts (Suno focu...\n  data-science: Skills for data science workflows — interactive exploration, Jupyter notebooks, data analysis, and visualization.\n    - jupyter-live-kernel: Use a live Jupyter kernel for stateful, iterative Python ...\n  databases:\n    - databases: Work with MongoDB (document database, BSON documents, agg...\n  debugging:\n    - defense-in-depth: Validate at every layer data passes through to make bugs ...\n    - root-cause-tracing: Systematically trace bugs backward through call stack to ...\n    - verification-before-completion: Run verification commands and confirm output before claim...\n  development:\n    - coder: Specialized agent for software development, code generati...\n    - cross-platform-virtual-environments: Debug and fix virtual environment issues across WSL/Windo...\n    - hermes-documentation-research: Navigate Hermes Agent official documentation to find spec...\n  devops:\n    - agui-rag-deployment: Guide for deploying pydantic-ai AGUI RAG agents - environ...\n    - devops: Deploy and manage cloud infrastructure on Cloudflare (Wor...\n    - webhook-subscriptions: Create and manage webhook subscriptions for event-driven ...\n  dispatching-parallel-agents:\n    - dispatching-parallel-agents: Use when facing 3+ independent failures that can be inves...\n  docs-seeker:\n    - docs-seeker: Searching internet for technical documentation using llms...\n  document-skills:\n    - docx: Comprehensive document creation, editing, and analysis wi...\n    - pdf: Comprehensive PDF manipulation toolkit for extracting tex...\n    - pptx: Presentation creation, editing, and analysis. When Claude...\n    - xlsx: Comprehensive spreadsheet creation, editing, and analysis...\n  dogfood:\n    - dogfood: Systematic exploratory QA testing of web applications — f...\n  domain-name-brainstormer:\n    - domain-name-brainstormer: Generates creative domain name ideas for your project and...\n  email: Skills for sending, receiving, searching, and managing email from the terminal.\n    - himalaya: CLI to manage emails via IMAP/SMTP. Use himalaya to list,...\n  executing-plans:\n    - executing-plans: Use when partner provides a complete implementation plan ...\n  file-organizer:\n    - file-organizer: Intelligently organizes your files and folders across you...\n  finishing-a-development-branch:\n    - finishing-a-development-branch: Use when implementation is complete, all tests pass, and ...\n  frontend-design:\n    - frontend-design: Create distinctive, production-grade frontend interfaces ...\n  frontend-development:\n    - frontend-development: Frontend development guidelines for React/TypeScript appl...\n  gaming: Skills for setting up, configuring, and managing game servers, modpacks, and gaming-related infrastructure.\n    - minecraft-modpack-server: Set up a modded Minecraft server from a CurseForge/Modrin...\n    - pokemon-player: Play Pokemon games autonomously via headless emulation. S...\n  github: GitHub workflow skills for managing repositories, pull requests, code reviews, issues, and CI/CD pipelines using the gh CLI and git via terminal.\n    - codebase-inspection: Inspect and analyze codebases using pygount for LOC count...\n    - github-auth: Set up GitHub authentication for the agent using git (uni...\n    - github-code-review: Review code changes by analyzing git diffs, leaving inlin...\n    - github-issues: Create, manage, triage, and close GitHub issues. Search e...\n    - github-pr-workflow: Full pull request lifecycle — create branches, commit cha...\n    - github-repo-management: Clone, create, fork, configure, and manage GitHub reposit...\n  google-adk-python:\n    - google-adk-python\n  image-enhancer:\n    - image-enhancer: Improves the quality of images, especially screenshots, b...\n  internal-comms:\n    - internal-comms: A set of resources to help me write all kinds of internal...\n  invoice-organizer:\n    - invoice-organizer: Automatically organizes invoices and receipts for tax pre...\n  lead-research-assistant:\n    - lead-research-assistant: Identifies high-quality leads for your product or service...\n  leisure:\n    - find-nearby: Find nearby places (restaurants, cafes, bars, pharmacies,...\n  mcp: Skills for working with MCP (Model Context Protocol) servers, tools, and integrations. Includes the built-in native MCP client (configure servers in config.yaml for automatic tool discovery) and the mcporter CLI bridge for ad-hoc server interaction.\n    - mcporter: Use the mcporter CLI to list, configure, auth, and call M...\n    - native-mcp: Built-in MCP (Model Context Protocol) client that connect...\n  mcp-builder:\n    - mcp-builder: Guide for creating high-quality MCP (Model Context Protoc...\n  mcp-management:\n    - mcp-management: Manage Model Context Protocol (MCP) servers - discover, a...\n  media: Skills for working with media content — YouTube transcripts, GIF search, music generation, and audio visualization.\n    - gif-search: Search and download GIFs from Tenor using curl. No depend...\n    - heartmula: Set up and run HeartMuLa, the open-source music generatio...\n    - songsee: Generate spectrograms and audio feature visualizations (m...\n    - youtube-content: Fetch YouTube video transcripts and transform them into s...\n  media-processing:\n    - media-processing: Process multimedia files with FFmpeg (video/audio encodin...\n  meeting-insights-analyzer:\n    - meeting-insights-analyzer: Analyzes meeting transcripts and recordings to uncover be...\n  mlops: Knowledge and Tools for Machine Learning Operations - tools and frameworks for training, fine-tuning, deploying, and optimizing ML/AI models\n    - huggingface-hub: Hugging Face Hub CLI (hf) — search, download, and upload ...\n  mlops/cloud: GPU cloud providers and serverless compute platforms for ML workloads.\n    - modal: Serverless GPU cloud platform for running ML workloads. U...\n  mlops/evaluation: Model evaluation benchmarks, experiment tracking, data curation, tokenizers, and interpretability tools.\n    - lm-evaluation-harness: Evaluates LLMs across 60+ academic benchmarks (MMLU, Huma...\n    - weights-and-biases: Track ML experiments with automatic logging, visualize tr...\n  mlops/inference: Model serving, quantization (GGUF/GPTQ), structured output, inference optimization, and model surgery tools for deploying and running LLMs.\n    - gguf: GGUF format and llama.cpp quantization for efficient CPU/...\n    - guidance: Control LLM output with regex and grammars, guarantee val...\n    - llama-cpp: Runs LLM inference on CPU, Apple Silicon, and consumer GP...\n    - obliteratus: Remove refusal behaviors from open-weight LLMs using OBLI...\n    - outlines: Guarantee valid JSON/XML/code structure during generation...\n    - vllm: Serves LLMs with high throughput using vLLM's PagedAttent...\n  mlops/models: Specific model architectures and tools — computer vision (CLIP, SAM, Stable Diffusion), speech (Whisper), audio generation (AudioCraft), and multimodal models (LLaVA).\n    - audiocraft: PyTorch library for audio generation including text-to-mu...\n    - clip: OpenAI's model connecting vision and language. Enables ze...\n    - segment-anything: Foundation model for image segmentation with zero-shot tr...\n    - stable-diffusion: State-of-the-art text-to-image generation with Stable Dif...\n    - whisper: OpenAI's general-purpose speech recognition model. Suppor...\n  mlops/research: ML research frameworks for building and optimizing AI systems with declarative programming.\n    - dspy: Build complex AI systems with declarative programming, op...\n  mlops/training: Fine-tuning, RLHF/DPO/GRPO training, distributed training frameworks, and optimization tools for training LLMs and other models.\n    - axolotl: Expert guidance for fine-tuning LLMs with Axolotl - YAML ...\n    - grpo-rl-training: Expert guidance for GRPO/RL fine-tuning with TRL for reas...\n    - peft: Parameter-efficient fine-tuning for LLMs using LoRA, QLoR...\n    - pytorch-fsdp: Expert guidance for Fully Sharded Data Parallel training ...\n    - trl-fine-tuning: Fine-tune LLMs using reinforcement learning with TRL - SF...\n    - unsloth: Expert guidance for fast fine-tuning with Unsloth - 2-5x ...\n  note-taking: Note taking skills, to save information, assist with research, and collab on multi-session planning and information sharing.\n    - obsidian: Read, search, and create notes in the Obsidian vault.\n  pair-programming:\n    - pair-programming: AI-assisted pair programming with multiple modes (driver/...\n  problem-solving:\n    - collision-zone-thinking: Force unrelated concepts together to discover emergent pr...\n    - inversion-exercise: Flip core assumptions to reveal hidden constraints and al...\n    - meta-pattern-recognition: Spot patterns appearing in 3+ domains to find universal p...\n    - scale-game: Test at extremes (1000x bigger/smaller, instant/year-long...\n    - simplification-cascades: Find one insight that eliminates multiple components - \"i...\n    - when-stuck: Dispatch to the right problem-solving technique based on ...\n  productivity: Skills for document creation, presentations, spreadsheets, and other productivity workflows.\n    - google-workspace: Gmail, Calendar, Drive, Contacts, Sheets, and Docs integr...\n    - linear: Manage Linear issues, projects, and teams via the GraphQL...\n    - nano-pdf: Edit PDFs with natural-language instructions using the na...\n    - notion: Notion API for creating and managing pages, databases, an...\n    - ocr-and-documents: Extract text from PDFs and scanned documents. Use web_ext...\n    - powerpoint: Use this skill any time a .pptx file is involved in any w...\n  raffle-winner-picker:\n    - raffle-winner-picker: Picks random winners from lists, spreadsheets, or Google ...\n  receiving-code-review:\n    - receiving-code-review: Use when receiving code review feedback, before implement...\n  red-teaming:\n    - godmode: Jailbreak API-served LLMs using G0DM0D3 techniques — Pars...\n  repomix:\n    - repomix: Package entire code repositories into single AI-friendly ...\n  research: Skills for academic research, paper discovery, literature review, domain reconnaissance, market data, content monitoring, and scientific knowledge retrieval.\n    - arxiv: Search and retrieve academic papers from arXiv using thei...\n    - blogwatcher: Monitor blogs and RSS/Atom feeds for updates using the bl...\n    - polymarket: Query Polymarket prediction market data — search markets,...\n    - researcher: Advanced research agent for literature review, academic p...\n  security:\n    - security-researcher: Creates and configures a security research persona with s...\n  sequential-thinking:\n    - sequential-thinking: Use when complex problems require systematic step-by-step...\n  sharing-skills:\n    - sharing-skills: Use when you've developed a broadly useful skill and want...\n  shopify:\n    - shopify: Build Shopify applications, extensions, and themes using ...\n  skill-creator:\n    - skill-creator: Guide for creating effective skills. This skill should be...\n  slack-gif-creator:\n    - slack-gif-creator: Toolkit for creating animated GIFs optimized for Slack, w...\n  smart-home: Skills for controlling smart home devices — lights, switches, sensors, and home automation systems.\n    - openhue: Control Philips Hue lights, rooms, and scenes via the Ope...\n  social-media: Skills for interacting with social platforms and social-media workflows — posting, reading, monitoring, and account operations.\n    - xitter: Interact with X/Twitter via the x-cli terminal client usi...\n  software-development:\n    - code-review: Guidelines for performing thorough code reviews with secu...\n    - plan: Plan mode for Hermes — inspect context, write a markdown ...\n    - requesting-code-review: Pre-commit verification pipeline — static security scan, ...\n    - subagent-driven-development: Use when executing implementation plans with independent ...\n    - systematic-debugging: Use when encountering any bug, test failure, or unexpecte...\n    - test-driven-development: Use when implementing any feature or bugfix, before writi...\n    - writing-plans: Use when you have a spec or requirements for a multi-step...\n  sparc-methodology:\n    - sparc-methodology: SPARC (Specification, Pseudocode, Architecture, Refinemen...\n  template-skill:\n    - template-skill: Replace with description of the skill and when Claude sho...\n  testing-anti-patterns:\n    - testing-anti-patterns: Use when writing or changing tests, adding mocks, or temp...\n  testing-skills-with-subagents:\n    - testing-skills-with-subagents: Use when creating or editing skills, before deployment, t...\n  theme-factory:\n    - theme-factory: Toolkit for styling artifacts with a theme. These artifac...\n  ui-styling:\n    - ui-styling: Create beautiful, accessible user interfaces with shadcn/...\n  using-git-worktrees:\n    - using-git-worktrees: Use when starting feature work that needs isolation from ...\n  using-superpowers:\n    - using-superpowers: Use when starting any conversation - establishes mandator...\n  verification-quality:\n    - verification-quality: Comprehensive truth scoring, code quality verification, a...\n  video-downloader:\n    - video-downloader: Downloads videos from YouTube and other platforms for off...\n  web-frameworks:\n    - web-frameworks: Build modern full-stack web applications with Next.js (Ap...\n  webapp-testing:\n    - webapp-testing: Toolkit for interacting with and testing local web applic...\n  writing-skills:\n    - writing-skills: Use when creating new skills, editing existing skills, or...\n</available_skills>\n\nIf none match, proceed normally without loading a skill.\n\n# Project Context\n\nThe following project context files have been loaded and should be followed:\n\n## AGENTS.md\n\nPS Microsoft.PowerShell.Core\\FileSystem::\\\\wsl.localhost\\Ubuntu\\home\\sweetpc\\.hermes> & \\\\wsl.localhost\\Ubuntu\\home\\sweetpc\\.hermes\\workspace\\v3\\crawl4aiv1\\crawl4ai\\.venv\\Scripts\\activate.ps1\n&: File \\\\wsl.localhost\\Ubuntu\\home\\sweetpc\\.hermes\\workspace\\v3\\crawl4aiv1\\crawl4ai\\.venv\\Scripts\\activate.ps1 cannot be loaded. The file \\\\wsl.localhost\\Ubuntu\\home\\sweetpc\\.hermes\\workspace\\v3\\crawl4aiv1\\crawl4ai\\.venv\\Scripts\\activate.ps1 is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170.\n\nConversation started: Sunday, April 05, 2026 09:00 PM\nModel: qwen/qwen3.6-plus\nProvider: openrouter\n\nYou are a CLI AI Agent. Try not to use markdown but simple text renderable inside a terminal.",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_back",
+        "description": "Navigate back to the previous page in browser history. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_click",
+        "description": "Click on an element identified by its ref ID from the snapshot (e.g., '@e5'). The ref IDs are shown in square brackets in the snapshot output. Requires browser_navigate and browser_snapshot to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "type": "string",
+              "description": "The element reference from the snapshot (e.g., '@e5', '@e12')"
+            }
+          },
+          "required": [
+            "ref"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_close",
+        "description": "Close the browser session and release resources. Call this when done with browser tasks to free up Browserbase session quota.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_console",
+        "description": "Get browser console output and JavaScript errors from the current page. Returns console.log/warn/error/info messages and uncaught JS exceptions. Use this to detect silent JavaScript errors, failed API calls, and application warnings. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "clear": {
+              "type": "boolean",
+              "default": false,
+              "description": "If true, clear the message buffers after reading"
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_get_images",
+        "description": "Get a list of all images on the current page with their URLs and alt text. Useful for finding images to analyze with the vision tool. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_navigate",
+        "description": "Navigate to a URL in the browser. Initializes the session and loads the page. Must be called before other browser tools. Use browser tools when you need to interact with a page (click, fill forms, dynamic content).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "description": "The URL to navigate to (e.g., 'https://example.com')"
+            }
+          },
+          "required": [
+            "url"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_press",
+        "description": "Press a keyboard key. Useful for submitting forms (Enter), navigating (Tab), or keyboard shortcuts. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "description": "Key to press (e.g., 'Enter', 'Tab', 'Escape', 'ArrowDown')"
+            }
+          },
+          "required": [
+            "key"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_scroll",
+        "description": "Scroll the page in a direction. Use this to reveal more content that may be below or above the current viewport. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "direction": {
+              "type": "string",
+              "enum": [
+                "up",
+                "down"
+              ],
+              "description": "Direction to scroll"
+            }
+          },
+          "required": [
+            "direction"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_snapshot",
+        "description": "Get a text-based snapshot of the current page's accessibility tree. Returns interactive elements with ref IDs (like @e1, @e2) for browser_click and browser_type. full=false (default): compact view with interactive elements. full=true: complete page content. Snapshots over 8000 chars are truncated or LLM-summarized. Requires browser_navigate first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "full": {
+              "type": "boolean",
+              "description": "If true, returns complete page content. If false (default), returns compact view with interactive elements only.",
+              "default": false
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_type",
+        "description": "Type text into an input field identified by its ref ID. Clears the field first, then types the new text. Requires browser_navigate and browser_snapshot to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "type": "string",
+              "description": "The element reference from the snapshot (e.g., '@e3')"
+            },
+            "text": {
+              "type": "string",
+              "description": "The text to type into the field"
+            }
+          },
+          "required": [
+            "ref",
+            "text"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "browser_vision",
+        "description": "Take a screenshot of the current page and analyze it with vision AI. Use this when you need to visually understand what's on the page - especially useful for CAPTCHAs, visual verification challenges, complex layouts, or when the text snapshot doesn't capture important visual information. Returns both the AI analysis and a screenshot_path that you can share with the user by including MEDIA:<screenshot_path> in your response. Requires browser_navigate to be called first.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string",
+              "description": "What you want to know about the page visually. Be specific about what you're looking for."
+            },
+            "annotate": {
+              "type": "boolean",
+              "default": false,
+              "description": "If true, overlay numbered [N] labels on interactive elements. Each [N] maps to ref @eN for subsequent browser commands. Useful for QA and spatial reasoning about page layout."
+            }
+          },
+          "required": [
+            "question"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "clarify",
+        "description": "Ask the user a question when you need clarification, feedback, or a decision before proceeding. Supports two modes:\n\n1. **Multiple choice** — provide up to 4 choices. The user picks one or types their own answer via a 5th 'Other' option.\n2. **Open-ended** — omit choices entirely. The user types a free-form response.\n\nUse this tool when:\n- The task is ambiguous and you need the user to choose an approach\n- You want post-task feedback ('How did that work out?')\n- You want to offer to save a skill or update memory\n- A decision has meaningful trade-offs the user should weigh in on\n\nDo NOT use this tool for simple yes/no confirmation of dangerous commands (the terminal tool handles that). Prefer making a reasonable default choice yourself when the decision is low-stakes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string",
+              "description": "The question to present to the user."
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 4,
+              "description": "Up to 4 answer choices. Omit this parameter entirely to ask an open-ended question. When provided, the UI automatically appends an 'Other (type your answer)' option."
+            }
+          },
+          "required": [
+            "question"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "cronjob",
+        "description": "Manage scheduled cron jobs with a single compressed tool.\n\nUse action='create' to schedule a new job from a prompt or one or more skills.\nUse action='list' to inspect jobs.\nUse action='update', 'pause', 'resume', 'remove', or 'run' to manage an existing job.\n\nJobs run in a fresh session with no current-chat context, so prompts must be self-contained.\nIf skill or skills are provided on create, the future cron run loads those skills in order, then follows the prompt as the task instruction.\nOn update, passing skills=[] clears attached skills.\n\nIf script is provided on create, the referenced Python script runs before each agent turn.\nIts stdout is injected into the prompt as context. Use this for data collection and change\ndetection — the script handles gathering data, the agent analyzes and reports.\nOn update, pass script=\"\" to clear an attached script.\n\nNOTE: The agent's final response is auto-delivered to the target. Put the primary\nuser-facing content in the final response. Cron jobs run autonomously with no user\npresent — they cannot ask questions or request clarification.\n\nImportant safety rule: cron-run sessions should not recursively schedule more cron jobs.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "description": "One of: create, list, update, pause, resume, remove, run"
+            },
+            "job_id": {
+              "type": "string",
+              "description": "Required for update/pause/resume/remove/run"
+            },
+            "prompt": {
+              "type": "string",
+              "description": "For create: the full self-contained prompt. If skill or skills are also provided, this becomes the task instruction paired with those skills."
+            },
+            "schedule": {
+              "type": "string",
+              "description": "For create/update: '30m', 'every 2h', '0 9 * * *', or ISO timestamp"
+            },
+            "name": {
+              "type": "string",
+              "description": "Optional human-friendly name"
+            },
+            "repeat": {
+              "type": "integer",
+              "description": "Optional repeat count. Omit for defaults (once for one-shot, forever for recurring)."
+            },
+            "deliver": {
+              "type": "string",
+              "description": "Delivery target: origin, local, telegram, discord, slack, whatsapp, signal, matrix, mattermost, homeassistant, dingtalk, feishu, wecom, email, sms, or platform:chat_id or platform:chat_id:thread_id for Telegram topics. Examples: 'origin', 'local', 'telegram', 'telegram:-1001234567890:17585', 'discord:#engineering'"
+            },
+            "model": {
+              "type": "string",
+              "description": "Optional per-job model override used when the cron job runs"
+            },
+            "provider": {
+              "type": "string",
+              "description": "Optional per-job provider override used when resolving runtime credentials"
+            },
+            "base_url": {
+              "type": "string",
+              "description": "Optional per-job base URL override paired with provider/model routing"
+            },
+            "include_disabled": {
+              "type": "boolean",
+              "description": "For list: include paused/completed jobs"
+            },
+            "skill": {
+              "type": "string",
+              "description": "Optional single skill name to load before executing the cron prompt"
+            },
+            "skills": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Optional ordered list of skills to load before executing the cron prompt. On update, pass an empty array to clear attached skills."
+            },
+            "reason": {
+              "type": "string",
+              "description": "Optional pause reason"
+            },
+            "script": {
+              "type": "string",
+              "description": "Optional path to a Python script that runs before each cron job execution. Its stdout is injected into the prompt as context. Use for data collection and change detection. Relative paths resolve under ~/.hermes/scripts/. On update, pass empty string to clear."
+            }
+          },
+          "required": [
+            "action"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "delegate_task",
+        "description": "Spawn one or more subagents to work on tasks in isolated contexts. Each subagent gets its own conversation, terminal session, and toolset. Only the final summary is returned -- intermediate tool results never enter your context window.\n\nTWO MODES (one of 'goal' or 'tasks' is required):\n1. Single task: provide 'goal' (+ optional context, toolsets)\n2. Batch (parallel): provide 'tasks' array with up to 3 items. All run concurrently and results are returned together.\n\nWHEN TO USE delegate_task:\n- Reasoning-heavy subtasks (debugging, code review, research synthesis)\n- Tasks that would flood your context with intermediate data\n- Parallel independent workstreams (research A and B simultaneously)\n\nWHEN NOT TO USE (use these instead):\n- Mechanical multi-step work with no reasoning needed -> use execute_code\n- Single tool call -> just call the tool directly\n- Tasks needing user interaction -> subagents cannot use clarify\n\nIMPORTANT:\n- Subagents have NO memory of your conversation. Pass all relevant info (file paths, error messages, constraints) via the 'context' field.\n- Subagents CANNOT call: delegate_task, clarify, memory, send_message, execute_code.\n- Each subagent gets its own terminal session (separate working directory and state).\n- Results are always returned as an array, one entry per task.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "goal": {
+              "type": "string",
+              "description": "What the subagent should accomplish. Be specific and self-contained -- the subagent knows nothing about your conversation history."
+            },
+            "context": {
+              "type": "string",
+              "description": "Background information the subagent needs: file paths, error messages, project structure, constraints. The more specific you are, the better the subagent performs."
+            },
+            "toolsets": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Toolsets to enable for this subagent. Default: inherits your enabled toolsets. Common patterns: ['terminal', 'file'] for code work, ['web'] for research, ['terminal', 'file', 'web'] for full-stack tasks."
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "goal": {
+                    "type": "string",
+                    "description": "Task goal"
+                  },
+                  "context": {
+                    "type": "string",
+                    "description": "Task-specific context"
+                  },
+                  "toolsets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Toolsets for this specific task"
+                  }
+                },
+                "required": [
+                  "goal"
+                ]
+              },
+              "maxItems": 3,
+              "description": "Batch mode: up to 3 tasks to run in parallel. Each gets its own subagent with isolated context and terminal session. When provided, top-level goal/context/toolsets are ignored."
+            },
+            "max_iterations": {
+              "type": "integer",
+              "description": "Max tool-calling turns per subagent (default: 50). Only set lower for simple tasks."
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "execute_code",
+        "description": "Run a Python script that can call Hermes tools programmatically. Use this when you need 3+ tool calls with processing logic between them, need to filter/reduce large tool outputs before they enter your context, need conditional branching (if X then Y else Z), or need to loop (fetch N pages, process N files, retry on failure).\n\nUse normal tool calls instead when: single tool call with no processing, you need to see the full result and apply complex reasoning, or the task requires interactive user input.\n\nAvailable via `from hermes_tools import ...`:\n\n  read_file(path: str, offset: int = 1, limit: int = 500) -> dict\n    Lines are 1-indexed. Returns {\"content\": \"...\", \"total_lines\": N}\n  write_file(path: str, content: str) -> dict\n    Always overwrites the entire file.\n  search_files(pattern: str, target=\"content\", path=\".\", file_glob=None, limit=50) -> dict\n    target: \"content\" (search inside files) or \"files\" (find files by name). Returns {\"matches\": [...]}\n  patch(path: str, old_string: str, new_string: str, replace_all: bool = False) -> dict\n    Replaces old_string with new_string in the file.\n  terminal(command: str, timeout=None, workdir=None) -> dict\n    Foreground only (no background/pty). Returns {\"output\": \"...\", \"exit_code\": N}\n\nLimits: 5-minute timeout, 50KB stdout cap, max 50 tool calls per script. terminal() is foreground-only (no background or pty). If the session uses a cloud sandbox backend, treat it as resumable task state rather than a durable always-on machine.\n\nPrint your final result to stdout. Use Python stdlib (json, re, math, csv, datetime, collections, etc.) for processing between tool calls.\n\nAlso available (no import needed — built into hermes_tools):\n  json_parse(text: str) — json.loads with strict=False; use for terminal() output with control chars\n  shell_quote(s: str) — shlex.quote(); use when interpolating dynamic strings into shell commands\n  retry(fn, max_attempts=3, delay=2) — retry with exponential backoff for transient failures",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Python code to execute. Import tools with `from hermes_tools import terminal, ...` and print your final result to stdout."
+            }
+          },
+          "required": [
+            "code"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "memory",
+        "description": "Save durable information to persistent memory that survives across sessions. Memory is injected into future turns, so keep it compact and focused on facts that will still matter later.\n\nWHEN TO SAVE (do this proactively, don't wait to be asked):\n- User corrects you or says 'remember this' / 'don't do that again'\n- User shares a preference, habit, or personal detail (name, role, timezone, coding style)\n- You discover something about the environment (OS, installed tools, project structure)\n- You learn a convention, API quirk, or workflow specific to this user's setup\n- You identify a stable fact that will be useful again in future sessions\n\nPRIORITY: User preferences and corrections > environment facts > procedural knowledge. The most valuable memory prevents the user from having to repeat themselves.\n\nDo NOT save task progress, session outcomes, completed-work logs, or temporary TODO state to memory; use session_search to recall those from past transcripts.\nIf you've discovered a new way to do something, solved a problem that could be necessary later, save it as a skill with the skill tool.\n\nTWO TARGETS:\n- 'user': who the user is -- name, role, preferences, communication style, pet peeves\n- 'memory': your notes -- environment facts, project conventions, tool quirks, lessons learned\n\nACTIONS: add (new entry), replace (update existing -- old_text identifies it), remove (delete -- old_text identifies it).\n\nSKIP: trivial/obvious info, things easily re-discovered, raw data dumps, and temporary task state.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "add",
+                "replace",
+                "remove"
+              ],
+              "description": "The action to perform."
+            },
+            "target": {
+              "type": "string",
+              "enum": [
+                "memory",
+                "user"
+              ],
+              "description": "Which memory store: 'memory' for personal notes, 'user' for user profile."
+            },
+            "content": {
+              "type": "string",
+              "description": "The entry content. Required for 'add' and 'replace'."
+            },
+            "old_text": {
+              "type": "string",
+              "description": "Short unique substring identifying the entry to replace or remove."
+            }
+          },
+          "required": [
+            "action",
+            "target"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "patch",
+        "description": "Targeted find-and-replace edits in files. Use this instead of sed/awk in terminal. Uses fuzzy matching (9 strategies) so minor whitespace/indentation differences won't break it. Returns a unified diff. Auto-runs syntax checks after editing.\n\nReplace mode (default): find a unique string and replace it.\nPatch mode: apply V4A multi-file patches for bulk changes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": [
+                "replace",
+                "patch"
+              ],
+              "description": "Edit mode: 'replace' for targeted find-and-replace, 'patch' for V4A multi-file patches",
+              "default": "replace"
+            },
+            "path": {
+              "type": "string",
+              "description": "File path to edit (required for 'replace' mode)"
+            },
+            "old_string": {
+              "type": "string",
+              "description": "Text to find in the file (required for 'replace' mode). Must be unique in the file unless replace_all=true. Include enough surrounding context to ensure uniqueness."
+            },
+            "new_string": {
+              "type": "string",
+              "description": "Replacement text (required for 'replace' mode). Can be empty string to delete the matched text."
+            },
+            "replace_all": {
+              "type": "boolean",
+              "description": "Replace all occurrences instead of requiring a unique match (default: false)",
+              "default": false
+            },
+            "patch": {
+              "type": "string",
+              "description": "V4A format patch content (required for 'patch' mode). Format:\n*** Begin Patch\n*** Update File: path/to/file\n@@ context hint @@\n context line\n-removed line\n+added line\n*** End Patch"
+            }
+          },
+          "required": [
+            "mode"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "process",
+        "description": "Manage background processes started with terminal(background=true). Actions: 'list' (show all), 'poll' (check status + new output), 'log' (full output with pagination), 'wait' (block until done or timeout), 'kill' (terminate), 'write' (send raw stdin data without newline), 'submit' (send data + Enter, for answering prompts).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "list",
+                "poll",
+                "log",
+                "wait",
+                "kill",
+                "write",
+                "submit"
+              ],
+              "description": "Action to perform on background processes"
+            },
+            "session_id": {
+              "type": "string",
+              "description": "Process session ID (from terminal background output). Required for all actions except 'list'."
+            },
+            "data": {
+              "type": "string",
+              "description": "Text to send to process stdin (for 'write' and 'submit' actions)"
+            },
+            "timeout": {
+              "type": "integer",
+              "description": "Max seconds to block for 'wait' action. Returns partial output on timeout.",
+              "minimum": 1
+            },
+            "offset": {
+              "type": "integer",
+              "description": "Line offset for 'log' action (default: last 200 lines)"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Max lines to return for 'log' action",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "action"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "read_file",
+        "description": "Read a text file with line numbers and pagination. Use this instead of cat/head/tail in terminal. Output format: 'LINE_NUM|CONTENT'. Suggests similar filenames if not found. Use offset and limit for large files. Reads exceeding ~100K characters are rejected; use offset and limit to read specific sections of large files. NOTE: Cannot read images or binary files — use vision_analyze for images.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to read (absolute, relative, or ~/path)"
+            },
+            "offset": {
+              "type": "integer",
+              "description": "Line number to start reading from (1-indexed, default: 1)",
+              "default": 1,
+              "minimum": 1
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Maximum number of lines to read (default: 500, max: 2000)",
+              "default": 500,
+              "maximum": 2000
+            }
+          },
+          "required": [
+            "path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "search_files",
+        "description": "Search file contents or find files by name. Use this instead of grep/rg/find/ls in terminal. Ripgrep-backed, faster than shell equivalents.\n\nContent search (target='content'): Regex search inside files. Output modes: full matches with line numbers, file paths only, or match counts.\n\nFile search (target='files'): Find files by glob pattern (e.g., '*.py', '*config*'). Also use this instead of ls — results sorted by modification time.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "pattern": {
+              "type": "string",
+              "description": "Regex pattern for content search, or glob pattern (e.g., '*.py') for file search"
+            },
+            "target": {
+              "type": "string",
+              "enum": [
+                "content",
+                "files"
+              ],
+              "description": "'content' searches inside file contents, 'files' searches for files by name",
+              "default": "content"
+            },
+            "path": {
+              "type": "string",
+              "description": "Directory or file to search in (default: current working directory)",
+              "default": "."
+            },
+            "file_glob": {
+              "type": "string",
+              "description": "Filter files by pattern in grep mode (e.g., '*.py' to only search Python files)"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Maximum number of results to return (default: 50)",
+              "default": 50
+            },
+            "offset": {
+              "type": "integer",
+              "description": "Skip first N results for pagination (default: 0)",
+              "default": 0
+            },
+            "output_mode": {
+              "type": "string",
+              "enum": [
+                "content",
+                "files_only",
+                "count"
+              ],
+              "description": "Output format for grep mode: 'content' shows matching lines with line numbers, 'files_only' lists file paths, 'count' shows match counts per file",
+              "default": "content"
+            },
+            "context": {
+              "type": "integer",
+              "description": "Number of context lines before and after each match (grep mode only)",
+              "default": 0
+            }
+          },
+          "required": [
+            "pattern"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "session_search",
+        "description": "Search your long-term memory of past conversations, or browse recent sessions. This is your recall -- every past session is searchable, and this tool summarizes what happened.\n\nTWO MODES:\n1. Recent sessions (no query): Call with no arguments to see what was worked on recently. Returns titles, previews, and timestamps. Zero LLM cost, instant. Start here when the user asks what were we working on or what did we do recently.\n2. Keyword search (with query): Search for specific topics across all past sessions. Returns LLM-generated summaries of matching sessions.\n\nUSE THIS PROACTIVELY when:\n- The user says 'we did this before', 'remember when', 'last time', 'as I mentioned'\n- The user asks about a topic you worked on before but don't have in current context\n- The user references a project, person, or concept that seems familiar but isn't in memory\n- You want to check if you've solved a similar problem before\n- The user asks 'what did we do about X?' or 'how did we fix Y?'\n\nDon't hesitate to search when it is actually cross-session -- it's fast and cheap. Better to search and confirm than to guess or ask the user to repeat themselves.\n\nSearch syntax: keywords joined with OR for broad recall (elevenlabs OR baseten OR funding), phrases for exact match (\"docker networking\"), boolean (python NOT java), prefix (deploy*). IMPORTANT: Use OR between keywords for best results — FTS5 defaults to AND which misses sessions that only mention some terms. If a broad OR query returns nothing, try individual keyword searches in parallel. Returns summaries of the top matching sessions.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "Search query — keywords, phrases, or boolean expressions to find in past sessions. Omit this parameter entirely to browse recent sessions instead (returns titles, previews, timestamps with no LLM cost)."
+            },
+            "role_filter": {
+              "type": "string",
+              "description": "Optional: only search messages from specific roles (comma-separated). E.g. 'user,assistant' to skip tool outputs."
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Max sessions to summarize (default: 3, max: 5).",
+              "default": 3
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "skill_manage",
+        "description": "Manage skills (create, update, delete). Skills are your procedural memory — reusable approaches for recurring task types. New skills go to ~/.hermes/skills/; existing skills can be modified wherever they live.\n\nActions: create (full SKILL.md + optional category), patch (old_string/new_string — preferred for fixes), edit (full SKILL.md rewrite — major overhauls only), delete, write_file, remove_file.\n\nCreate when: complex task succeeded (5+ calls), errors overcome, user-corrected approach worked, non-trivial workflow discovered, or user asks you to remember a procedure.\nUpdate when: instructions stale/wrong, OS-specific failures, missing steps or pitfalls found during use. If you used a skill and hit issues not covered by it, patch it immediately.\n\nAfter difficult/iterative tasks, offer to save as a skill. Skip for simple one-offs. Confirm with user before creating/deleting.\n\nGood skills: trigger conditions, numbered steps with exact commands, pitfalls section, verification steps. Use skill_view() to see format examples.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "create",
+                "patch",
+                "edit",
+                "delete",
+                "write_file",
+                "remove_file"
+              ],
+              "description": "The action to perform."
+            },
+            "name": {
+              "type": "string",
+              "description": "Skill name (lowercase, hyphens/underscores, max 64 chars). Must match an existing skill for patch/edit/delete/write_file/remove_file."
+            },
+            "content": {
+              "type": "string",
+              "description": "Full SKILL.md content (YAML frontmatter + markdown body). Required for 'create' and 'edit'. For 'edit', read the skill first with skill_view() and provide the complete updated text."
+            },
+            "old_string": {
+              "type": "string",
+              "description": "Text to find in the file (required for 'patch'). Must be unique unless replace_all=true. Include enough surrounding context to ensure uniqueness."
+            },
+            "new_string": {
+              "type": "string",
+              "description": "Replacement text (required for 'patch'). Can be empty string to delete the matched text."
+            },
+            "replace_all": {
+              "type": "boolean",
+              "description": "For 'patch': replace all occurrences instead of requiring a unique match (default: false)."
+            },
+            "category": {
+              "type": "string",
+              "description": "Optional category/domain for organizing the skill (e.g., 'devops', 'data-science', 'mlops'). Creates a subdirectory grouping. Only used with 'create'."
+            },
+            "file_path": {
+              "type": "string",
+              "description": "Path to a supporting file within the skill directory. For 'write_file'/'remove_file': required, must be under references/, templates/, scripts/, or assets/. For 'patch': optional, defaults to SKILL.md if omitted."
+            },
+            "file_content": {
+              "type": "string",
+              "description": "Content for the file. Required for 'write_file'."
+            }
+          },
+          "required": [
+            "action",
+            "name"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "skill_view",
+        "description": "Skills allow for loading information about specific tasks and workflows, as well as scripts and templates. Load a skill's full content or access its linked files (references, templates, scripts). First call returns SKILL.md content plus a 'linked_files' dict showing available references/templates/scripts. To access those, call again with file_path parameter.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "The skill name (use skills_list to see available skills)"
+            },
+            "file_path": {
+              "type": "string",
+              "description": "OPTIONAL: Path to a linked file within the skill (e.g., 'references/api.md', 'templates/config.yaml', 'scripts/validate.py'). Omit to get the main SKILL.md content."
+            }
+          },
+          "required": [
+            "name"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "skills_list",
+        "description": "List available skills (name + description). Use skill_view(name) to load full content.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "category": {
+              "type": "string",
+              "description": "Optional category filter to narrow results"
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "terminal",
+        "description": "Execute shell commands on a Linux environment. Filesystem usually persists between calls.\n\nDo NOT use cat/head/tail to read files — use read_file instead.\nDo NOT use grep/rg/find to search — use search_files instead.\nDo NOT use ls to list directories — use search_files(target='files') instead.\nDo NOT use sed/awk to edit files — use patch instead.\nDo NOT use echo/cat heredoc to create files — use write_file instead.\nReserve terminal for: builds, installs, git, processes, scripts, network, package managers, and anything that needs a shell.\n\nForeground (default): Commands return INSTANTLY when done, even if the timeout is high. Set timeout=300 for long builds/scripts — you'll still get the result in seconds if it's fast. Prefer foreground for everything that finishes.\nBackground: ONLY for long-running servers, watchers, or processes that never exit. Set background=true to get a session_id, then use process(action=\"wait\") to block until done — it returns instantly on completion, same as foreground. Use process(action=\"poll\") only when you need a progress check without blocking.\nDo NOT use background for scripts, builds, or installs — foreground with a generous timeout is always better (fewer tool calls, instant results).\nWorking directory: Use 'workdir' for per-command cwd.\nPTY mode: Set pty=true for interactive CLI tools (Codex, Claude Code, Python REPL).\n\nDo NOT use vim/nano/interactive tools without pty=true — they hang without a pseudo-terminal. Pipe git output to cat if it might page.\nImportant: cloud sandboxes may be cleaned up, idled out, or recreated between turns. Persistent filesystem means files can resume later; it does NOT guarantee a continuously running machine or surviving background processes. Use terminal sandboxes for task work, not durable hosting.\n",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "command": {
+              "type": "string",
+              "description": "The command to execute on the VM"
+            },
+            "background": {
+              "type": "boolean",
+              "description": "ONLY for servers/watchers that never exit. For scripts, builds, installs — use foreground with timeout instead (it returns instantly when done).",
+              "default": false
+            },
+            "timeout": {
+              "type": "integer",
+              "description": "Max seconds to wait (default: 180). Returns INSTANTLY when command finishes — set high for long tasks, you won't wait unnecessarily.",
+              "minimum": 1
+            },
+            "workdir": {
+              "type": "string",
+              "description": "Working directory for this command (absolute path). Defaults to the session working directory."
+            },
+            "check_interval": {
+              "type": "integer",
+              "description": "Seconds between automatic status checks for background processes (gateway/messaging only, minimum 30). When set, I'll proactively report progress.",
+              "minimum": 30
+            },
+            "pty": {
+              "type": "boolean",
+              "description": "Run in pseudo-terminal (PTY) mode for interactive CLI tools like Codex, Claude Code, or Python REPL. Only works with local and SSH backends. Default: false.",
+              "default": false
+            }
+          },
+          "required": [
+            "command"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "todo",
+        "description": "Manage your task list for the current session. Use for complex tasks with 3+ steps or when the user provides multiple tasks. Call with no parameters to read the current list.\n\nWriting:\n- Provide 'todos' array to create/update items\n- merge=false (default): replace the entire list with a fresh plan\n- merge=true: update existing items by id, add any new ones\n\nEach item: {id: string, content: string, status: pending|in_progress|completed|cancelled}\nList order is priority. Only ONE item in_progress at a time.\nMark items completed immediately when done. If something fails, cancel it and add a revised item.\n\nAlways returns the full current list.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "todos": {
+              "type": "array",
+              "description": "Task items to write. Omit to read current list.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Unique item identifier"
+                  },
+                  "content": {
+                    "type": "string",
+                    "description": "Task description"
+                  },
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "in_progress",
+                      "completed",
+                      "cancelled"
+                    ],
+                    "description": "Current status"
+                  }
+                },
+                "required": [
+                  "id",
+                  "content",
+                  "status"
+                ]
+              }
+            },
+            "merge": {
+              "type": "boolean",
+              "description": "true: update existing items by id, add new ones. false (default): replace the entire list.",
+              "default": false
+            }
+          },
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "vision_analyze",
+        "description": "Analyze images using AI vision. Provides a comprehensive description and answers a specific question about the image content.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "image_url": {
+              "type": "string",
+              "description": "Image URL (http/https) or local file path to analyze."
+            },
+            "question": {
+              "type": "string",
+              "description": "Your specific question or request about the image to resolve. The AI will automatically provide a complete image description AND answer your specific question."
+            }
+          },
+          "required": [
+            "image_url",
+            "question"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "write_file",
+        "description": "Write content to a file, completely replacing existing content. Use this instead of echo/cat heredoc in terminal. Creates parent directories automatically. OVERWRITES the entire file — use 'patch' for targeted edits.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to write (will be created if it doesn't exist, overwritten if it does)"
+            },
+            "content": {
+              "type": "string",
+              "description": "Complete content to write to the file"
+            }
+          },
+          "required": [
+            "path",
+            "content"
+          ]
+        }
+      }
+    }
+  ],
+  "message_count": 7,
+  "messages": [
+    {
+      "role": "user",
+      "content": "[SYSTEM: The user has invoked the \"ui-styling\" skill, indicating they want you to follow its instructions. The full skill content is loaded below.]\n\n---\nname: ui-styling\ndescription: Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.\nlicense: MIT\nversion: 1.0.0\n---\n\n# UI Styling Skill\n\nComprehensive skill for creating beautiful, accessible user interfaces combining shadcn/ui components, Tailwind CSS utility styling, and canvas-based visual design systems.\n\n## Reference\n\n- shadcn/ui: https://ui.shadcn.com/llms.txt\n- Tailwind CSS: https://tailwindcss.com/docs\n\n## When to Use This Skill\n\nUse when:\n- Building UI with React-based frameworks (Next.js, Vite, Remix, Astro)\n- Implementing accessible components (dialogs, forms, tables, navigation)\n- Styling with utility-first CSS approach\n- Creating responsive, mobile-first layouts\n- Implementing dark mode and theme customization\n- Building design systems with consistent tokens\n- Generating visual designs, posters, or brand materials\n- Rapid prototyping with immediate visual feedback\n- Adding complex UI patterns (data tables, charts, command palettes)\n\n## Core Stack\n\n### Component Layer: shadcn/ui\n- Pre-built accessible components via Radix UI primitives\n- Copy-paste distribution model (components live in your codebase)\n- TypeScript-first with full type safety\n- Composable primitives for complex UIs\n- CLI-based installation and management\n\n### Styling Layer: Tailwind CSS\n- Utility-first CSS framework\n- Build-time processing with zero runtime overhead\n- Mobile-first responsive design\n- Consistent design tokens (colors, spacing, typography)\n- Automatic dead code elimination\n\n### Visual Design Layer: Canvas\n- Museum-quality visual compositions\n- Philosophy-driven design approach\n- Sophisticated visual communication\n- Minimal text, maximum visual impact\n- Systematic patterns and refined aesthetics\n\n## Quick Start\n\n### Component + Styling Setup\n\n**Install shadcn/ui with Tailwind:**\n```bash\nnpx shadcn@latest init\n```\n\nCLI prompts for framework, TypeScript, paths, and theme preferences. This configures both shadcn/ui and Tailwind CSS.\n\n**Add components:**\n```bash\nnpx shadcn@latest add button card dialog form\n```\n\n**Use components with utility styling:**\n```tsx\nimport { Button } from \"@/components/ui/button\"\nimport { Card, CardHeader, CardTitle, CardContent } from \"@/components/ui/card\"\n\nexport function Dashboard() {\n  return (\n    <div className=\"container mx-auto p-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3\">\n      <Card className=\"hover:shadow-lg transition-shadow\">\n        <CardHeader>\n          <CardTitle className=\"text-2xl font-bold\">Analytics</CardTitle>\n        </CardHeader>\n        <CardContent className=\"space-y-4\">\n          <p className=\"text-muted-foreground\">View your metrics</p>\n          <Button variant=\"default\" className=\"w-full\">\n            View Details\n          </Button>\n        </CardContent>\n      </Card>\n    </div>\n  )\n}\n```\n\n### Alternative: Tailwind-Only Setup\n\n**Vite projects:**\n```bash\nnpm install -D tailwindcss @tailwindcss/vite\n```\n\n```javascript\n// vite.config.ts\nimport tailwindcss from '@tailwindcss/vite'\nexport default { plugins: [tailwindcss()] }\n```\n\n```css\n/* src/index.css */\n@import \"tailwindcss\";\n```\n\n## Component Library Guide\n\n**Comprehensive component catalog with usage patterns, installation, and composition examples.**\n\nSee: `references/shadcn-components.md`\n\nCovers:\n- Form & input components (Button, Input, Select, Checkbox, Date Picker, Form validation)\n- Layout & navigation (Card, Tabs, Accordion, Navigation Menu)\n- Overlays & dialogs (Dialog, Drawer, Popover, Toast, Command)\n- Feedback & status (Alert, Progress, Skeleton)\n- Display components (Table, Data Table, Avatar, Badge)\n\n## Theme & Customization\n\n**Theme configuration, CSS variables, dark mode implementation, and component customization.**\n\nSee: `references/shadcn-theming.md`\n\nCovers:\n- Dark mode setup with next-themes\n- CSS variable system\n- Color customization and palettes\n- Component variant customization\n- Theme toggle implementation\n\n## Accessibility Patterns\n\n**ARIA patterns, keyboard navigation, screen reader support, and accessible component usage.**\n\nSee: `references/shadcn-accessibility.md`\n\nCovers:\n- Radix UI accessibility features\n- Keyboard navigation patterns\n- Focus management\n- Screen reader announcements\n- Form validation accessibility\n\n## Tailwind Utilities\n\n**Core utility classes for layout, spacing, typography, colors, borders, and shadows.**\n\nSee: `references/tailwind-utilities.md`\n\nCovers:\n- Layout utilities (Flexbox, Grid, positioning)\n- Spacing system (padding, margin, gap)\n- Typography (font sizes, weights, alignment, line height)\n- Colors and backgrounds\n- Borders and shadows\n- Arbitrary values for custom styling\n\n## Responsive Design\n\n**Mobile-first breakpoints, responsive utilities, and adaptive layouts.**\n\nSee: `references/tailwind-responsive.md`\n\nCovers:\n- Mobile-first approach\n- Breakpoint system (sm, md, lg, xl, 2xl)\n- Responsive utility patterns\n- Container queries\n- Max-width queries\n- Custom breakpoints\n\n## Tailwind Customization\n\n**Config file structure, custom utilities, plugins, and theme extensions.**\n\nSee: `references/tailwind-customization.md`\n\nCovers:\n- @theme directive for custom tokens\n- Custom colors and fonts\n- Spacing and breakpoint extensions\n- Custom utility creation\n- Custom variants\n- Layer organization (@layer base, components, utilities)\n- Apply directive for component extraction\n\n## Visual Design System\n\n**Canvas-based design philosophy, visual communication principles, and sophisticated compositions.**\n\nSee: `references/canvas-design-system.md`\n\nCovers:\n- Design philosophy approach\n- Visual communication over text\n- Systematic patterns and composition\n- Color, form, and spatial design\n- Minimal text integration\n- Museum-quality execution\n- Multi-page design systems\n\n## Utility Scripts\n\n**Python automation for component installation and configuration generation.**\n\n### shadcn_add.py\nAdd shadcn/ui components with dependency handling:\n```bash\npython scripts/shadcn_add.py button card dialog\n```\n\n### tailwind_config_gen.py\nGenerate tailwind.config.js with custom theme:\n```bash\npython scripts/tailwind_config_gen.py --colors brand:blue --fonts display:Inter\n```\n\n## Best Practices\n\n1. **Component Composition**: Build complex UIs from simple, composable primitives\n2. **Utility-First Styling**: Use Tailwind classes directly; extract components only for true repetition\n3. **Mobile-First Responsive**: Start with mobile styles, layer responsive variants\n4. **Accessibility-First**: Leverage Radix UI primitives, add focus states, use semantic HTML\n5. **Design Tokens**: Use consistent spacing scale, color palettes, typography system\n6. **Dark Mode Consistency**: Apply dark variants to all themed elements\n7. **Performance**: Leverage automatic CSS purging, avoid dynamic class names\n8. **TypeScript**: Use full type safety for better DX\n9. **Visual Hierarchy**: Let composition guide attention, use spacing and color intentionally\n10. **Expert Craftsmanship**: Every detail matters - treat UI as a craft\n\n## Reference Navigation\n\n**Component Library**\n- `references/shadcn-components.md` - Complete component catalog\n- `references/shadcn-theming.md` - Theming and customization\n- `references/shadcn-accessibility.md` - Accessibility patterns\n\n**Styling System**\n- `references/tailwind-utilities.md` - Core utility classes\n- `references/tailwind-responsive.md` - Responsive design\n- `references/tailwind-customization.md` - Configuration and extensions\n\n**Visual Design**\n- `references/canvas-design-system.md` - Design philosophy and canvas workflows\n\n**Automation**\n- `scripts/shadcn_add.py` - Component installation\n- `scripts/tailwind_config_gen.py` - Config generation\n\n## Common Patterns\n\n**Form with validation:**\n```tsx\nimport { useForm } from \"react-hook-form\"\nimport { zodResolver } from \"@hookform/resolvers/zod\"\nimport * as z from \"zod\"\nimport { Form, FormField, FormItem, FormLabel, FormControl, FormMessage } from \"@/components/ui/form\"\nimport { Input } from \"@/components/ui/input\"\nimport { Button } from \"@/components/ui/button\"\n\nconst schema = z.object({\n  email: z.string().email(),\n  password: z.string().min(8)\n})\n\nexport function LoginForm() {\n  const form = useForm({\n    resolver: zodResolver(schema),\n    defaultValues: { email: \"\", password: \"\" }\n  })\n\n  return (\n    <Form {...form}>\n      <form onSubmit={form.handleSubmit(console.log)} className=\"space-y-6\">\n        <FormField control={form.control} name=\"email\" render={({ field }) => (\n          <FormItem>\n            <FormLabel>Email</FormLabel>\n            <FormControl>\n              <Input type=\"email\" {...field} />\n            </FormControl>\n            <FormMessage />\n          </FormItem>\n        )} />\n        <Button type=\"submit\" className=\"w-full\">Sign In</Button>\n      </form>\n    </Form>\n  )\n}\n```\n\n**Responsive layout with dark mode:**\n```tsx\n<div className=\"min-h-screen bg-white dark:bg-gray-900\">\n  <div className=\"container mx-auto px-4 py-8\">\n    <div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n      <Card className=\"bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700\">\n        <CardContent className=\"p-6\">\n          <h3 className=\"text-xl font-semibold text-gray-900 dark:text-white\">\n            Content\n          </h3>\n        </CardContent>\n      </Card>\n    </div>\n  </div>\n</div>\n```\n\n## Resources\n\n- shadcn/ui Docs: https://ui.shadcn.com\n- Tailwind CSS Docs: https://tailwindcss.com\n- Radix UI: https://radix-ui.com\n- Tailwind UI: https://tailwindui.com\n- Headless UI: https://headlessui.com\n- v0 (AI UI Generator): https://v0.dev\n\n[This skill has supporting files you can load with the skill_view tool:]\n- references/tailwind-utilities.md\n- references/shadcn-accessibility.md\n- references/tailwind-responsive.md\n- references/shadcn-theming.md\n- references/tailwind-customization.md\n- references/shadcn-components.md\n- references/canvas-design-system.md\n- scripts/tailwind_config_gen.py\n- scripts/shadcn_add.py\n\nTo view any of these, use: skill_view(name=\"ui-styling\", file_path=\"<path>\")\n\nThe user has provided the following instruction alongside the skill invocation: i need for you to look at the engineer and researcher profiles to get an undertanding of there capabilities and purpose.. then i need for you to us the skins template to design a skin specific to that profile."
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "The user wants me to:\n1. Look at \"engineer\" and \"researcher\" profiles to understand their capabilities and purpose\n2. Use a \"skins template\" to design a skin specific to each profile\n\nI need to find these files. Let me search for them in the workspace.",
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_5c02292d4e944f59b9c0e4d2",
+          "call_id": "call_5c02292d4e944f59b9c0e4d2",
+          "response_item_id": "fc_5c02292d4e944f59b9c0e4d2",
+          "type": "function",
+          "function": {
+            "name": "search_files",
+            "arguments": "{\"pattern\": \"engineer|researcher|profile|skin\", \"target\": \"files\", \"path\": \".\", \"limit\": 50}"
+          }
+        },
+        {
+          "id": "call_3bdf4c862cff4a03b1271ea7",
+          "call_id": "call_3bdf4c862cff4a03b1271ea7",
+          "response_item_id": "fc_3bdf4c862cff4a03b1271ea7",
+          "type": "function",
+          "function": {
+            "name": "search_files",
+            "arguments": "{\"pattern\": \"skin.*template|template.*skin\", \"target\": \"files\", \"path\": \".\", \"limit\": 30}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "{\"total_count\": 0}",
+      "tool_call_id": "call_5c02292d4e944f59b9c0e4d2"
+    },
+    {
+      "role": "tool",
+      "content": "{\"total_count\": 0}",
+      "tool_call_id": "call_3bdf4c862cff4a03b1271ea7"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "Let me search more broadly for these files.",
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_76f74bb00a3c4dc58d8efb4d",
+          "call_id": "call_76f74bb00a3c4dc58d8efb4d",
+          "response_item_id": "fc_76f74bb00a3c4dc58d8efb4d",
+          "type": "function",
+          "function": {
+            "name": "search_files",
+            "arguments": "{\"limit\": 50, \"path\": \".\", \"target\": \"files\", \"pattern\": \"profile|skin|template\"}"
+          }
+        },
+        {
+          "id": "call_cfd4eca21e444a489f2f92ea",
+          "call_id": "call_cfd4eca21e444a489f2f92ea",
+          "response_item_id": "fc_cfd4eca21e444a489f2f92ea",
+          "type": "function",
+          "function": {
+            "name": "search_files",
+            "arguments": "{\"limit\": 50, \"path\": \"~/.hermes\", \"target\": \"files\", \"pattern\": \"engineer|researcher|skin|template|profile\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "{\"total_count\": 3, \"files\": [\"bash: cannot set terminal process group (-1): Inappropriate ioctl for device\", \"bash: no job control in this shell\", \"[Command interrupted — user sent a new message]\"]}",
+      "tool_call_id": "call_76f74bb00a3c4dc58d8efb4d"
+    },
+    {
+      "role": "tool",
+      "content": "{\"total_count\": 1, \"files\": [\"[Command interrupted — user sent a new message]\"]}",
+      "tool_call_id": "call_cfd4eca21e444a489f2f92ea"
+    }
+  ]
+}

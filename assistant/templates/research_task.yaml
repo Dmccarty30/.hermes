@@ -1,0 +1,13 @@
+name: research_template
+type: task
+description: Standard research task structure
+inputs:
+  - topic: string required
+  - sources: list optional
+  - output_format: string (markdown, pdf, html)
+  - depth: string (shallow, medium, deep)
+outputs:
+  - summary: string
+  - key_findings: list
+  - references: list
+  - action_items: list

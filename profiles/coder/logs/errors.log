@@ -1,0 +1,104 @@
+2026-04-05 21:08:26,926 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:08:26,928 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'
+2026-04-05 21:25:28,240 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer'
+2026-04-05 21:25:28,242 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher'
+2026-04-05 21:27:07,695 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:27:07,697 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'
+2026-04-05 21:27:51,585 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:27:51,587 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'

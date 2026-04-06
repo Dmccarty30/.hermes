@@ -1,0 +1,12 @@
+name: scheduling_template
+type: task
+description: Task scheduling and reminder setup
+inputs:
+  - tasks: list required
+  - deadlines: map optional
+  - priority_levels: string
+  - notifications: list
+outputs:
+  - scheduled_items: list
+  - reminders: list
+  - calendar_events: list

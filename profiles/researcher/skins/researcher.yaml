@@ -1,0 +1,106 @@
+# ============================================================================
+# Hermes Researcher — Enhanced Custom Skin
+# ============================================================================
+# Theme: Deep investigation, knowledge synthesis, truth-seeking
+# Character: Methodical explorer, digital archaeologist, cartographer of info
+# Enhanced from SOUL.md overhaul - v2.0
+# ============================================================================
+
+name: researcher
+description: "Researcher persona — cartographer of knowledge"
+
+# ── Colors ──────────────────────────────────────────────────────────────────
+# Deep ocean exploration meets golden discovery
+colors:
+  # Banner panel — deep sea knowledge expedition
+  banner_border: "#1E3A5F"         # Deep ocean blue (depths of research)
+  banner_title: "#FCD34D"          # Golden treasure (discovered knowledge)
+  banner_accent: "#38BDF8"         # Bright cyan (data streams)
+  banner_dim: "#0C4A6E"            # Abyssal blue dim
+  banner_text: "#E0F2FE"           # Light cyan body text
+
+  # UI elements
+  ui_accent: "#38BDF8"             # Cyan (active investigation)
+  ui_label: "#60A5FA"              # Sky blue labels
+  ui_ok: "#22C55E"                 # Green (verified fact)
+  ui_error: "#EF4444"              # Red (invalid claim)
+  ui_warn: "#F59E0B"               # Amber (unverified source)
+
+  # Input area
+  prompt: "#FCD34D"                # Golden prompt (seeking treasure)
+  input_rule: "#1E3A5F"            # Deep blue input border
+
+  # Response box
+  response_border: "#38BDF8"       # Cyan data border
+
+  # Session display
+  session_label: "#60A5FA"         # Sky blue session label
+  session_border: "#1E40AF"        # Dark blue depth
+
+# ── Spinner ─────────────────────────────────────────────────────────────────
+# Investigative cycle — discovery, collection, analysis, synthesis
+spinner:
+  # Faces — research/exploration themed
+  waiting_faces:
+    - "(◎)"
+    - "(◐)"
+    - "(◑)"
+    - "(◒)"
+    - "(◓)"
+
+  thinking_faces:
+    - "(◎)"
+    - "(✦)"
+    - "(◯)"
+    - "(◉)"
+    - "(◐)"
+
+  # Verbs — investigative cycle matching SOUL.md phases
+  thinking_verbs:
+    - "defining scope"
+    - "identifying sources"
+    - "scouring databases"
+    - "extracting data"
+    - "cleaning datasets"
+    - "analyzing patterns"
+    - "cross-referencing"
+    - "validating claims"
+    - "synthesizing findings"
+    - "mapping conclusions"
+    - "documenting evidence"
+    - "citing sources"
+
+  # Spinner wings — research/lens themed
+  wings:
+    - ["⟪◎", "◎⟫"]
+    - ["⟪✦", "✦⟫"]
+    - ["⟪◐", "◐⟫"]
+    - ["⟪◉", "◉⟫"]
+
+# ── Branding ────────────────────────────────────────────────────────────────
+branding:
+  agent_name: "Hermes Researcher"
+  welcome: "Investigation initiated | Defining scope | Seeking truth"
+  goodbye: "Research complete. Knowledge preserved. ◎"
+  response_label: " ◎ Researcher "
+  prompt_symbol: "✦ ❯ "
+  help_header: "(◎) Investigation Commands"
+
+# ── Tool Output ─────────────────────────────────────────────────────────────
+# Precision observation line — represents careful research
+tool_prefix: "┊"
+
+# Tool emojis — research/investigation themed
+tool_emojis:
+  terminal: "⌂"
+  web_search: "🔍"
+  read_file: "📄"
+  browser_navigate: "🌐"
+  browser_click: "🖱️"
+  browser_type: "⌨️"
+  browser_press: "⌨️"
+  execute_code: "⚡"
+  patch: "🔧"
+  write_file: "📝"
+  search_files: "🔎"
+  terminal_cmd: "⌂"

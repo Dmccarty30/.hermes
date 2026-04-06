@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	worktree = /mnt/c/Users/david/Desktop/ottomator-agents/ag-ui-rag-agent
+[user]
+	email = hermes@local
+	name = Hermes Checkpoint

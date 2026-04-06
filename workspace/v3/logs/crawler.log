@@ -1,0 +1,68 @@
+2024-12-28 05:37:49,017 - __main__ - ERROR - Crawler failed: 'charmap' codec can't decode byte 0x9d in position 4715: character maps to <undefined>
+2024-12-28 05:40:00,617 - __main__ - ERROR - Crawler failed: 'local'
+2024-12-28 05:40:03,409 - __main__ - ERROR - Crawler failed: 'local'
+2024-12-28 05:40:34,535 - __main__ - ERROR - Error crawling local 55: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew55.org/
+2024-12-28 05:40:35,849 - __main__ - ERROR - Error crawling local 44: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew44.org/
+2024-12-28 05:40:36,437 - __main__ - ERROR - Error crawling local 77: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew77.com/
+2024-12-28 05:40:38,962 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:40:39,053 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:40:39,141 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:40:39,234 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:40:39,319 - __main__ - ERROR - Error processing https://www.ibew111.org/dispatch: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:40:46,512 - __main__ - ERROR - Error processing https://www.ibew71.org/AvailableJobs/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:41:00,812 - __main__ - ERROR - Error crawling local 17: Timeout 30000ms exceeded.
+2024-12-28 05:41:00,820 - __main__ - ERROR - Error crawling local 57: Timeout 30000ms exceeded.
+2024-12-28 05:41:00,855 - __main__ - ERROR - Error crawling local 37: Timeout 30000ms exceeded.
+2024-12-28 05:41:00,918 - __main__ - ERROR - Error crawling local 84: Timeout 30000ms exceeded.
+2024-12-28 05:41:00,928 - __main__ - ERROR - Error crawling local 2: Timeout 30000ms exceeded.
+2024-12-28 05:41:01,059 - __main__ - ERROR - Error crawling local 105: Timeout 30000ms exceeded.
+2024-12-28 05:41:02,355 - __main__ - ERROR - Crawler failed: 're-sign_url'
+2024-12-28 05:42:17,623 - __main__ - ERROR - Error crawling local 55: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew55.org/
+2024-12-28 05:42:18,158 - __main__ - ERROR - Error crawling local 44: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew44.org/
+2024-12-28 05:42:18,634 - __main__ - ERROR - Error crawling local 2: net::ERR_CONNECTION_CLOSED at https://www.ibew2.org/
+2024-12-28 05:42:22,766 - __main__ - ERROR - Error crawling local 77: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew77.com/
+2024-12-28 05:42:28,991 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:29,072 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:29,153 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:29,228 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:29,308 - __main__ - ERROR - Error processing https://www.ibew111.org/dispatch: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:36,336 - __main__ - ERROR - Error processing https://www.ibew71.org/AvailableJobs/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:42:47,015 - __main__ - ERROR - Error crawling local 105: Timeout 30000ms exceeded.
+2024-12-28 05:42:47,204 - __main__ - ERROR - Error crawling local 84: Timeout 30000ms exceeded.
+2024-12-28 05:42:49,724 - __main__ - INFO - Completed batch of 20 locals
+2024-12-28 05:42:57,658 - __main__ - ERROR - Error crawling local 238: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew238.org/
+2024-12-28 05:43:03,584 - __main__ - ERROR - Error processing https://www.ibew193.com/jobreferralinfo/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:04,246 - __main__ - ERROR - Error processing https://www.ibew278.com/re-sign.aspx: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:04,331 - __main__ - ERROR - Error processing https://www.ibew278.com/dispatch.aspx?zone=dispatch&pID=7475: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:04,844 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-24th-25th-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:04,918 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-23rd-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:04,994 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-20th-22nd-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:05,069 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-19th-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:05,138 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-18th-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:05,226 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/december-17th-2024-job-postings/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:05,300 - __main__ - ERROR - Error processing https://www.ibewlocal145.com/job-posting/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:22,011 - __main__ - ERROR - Error crawling local 160: Timeout 30000ms exceeded.
+2024-12-28 05:43:22,040 - __main__ - ERROR - Error crawling local 141: Timeout 30000ms exceeded.
+2024-12-28 05:43:22,217 - __main__ - ERROR - Error crawling local 291: Timeout 30000ms exceeded.
+2024-12-28 05:43:22,226 - __main__ - ERROR - Error crawling local 245: Timeout 30000ms exceeded.
+2024-12-28 05:43:22,804 - __main__ - ERROR - Error crawling local 206: Timeout 30000ms exceeded.
+2024-12-28 05:43:23,417 - __main__ - INFO - Completed batch of 20 locals
+2024-12-28 05:43:29,376 - __main__ - ERROR - Error crawling local 400: net::ERR_CONNECTION_CLOSED at https://www.ibew400.org/
+2024-12-28 05:43:29,913 - __main__ - ERROR - Error crawling local 396: net::ERR_CONNECTION_CLOSED at https://www.ibew396.org/
+2024-12-28 05:43:29,922 - __main__ - ERROR - Error crawling local 456: net::ERR_CONNECTION_CLOSED at https://www.ibew456.org/
+2024-12-28 05:43:30,220 - __main__ - ERROR - Error crawling local 317: net::ERR_CONNECTION_CLOSED at https://www.ibew317.net/
+2024-12-28 05:43:31,452 - __main__ - ERROR - Error crawling local 301: Target page, context or browser has been closed
+2024-12-28 05:43:41,155 - __main__ - ERROR - Error processing https://www.ibew429.org/availablejobs/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:43:41,236 - __main__ - ERROR - Error processing https://www.ibew429.org/dispatchinfo/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:44:53,305 - __main__ - ERROR - Error crawling local 55: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew55.org/
+2024-12-28 05:44:53,350 - __main__ - ERROR - Error crawling local 44: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew44.org/
+2024-12-28 05:44:53,573 - __main__ - ERROR - Error crawling local 2: net::ERR_CONNECTION_CLOSED at https://www.ibew2.org/
+2024-12-28 05:44:54,867 - __main__ - ERROR - Error crawling local 77: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ibew77.com/
+2024-12-28 05:45:01,733 - __main__ - ERROR - Error processing https://www.ibew71.org/AvailableJobs/: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:05,631 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:05,736 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:05,830 - __main__ - ERROR - Error processing https://www.ibew111.org/sign-the-books: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:05,930 - __main__ - ERROR - Error processing https://www.ibew111.org/re-sign: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:06,029 - __main__ - ERROR - Error processing https://www.ibew111.org/dispatch: Protocol error (Page.navigate): Page.navigate limit reached
+2024-12-28 05:45:22,217 - __main__ - ERROR - Error crawling local 12: Timeout 30000ms exceeded.
+2024-12-28 05:45:22,322 - __main__ - INFO - Completed processing 20 locals

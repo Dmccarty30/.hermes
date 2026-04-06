@@ -1,0 +1,67 @@
+{
+ "United States" : [ 
+  {
+   "Alabama" : "443, 558",
+   "Alaska" : "1547",
+   "Arizona" : "769",
+   "Arkansas" : "436, 700, 1516, 295",
+   "California" : "47, 1245",
+   "Colorado" : "113, 111, 969, 12",
+   "Connecticut" : "42",
+   "District of Columbia" : "70",
+   "Florida" : "177, 222, 676",
+   "Georgia" : "1531, 84, 613, 1579, 1316, 508",
+   "Hawaii" : "1186",
+   "Idaho" : "291, 449",
+   "Illinois" : "649, 9, 309, 145, 196, 51, 193, 702",
+   "Indiana" : "1393",
+   "Iowa" : "55",
+   "Kansas" : "304",
+   "Kentucky" : "369, 1701, 816",
+   "Louisiana" : "995",
+   "Massachusetts" : "104",
+   "Maryland" : "307",
+   "Michigan" : "17, 876",
+   "Minnesota" : "160",
+   "Missouri" : "53, 2",
+   "Mississippi" : "852, 903",
+   "Montana" : "532, 44, 206, 768",
+   "North Carolina" : "238, 379, 553, 495, 342",
+   "North Dakota" : "1426, 714",
+   "Nebraska" : "1525",
+   "New Jersey" : "400, 351, 164, 456, 102, 269",
+   "New Mexico" : "611",
+   "Nevada" : "396",
+   "New York" : "1049, 3, 1249",
+   "Ohio" : "71, 245",
+   "Oklahoma" : "1002",
+   "Oregon" : "659, 125",
+   "Pennsylvania" : "126, 1319",
+   "South Carolina" : "776",
+   "South Dakota" : "1250, 426",
+   "Tennessee" : "175, 934, 760, 1925, 474, 429, 270",
+   "Texas" : "602, 220, 2286, 278, 583, 66, 738, 898, 301, 681",
+   "Utah" : "57",
+   "Virginia" : "1340, 80, 666",
+   "Washington" : "77, 89, 483",
+   "Wisconsin" : "953, 2150",
+   "West Virginia" : "596, 317, 968, 141",
+   "Wyoming" : "322"
+    }
+ ],
+ "Canada" : [
+  {
+  "Alberta" : "254, 424",
+   "British Columbia" : "258",
+   "Manitoba" : "2034",
+   "New Brunswick" : "37",
+   "Newfoundland and Labrador" : "1620",
+   "Nova Scotia" : "1928",
+   "Ontario" : "105, 115, 804, 120, 586, 530, 303, 1687, 402, 353, 773",
+   "Prince Edward Island" : "1432",
+   "Quebec" : "568",
+   "Saskatchewan" : "2067"
+   }
+ ]
+}
+

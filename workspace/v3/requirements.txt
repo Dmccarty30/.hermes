@@ -1,0 +1,69 @@
+# Web Automation and Scraping
+playwright
+beautifulsoup4
+html2text
+selenium
+requests-html
+crawl4ai
+
+# Machine Learning and Data Processing
+scikit-learn
+numpy
+spacy
+joblib
+faiss-cpu
+pandas
+scipy
+
+
+# Database and Storage
+aiosqlite
+google-cloud-firestore
+firebase-admin
+pocketgroq
+
+# AI and Language Models
+groq
+langchain
+langchain-groq
+langchain-community
+litellm
+ollama
+
+# Web Framework and UI
+streamlit
+flask
+dash
+
+# Parsing and Processing
+lxml
+bs4
+markdown2
+# python-csv
+pyyaml
+python-json-logger
+
+# Date and Time
+pytz
+python-dateutil
+
+# Development and Testing
+pytest
+pytest-asyncio
+pytest-cov
+black
+flake8
+
+# Utilities
+python-dotenv
+pathlib
+typing
+dataclasses
+urllib3
+regex
+requests
+tqdm
+
+# Image Processing
+pillow
+opencv-python

@@ -1,0 +1,12 @@
+name: organization_template
+type: task
+description: File organization task structure
+inputs:
+  - source_dir: string required
+  - organization_type: string (by_extension, by_date, by_custom)
+  - destination_dir: string optional
+  - create_index: boolean
+outputs:
+  - organized_files: list
+  - index_file: path
+  - report: string

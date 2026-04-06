@@ -1,0 +1,11 @@
+2024-12-11 15:18:38 - crawler - INFO - Environment initialized successfully
+2024-12-11 15:18:38 - crawler - ERROR - Crawler failed: IBEWUrlValidator.__init__() got an unexpected keyword argument 'known_urls_path'
+2024-12-11 15:18:38 - crawler - ERROR - Crawler failed: IBEWUrlValidator.__init__() got an unexpected keyword argument 'known_urls_path'
+2024-12-11 15:28:40 - crawler - INFO - Environment initialized successfully
+2024-12-11 15:28:40 - crawler - ERROR - Crawler failed: IBEWUrlValidator.__init__() missing 1 required positional argument: 'known_jobs_path'
+2024-12-11 15:31:42 - crawler - INFO - Environment initialized successfully
+2024-12-11 15:31:42 - crawler - ERROR - Crawler failed: JobBoardCoordinator.__init__() got an unexpected keyword argument 'output_dir'
+2024-12-11 15:36:59 - crawler - INFO - Environment initialized successfully
+2024-12-11 15:36:59 - crawler - ERROR - Crawler failed: 'SmartCrawler' object has no attribute 'run'
+2024-12-11 15:39:27 - crawler - INFO - Environment initialized successfully
+2024-12-11 15:39:27 - crawler - INFO - Crawling completed successfully

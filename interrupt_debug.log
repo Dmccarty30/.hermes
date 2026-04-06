@@ -1,0 +1,20 @@
+18:13:00 interrupt fired: msg='no', children=0, parent._interrupt=True
+18:13:00 ENTER: queued interrupt msg='no', agent_running=True
+05:36:28 interrupt fired: msg='read the readme_agui_setup.md file!!!!!', children=0, parent._interrupt=True
+05:36:28 ENTER: queued interrupt msg='read the readme_agui_setup.md file!!!!!', agent_running=True
+06:02:08 ENTER: queued interrupt msg='STOP', agent_running=True
+06:02:08 interrupt fired: msg='STOP', children=0, parent._interrupt=True
+06:02:14 ENTER: queued interrupt msg='STOP', agent_running=True
+06:02:32 ENTER: queued interrupt msg='RUN THIS COMMAND\n\npython -m agent.utils.db_utils init', agent_running=True
+13:08:26 interrupt fired: msg='?', children=0, parent._interrupt=True
+13:08:26 ENTER: queued interrupt msg='?', agent_running=True
+13:26:27 interrupt fired: msg='hermes profile create assistant &&\nassistant setup', children=0, parent._interrupt=True
+13:26:27 ENTER: queued interrupt msg='hermes profile create assistant &&\nassistant setup', agent_running=True
+15:32:16 ENTER: queued interrupt msg='\\', agent_running=True
+15:32:16 interrupt fired: msg='\\', children=0, parent._interrupt=True
+15:36:55 ENTER: queued interrupt msg='https://hermes-agent.nousresearch.com/docs/getting-started/q', agent_running=True
+15:36:56 interrupt fired: msg='https://hermes-agent.nousresearch.com/docs/getting-started/q', children=0, parent._interrupt=True
+20:49:46 interrupt fired: msg='\\', children=0, parent._interrupt=True
+20:49:46 ENTER: queued interrupt msg='\\', agent_running=True
+20:49:58 interrupt fired: msg='stop', children=0, parent._interrupt=True
+20:49:58 ENTER: queued interrupt msg='stop', agent_running=True

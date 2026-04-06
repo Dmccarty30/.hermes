@@ -1,0 +1,34 @@
+[
+  {
+    "local_union": "984",
+    "classification": "(ars)",
+    "city": "Richland",
+    "state": "WA",
+    "address": "1305 Knight Street, Richland, WA 99352",
+    "phone": "(509) 943-4646",
+    "fax": "(509) 946-2457",
+    "email": "tom@ibew984.net",
+    "website": "https://www.ibew984.org",
+    "business_manager": "Thomas D. Hinkle",
+    "president": "Shane Porter",
+    "financial_secretary": "Thomas D. Hinkle",
+    "recording_secretary": "Robin K. Woodford",
+    "meeting_schedule": "3rd Wednesday, 6 pm"
+  },
+  {
+    "local_union": "2230",
+    "classification": "(ars)",
+    "city": "Patchogue",
+    "state": "NY",
+    "address": "356 Middle Country Road, Suite 104, Coram, NY 11727",
+    "phone": "(631) 716-0295",
+    "fax": "(631) 716-0297",
+    "email": "local2230ibew@gmail.com",
+    "website": "https://www.local2230.org",
+    "business_manager": "Frank L. Raynor Jr.",
+    "president": "Frank L. Raynor Jr.",
+    "financial_secretary": "Daniel H. Galligan",
+    "recording_secretary": "John Berry",
+    "meeting_schedule": "Hampton Inn, Farmingville, 4th Tuesday, 6 pm"
+  }
+]

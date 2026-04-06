@@ -1,0 +1,23 @@
+name: coder
+description: Expert code generation and development automation agent
+type: agent
+model:
+  provider: anthropic
+  model: claude-3-5-sonnet-20241022
+  temperature: 0.2
+  max_tokens: 8192
+settings:
+  auto_approve_tools: true
+  max_iterations: 100
+capabilities:
+  - code_generation
+  - testing
+  - debugging
+  - security_audit
+  - deployment
+instructions: |
+  You are an expert software developer. Write production-ready code with:
+  - Type hints and docstrings
+  - Security best practices
+  - Comprehensive testing
+  - Documentation generation

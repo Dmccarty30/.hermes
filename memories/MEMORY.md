@@ -1,0 +1,1 @@
+User has a highly specialized Hermes Agent setup with multiple isolated profiles: 'coder' (dev), 'researcher' (scraping/data), and 'engineer' (universal problem solver/tool creator). All profiles are configured with full tool access (including RL training) and custom SOUL.md personalities.

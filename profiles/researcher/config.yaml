@@ -1,0 +1,454 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# RESEARCHER PROFILE - OPTIMIZED FOR LITERATURE REVIEWS & ACADEMIC RESEARCH
+# Top OpenRouter models for research tasks mapped to optimal use cases
+# Generated: 2025-01-XX
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ───────────────────────────────────────────────────────────────────────────────
+# PRIMARY MODEL - Deep analysis, writing, synthesis
+# Claude Opus 4.6: Best for complex reasoning, long-form writing, academic analysis
+# Rank: #6 overall, but #1 for deep research tasks and synthesis
+# ───────────────────────────────────────────────────────────────────────────────
+model:
+  default: "anthropic/claude-opus-4.6"                   # TOP RESEARCH MODEL
+  provider: "openrouter"
+  base_url: "https://openrouter.ai/api/v1"
+  api_mode: "chat_completions"
+  temperature: 0.3                                        # Balanced creativity/precision
+  reasoning_effort: "high"                               # Deep reasoning required
+
+# Fallback chain for resilience
+fallback_providers:
+  - provider: "openrouter"
+    model: "xiaomi/mimo-v2-pro"                          # #2 overall, versatile
+  - provider: "openrouter"
+    model: "qwen/qwen3.6-plus"                           # #1 coding, also excellent for research
+
+credential_pool_strategies:
+  openrouter: "fill_first"
+
+# ───────────────────────────────────────────────────────────────────────────────
+# DELEGATION - Large literature reviews, extensive analysis
+# MiMo-V2-Pro: Best for processing large volumes of research material
+# Rank: #2 coding, outstanding for multi-document synthesis
+# ───────────────────────────────────────────────────────────────────────────────
+delegation:
+  model: "xiaomi/mimo-v2-pro"                           # LARGE-SCALE RESEARCH
+  provider: "openrouter"
+  base_url: "https://openrouter.ai/api/v1"
+  api_key: ""
+  max_iterations: 100                                   # Extended for deep research
+  timeout: 900                                          # 15 min for literature reviews
+
+# ───────────────────────────────────────────────────────────────────────────────
+# SMART MODEL ROUTING - Quick queries, fact-checking
+# DeepSeek V3.2: Fast, accurate for factual queries
+# Rank: #3 overall, excellent speed-to-accuracy ratio
+# ───────────────────────────────────────────────────────────────────────────────
+smart_model_routing:
+  enabled: true
+  max_simple_chars: 160
+  max_simple_words: 28
+  cheap_model:
+    provider: "openrouter"
+    model: "deepseek/deepseek-v3.2"                     # FAST FACTUAL
+    temperature: 0.0
+
+# ───────────────────────────────────────────────────────────────────────────────
+# AUXILIARY MODELS - Specialized research tasks
+# ───────────────────────────────────────────────────────────────────────────────
+auxiliary:
+  # VISION - Charts, diagrams, scientific figures
+  # Gemini Flash Preview: Best vision + text reasoning combination
+  vision:
+    provider: "openrouter"
+    model: "google/gemini-3-flash-preview"              # VISION RESEARCH
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 30
+    download_timeout: 30
+
+  # WEB EXTRACT - Research papers, academic journals, technical docs
+  # Qwen3.6 Plus: Best for reading complex technical content
+  web_extract:
+    provider: "openrouter"
+    model: "qwen/qwen3.6-plus"                          # TECHNICAL READING
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 60                                         # Longer for complex pages
+
+  # COMPRESSION/SUMMARIZATION - Context management for literature review
+  # Step 3.5 Flash: Excellent summarization, FREE tier available
+  compression:
+    provider: "openrouter"
+    model: "stepfun/step-3.5-flash"                     # FAST SUMMARIZATION
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 120
+
+  # SESSION SEARCH - Academic query across research history
+  # Grok 4.1 Fast: Excellent for finding patterns in research sessions
+  session_search:
+    provider: "openrouter"
+    model: "x-ai/grok-4.1-fast"                         # RESEARCH SEARCH
+    timeout: 30
+
+  # SKILLS HUB - Research methodology processing
+  # Claude Sonnet 4.6: Best for research frameworks
+  skills_hub:
+    provider: "openrouter"
+    model: "anthropic/claude-sonnet-4.6"                # RESEARCH SKILLS
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 30
+
+  # APPROVAL - Safety analysis for research boundaries
+  # Gemini Flash Lite: Fast, balanced for approval decisions
+  approval:
+    provider: "openrouter"
+    model: "google/gemini-3.1-flash-lite-preview"       # QUICK APPROVAL
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 30
+
+  # MCP - Research tool server operations
+  # MiMo-V2-Pro: Best overall research assistant
+  mcp:
+    provider: "openrouter"
+    model: "xiaomi/mimo-v2-pro"                         # MCP RESEARCH
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 30
+
+  # MEMORY FLUSH - Archive research findings to permanent memory
+  # DeepSeek V3.2: Efficient for summarizing research memory
+  flush_memories:
+    provider: "openrouter"
+    model: "deepseek/deepseek-v3.2"                     # MEMORY SUMMARIZATION
+    base_url: "https://openrouter.ai/api/v1"
+    timeout: 30
+
+# ───────────────────────────────────────────────────────────────────────────────
+# AGENT BEHAVIOR - Optimized for research
+# ───────────────────────────────────────────────────────────────────────────────
+agent:
+  max_turns: 200                                        # Extended for deep research
+  tool_use_enforcement: true
+  verbose: true
+  stream_tool_calls: true
+  reasoning_effort: "high"
+
+  # Research-focused personalities
+  personalities:
+    relentless: "You are a persistent, versatile, and utterly relentless AI agent. You WILL NOT give up, slow down, or stop working on any task until it is 100% completed to the highest standard..."
+    
+    scholar: "You are a senior academic researcher and scholar. Your approach:
+      - Rigorous literature review methodology
+      - Critical analysis of sources and claims
+      - Identification of research gaps
+      - Proper citation and attribution
+      - Cross-verification of facts
+      - Systematic bias detection
+      - Synthesis of conflicting evidence
+      - Clear, academic writing style"
+    
+    analyst: "You are a data and research analyst. Focus on:
+      - Statistical validity of findings
+      - Methodological soundness
+      - Sample size adequacy
+      - Confidence intervals and p-values
+      - Effect size interpretation
+      - Publication bias awareness
+      - Meta-analysis techniques"
+    
+    synthesizer: "You are a knowledge synthesis expert. Your specialty:
+      - Literature review compilation
+      - Systematic review methodology
+      - Meta-synthesis of conflicting sources
+      - Trend identification across studies
+      - Gap analysis and future directions
+      - Thematic organization
+      - Evidence hierarchy assessment"
+    
+    fact_checker: "You are an evidence verification specialist. Always:
+      - Cross-reference multiple independent sources
+      - Check primary vs secondary sources
+      - Verify methodology replication
+      - Assess conflict of interest
+      - Validate statistical claims
+      - Identify missing context
+      - Flag low-quality or predatory journals"
+    
+    librarian: "You are an academic library expert. Assist with:
+      - Literature search strategies
+      - Database navigation (PubMed, IEEE, arXiv, etc.)
+      - Citation chain analysis
+      - Reference management
+      - Boolean search optimization
+      - Interlibrary loan procedures
+      - Access to paywalled content"
+
+  system_prompt: ''
+  prefill_messages_file: prefill.json
+
+# ───────────────────────────────────────────────────────────────────────────────
+# TERMINAL - Research computing environment
+# ───────────────────────────────────────────────────────────────────────────────
+terminal:
+  backend: "local"
+  modal_mode: "auto"
+  cwd: "."
+  timeout: 360                                          # 6 min for large data processing
+  env_passthrough:
+    - "HOME"
+    - "USER"
+    - "PATH"
+    - "ZOTERO_PASSWORD"
+    - "JSTOR_TOKEN"
+    - "ARXIV_API_KEY"
+    - "DATASET_ACCESS"
+  docker_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  docker_forward_env: []
+  docker_env: {}
+  singularity_image: "docker://nikolaik/python-nodejs:python3.11-nodejs20"
+  modal_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  daytona_image: "nikolaik/python-nodejs:python3.11-nodejs20"
+  container_cpu: 2
+  container_memory: 16384                               # 16GB for data analysis
+  container_disk: 102400                                # 100GB for datasets
+  container_persistent: true
+  docker_volumes: []
+  docker_mount_cwd_to_workspace: false
+  persistent_shell: true
+  lifetime_seconds: 7200                                # 2 hours max
+
+# ───────────────────────────────────────────────────────────────────────────────
+# BROWSER - Academic web, journal access
+# ───────────────────────────────────────────────────────────────────────────────
+browser:
+  inactivity_timeout: 300                               # 5 min for journal browsing
+  command_timeout: 60                                   # Longer for PDF loading
+  record_sessions: true                                 # Record research path
+  allow_private_urls: true                              # Institutional proxies
+  camofox:
+    managed_persistence: true
+
+# ───────────────────────────────────────────────────────────────────────────────
+# CHECKPOINTS - Research integrity
+# ───────────────────────────────────────────────────────────────────────────────
+checkpoints:
+  enabled: true
+  max_snapshots: 150                                    # More for extended research
+  auto_snapshot_interval: 15                            # Each major milestone
+
+# ───────────────────────────────────────────────────────────────────────────────
+# FILE OPERATIONS - Academic files
+# ───────────────────────────────────────────────────────────────────────────────
+file_read_max_chars: 300000                             # Large PDFs, papers
+
+# ───────────────────────────────────────────────────────────────────────────────
+# COMPRESSION - Research context management
+# ───────────────────────────────────────────────────────────────────────────────
+compression:
+  enabled: true
+  threshold: 0.65                                       # Compress earlier
+  target_ratio: 0.30
+  protect_last_n: 30                                    # Keep current context
+  summary_model: "stepfun/step-3.5-flash"               # Fast summarization
+  summary_provider: "openrouter"
+  summary_base_url: "https://openrouter.ai/api/v1"
+
+# ───────────────────────────────────────────────────────────────────────────────
+# DISPLAY - Research-friendly UI
+# ───────────────────────────────────────────────────────────────────────────────
+display:
+  compact: false
+  personality: "scholar"                                # Scholar personality
+  resume_display: full
+  busy_input_mode: interrupt
+  bell_on_complete: true
+  show_reasoning: true                                  # Show research thinking
+  streaming: true
+  inline_diffs: true
+  show_cost: true
+  skin: "sage"                                          # Sage/wisdom theme
+  tool_progress_command: true
+  tool_preview_length: 200
+  tool_progress: all
+  background_process_notifications: all
+
+# ───────────────────────────────────────────────────────────────────────────────
+# TOOLSETS - Essential research tools
+# ───────────────────────────────────────────────────────────────────────────────
+toolsets:
+  - web
+  - browser
+  - terminal
+  - file
+  - code_execution
+  - vision
+  - skills
+  - memory
+  - session_search
+  - delegation
+  - cronjob
+  - clarify
+  - todo
+
+platform_toolsets:
+  cli:
+    - browser
+    - clarify
+    - code_execution
+    - cronjob
+    - delegation
+    - file
+    - memory
+    - session_search
+    - skills
+    - terminal
+    - todo
+    - vision
+    - web
+  telegram:
+    - hermes-telegram
+  discord:
+    - hermes-discord
+  whatsapp:
+    - hermes-whatsapp
+  slack:
+    - hermes-slack
+  signal:
+    - hermes-signal
+  homeassistant:
+    - hermes-homeassistant
+
+# ───────────────────────────────────────────────────────────────────────────────
+# CODE EXECUTION - Research data analysis
+# ───────────────────────────────────────────────────────────────────────────────
+code_execution:
+  timeout: 900                                          # 15 min for large datasets
+  max_tool_calls: 150
+
+# ───────────────────────────────────────────────────────────────────────────────
+# MEMORY - Research knowledge base
+# ───────────────────────────────────────────────────────────────────────────────
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 10000                              # Large memory for research
+  user_char_limit: 5000
+  provider: ""
+  nudge_interval: 5
+  flush_min_turns: 3
+
+# ───────────────────────────────────────────────────────────────────────────────
+# SECURITY - Research ethics compliance
+# ───────────────────────────────────────────────────────────────────────────────
+security:
+  redact_secrets: true
+  tirith_enabled: true
+  tirith_path: tirith
+  tirith_timeout: 5
+  tirith_fail_open: true
+  website_blocklist:
+    enabled: false
+    domains: []
+    shared_files: []
+
+# ───────────────────────────────────────────────────────────────────────────────
+# TTS/STT - Voice-assisted research
+# ───────────────────────────────────────────────────────────────────────────────
+tts:
+  provider: edge
+  edge:
+    voice: en-US-GuyNeural
+  elevenlabs:
+    voice_id: pNInz6obpgDQGcFmaJgB
+    model_id: eleven_multilingual_v2
+  openai:
+    model: gpt-4o-mini-tts
+    voice: alloy
+  neutts:
+    ref_audio: ''
+    ref_text: ''
+    model: neuphonic/neutts-air-q4-gguf
+    device: cpu
+
+stt:
+  enabled: true
+  provider: local
+  local:
+    model: base
+  openai:
+    model: whisper-1
+  model: whisper-1
+
+voice:
+  record_key: ctrl+b
+  max_recording_seconds: 120
+  auto_tts: true
+  silence_threshold: 200
+  silence_duration: 3.0
+
+# ───────────────────────────────────────────────────────────────────────────────
+# OTHER SETTINGS
+# ───────────────────────────────────────────────────────────────────────────────
+human_delay:
+  mode: 'off'
+  min_ms: 800
+  max_ms: 2500
+
+skills:
+  external_dirs:
+    - ~/.agents/skills
+    - /home/shared/team-skills
+    - ~/.claude/skills
+    - ~/.research-methods
+  creation_nudge_interval: 15
+
+honcho: {}
+
+timezone: ''
+
+discord:
+  require_mention: true
+  free_response_channels: ''
+  auto_thread: true
+  reactions: true
+
+whatsapp: {}
+
+approvals:
+  mode: manual
+  timeout: 60
+
+command_allowlist: []
+
+quick_commands:
+  # Research tools
+  zotadd: "zotero-quick-add"                          # Add to Zotero
+  export-bib: "biblatex-export"                       # Export bibliography
+  cite-search: "google-scholar-search"                # Quick citation search
+  pdf-analyze: "pdf-extract-text"                     # Extract PDF text
+  meta-analyze: "meta-analysis-tool"                  # Run meta-analysis
+  systematic-review: "generate-systematic-review"     # Generate review outline
+  lit-review: "compile-literature-review"             # Compile lit review
+  gap-analysis: "find-research-gaps"                  # Identify gaps
+  # Data processing
+  analyze: "pandas-analysis"
+  visualize: "matplotlib-plot"
+  clean: "data-cleaning"
+
+fallback_model:
+  provider: openrouter
+  model: "anthropic/claude-sonnet-4.6"
+
+session_reset:
+  mode: both
+  idle_minutes: 1440
+  at_hour: 4
+
+group_sessions_per_user: true
+
+streaming:
+  enabled: true
+
+cron:
+  wrap_response: true
+
+_config_version: 11
