@@ -7,13 +7,13 @@ model:
   reasoning_effort: high
 fallback_providers:
 - provider: openrouter
-  model: xiaomi/mimo-v2-pro
+  model: deepseek/deepseek-v3.2
 - provider: openrouter
-  model: anthropic/claude-opus-4.6
+  model: google/gemma-4-26b-a4b-it
 credential_pool_strategies:
   openrouter: fill_first
 delegation:
-  model: anthropic/claude-opus-4.6
+  model: xiaomi/mimo-v2-pro
   provider: openrouter
   base_url: https://openrouter.ai/api/v1
   api_key: ''
@@ -141,7 +141,7 @@ compression:
   summary_base_url: https://openrouter.ai/api/v1
 display:
   compact: false
-  personality: developer
+  personality: relentless
   resume_display: full
   busy_input_mode: interrupt
   bell_on_complete: true
@@ -281,7 +281,7 @@ quick_commands:
   build: npm run build
 fallback_model:
   provider: openrouter
-  model: qwen/qwen3.6-plus
+  model: nvidia/nemotron-3-super-120b-a12b:free
 session_reset:
   mode: both
   idle_minutes: 1440

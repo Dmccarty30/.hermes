@@ -1,5 +1,5 @@
 model:
-  default: anthropic/claude-opus-4.6
+  default: x-ai/grok-4.20-multi-agent
   provider: openrouter
   base_url: https://openrouter.ai/api/v1
   api_mode: chat_completions
@@ -9,11 +9,11 @@ fallback_providers:
 - provider: openrouter
   model: xiaomi/mimo-v2-pro
 - provider: openrouter
-  model: qwen/qwen3.6-plus
+  model: deepseek/deepseek-v3.2
 credential_pool_strategies:
   openrouter: fill_first
 delegation:
-  model: xiaomi/mimo-v2-pro
+  model: qwen/qwen3.6-plus:free
   provider: openrouter
   base_url: https://openrouter.ai/api/v1
   api_key: ''
@@ -25,7 +25,7 @@ smart_model_routing:
   max_simple_words: 28
   cheap_model:
     provider: openrouter
-    model: deepseek/deepseek-v3.2
+    model: stepfun/step-3.5-flash:free
     temperature: 0.0
 auxiliary:
   vision:
@@ -36,7 +36,7 @@ auxiliary:
     download_timeout: 30
   web_extract:
     provider: openrouter
-    model: qwen/qwen3.6-plus
+    model: qwen/qwen3.6-plus:free
     base_url: https://openrouter.ai/api/v1
     timeout: 60
   compression:
