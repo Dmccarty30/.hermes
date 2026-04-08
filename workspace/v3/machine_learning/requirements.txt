@@ -1,4 +1,0 @@
-spacy
-scikit-learn
-joblib
-python-dotenv
