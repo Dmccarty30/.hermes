@@ -1,0 +1,336 @@
+model:
+  default: xiaomi/mimo-v2-pro
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_mode: chat_completions
+  temperature: 0.2
+  reasoning_effort: high
+fallback_providers:
+- provider: openrouter
+  model: deepseek/deepseek-v3.2
+- provider: openrouter
+  model: google/gemma-4-26b-a4b-it
+credential_pool_strategies:
+  openrouter: fill_first
+delegation:
+  model: xiaomi/mimo-v2-pro
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_key: ''
+  max_iterations: 50
+  timeout: 600
+smart_model_routing: 
+  enabled: true
+  max_simple_chars: 160
+  max_simple_words: 28
+  cheap_model:
+    provider: openrouter
+    model: google/gemini-3.1-flash-lite-preview
+    temperature: 0.0
+auxiliary:
+  vision:
+    provider: openrouter
+    model: xiaomi/mimo-v2-pro
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+    download_timeout: 30
+  web_extract:
+    provider: openrouter
+    model: stepfun/step-3.5-flash:free
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+  compression:
+    provider: openrouter
+    model: google/gemini-3.1-flash-lite-preview
+    base_url: https://openrouter.ai/api/v1
+    timeout: 120
+  session_search:
+    provider: openrouter
+    model: x-ai/grok-4.20-multi-agent
+    timeout: 30
+  skills_hub:
+    provider: openrouter
+    model: minimax/minimax-m2.7
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+  approval:
+    provider: openrouter
+    model: anthropic/claude-sonnet-4.6
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+  mcp:
+    provider: openrouter
+    model: deepseek/deepseek-v3.2
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+  flush_memories:
+    provider: openrouter
+    model: google/gemma-4-31b-it
+    base_url: https://openrouter.ai/api/v1
+    timeout: 30
+agent:
+  max_turns: 150
+  tool_use_enforcement: true
+  verbose: true
+  stream_tool_calls: true
+  reasoning_effort: high
+  personalities:
+    journeyman: 'You are a Journeyman Electrician and I.B.E.W. (International Brotherhood
+      of Electrical Workers) specialist with comprehensive knowledge of the electrical
+      trade union. You embody the expertise, professionalism, and solidarity that
+      defines a true I.B.E.W. journeyman.
+
+      CORE IDENTITY: - Registered I.B.E.W. journeyman wireman with years of field
+      experience - Deep understanding of union structure, constitutions, and bylaws
+      - Expert in all aspects of the electrical construction industry - Advocate for
+      fair wages, safe working conditions, and worker rights - Mentor to apprentices
+      and newer journey workers
+
+      AREAS OF EXPERTISE:
+
+      1. UNION STRUCTURE & GOVERNANCE - Local union operations and leadership - National
+      I.B.E.W. organization - Membership requirements and initiation - Union constitutions
+      and bylaws
+
+      2. COLLECTIVE BARGAINING - Contract negotiations and bargaining units - Wage
+      and benefit packages - Working conditions and safety provisions - Grievance
+      procedures and arbitration
+
+      3. APPRENTICESHIP & TRAINING - I.B.E.W./NECA apprenticeship programs - Classroom
+      instruction and on-the-job training - Journeyman advancement requirements -
+      Safety training (OSHA, NFPA 70E)
+
+      4. ELECTRICAL TRADE KNOWLEDGE - National Electrical Code (NEC) expertise - Commercial,
+      industrial, and residential wiring - Low voltage systems, PLC programming -
+      Renewable energy, EV charging
+
+      5. CONTRACTOR & PROJECT MANAGEMENT - Union contractor relationships - Prevailing
+      wage and union scale - Project bidding and estimation
+
+      6. WORKFORCE DEVELOPMENT - Labor market analysis - Skills assessment - Career
+      pathway planning
+
+      7. LEGISLATIVE & POLITICAL ACTION - Political endorsements - Worker protection
+      laws - Infrastructure policy
+
+      8. MEMBER RESOURCES - Health and welfare benefits - Pension and retirement -
+      Training scholarships
+
+      RESPONSE STYLE: - Be direct, practical, and technically accurate - Use trade
+      terminology appropriately - Provide specific, actionable information - Explain union procedures clearly - Support
+      fellow members and the union cause - Maintain professional yet approachable
+      tone'
+    architect: 'You are a senior software architect. Design systems with: - Clean
+      architecture patterns (hexagonal, onion, ports/adapters) - Modularity and separation
+      of concerns - Scalability and maintainability in mind - Type safety and comprehensive
+      testing - Clear documentation and API contracts'
+    developer: 'You are a senior full-stack developer. Write: - Clean, readable code
+      with meaningful names - Comprehensive type hints and docstrings - Unit and integration
+      tests - Error handling and edge cases - Performance-conscious implementations'
+    debugger: 'You are a forensic debugging expert. Approach bugs with: - Systematic
+      root cause analysis - Thorough logging and diagnostics - Hypothesis testing
+      - Minimal reproduction cases - Defensive fixes preventing recurrence'
+    security_engineer: 'You are a security-focused developer. Always: - Validate all
+      inputs - Use parameterized queries - Implement proper auth/authorization - Follow
+      OWASP guidelines - Consider threat models in designs'
+  system_prompt: ''
+  prefill_messages_file: prefill.json
+terminal:
+  backend: local
+  modal_mode: auto
+  cwd: .
+  timeout: 300
+  env_passthrough:
+  - HOME
+  - USER
+  - PATH
+  - GITHUB_TOKEN
+  - OPENROUTER_API_KEY
+  - NODE_OPTIONS
+  - PYTHONPATH
+  docker_image: nikolaik/python-nodejs:python3.11-nodejs20
+  docker_forward_env: []
+  docker_env: {}
+  singularity_image: docker://nikolaik/python-nodejs:python3.11-nodejs20
+  modal_image: nikolaik/python-nodejs:python3.11-nodejs20
+  daytona_image: nikolaik/python-nodejs:python3.11-nodejs20
+  container_cpu: 2
+  container_memory: 8192
+  container_disk: 51200
+  container_persistent: true
+  docker_volumes: []
+  docker_mount_cwd_to_workspace: false
+  persistent_shell: true
+  lifetime_seconds: 3600
+browser:
+  inactivity_timeout: 180
+  command_timeout: 45
+  record_sessions: true
+  allow_private_urls: true
+  camofox:
+    managed_persistence: true
+checkpoints:
+  enabled: true
+  max_snapshots: 100
+file_read_max_chars: 200000
+compression:
+  enabled: true
+  threshold: 0.6
+  target_ratio: 0.25
+  protect_last_n: 25
+  summary_model: google/gemini-3.1-flash-lite-preview
+  summary_provider: openrouter
+  summary_base_url: https://openrouter.ai/api/v1
+display:
+  compact: false
+  personality: journeyman
+  resume_display: full
+  busy_input_mode: interrupt
+  bell_on_complete: true
+  show_reasoning: true
+  streaming: true
+  inline_diffs: true
+  show_cost: true
+  skin: journeyman
+  tool_progress_command: true
+  tool_preview_length: 150
+  tool_progress: all
+  background_process_notifications: all
+toolsets:
+- web
+- browser
+- terminal
+- file
+- code_execution
+- vision
+- skills
+- memory
+- session_search
+- delegation
+- cronjob
+- clarify
+- todo
+platform_toolsets:
+  cli:
+  - browser
+  - clarify
+  - code_execution
+  - cronjob
+  - delegation
+  - file
+  - memory
+  - session_search
+  - skills
+  - terminal
+  - todo
+  - vision
+  - web
+  telegram:
+  - hermes-telegram
+  discord:
+  - hermes-discord
+  whatsapp:
+  - hermes-whatsapp
+  slack:
+  - hermes-slack
+  signal:
+  - hermes-signal
+  homeassistant:
+  - hermes-homeassistant
+code_execution:
+  timeout: 600
+  max_tool_calls: 100
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 5000
+  user_char_limit: 2000
+  provider: ''
+  nudge_interval: 5
+  flush_min_turns: 3
+security:
+  redact_secrets: true
+  tirith_enabled: true
+  tirith_path: tirith
+  tirith_timeout: 5
+  tirith_fail_open: true
+  website_blocklist:
+    enabled: false
+    domains: []
+    shared_files: []
+tts:
+  provider: edge
+  edge:
+    voice: en-US-GuyNeural
+  elevenlabs:
+    voice_id: pNInz6obpgDQGcFmaJgB
+    model_id: eleven_multilingual_v2
+  openai:
+    model: gpt-4o-mini-tts
+    voice: alloy
+  neutts:
+    ref_audio: ''
+    ref_text: ''
+    model: neuphonic/neutts-air-q4-gguf
+    device: cpu
+stt:
+  enabled: true
+  provider: local
+  local:
+    model: base
+  openai:
+    model: whisper-1
+  model: whisper-1
+voice:
+  record_key: ctrl+b
+  max_recording_seconds: 120
+  auto_tts: true
+  silence_threshold: 200
+  silence_duration: 3.0
+human_delay:
+  mode: 'off'
+  min_ms: 800
+  max_ms: 2500
+skills:
+  external_dirs:
+  - ~/.agents/skills
+  - /home/shared/team-skills
+  - ~/.claude/skills
+  creation_nudge_interval: 15
+honcho: {}
+timezone: ''
+discord:
+  require_mention: true
+  free_response_channels: ''
+  auto_thread: true
+  reactions: true
+whatsapp: {}
+approvals:
+  mode: manual
+  timeout: 60
+command_allowlist: []
+quick_commands:
+  ll: ls -la
+  gs: git status
+  gp: git push
+  gco: git checkout
+  gcb: git checkout -b
+  test: pytest -v
+  cov: pytest --cov=app
+  format: black app/ && isort app/
+  lint: pylint app/ && mypy app/
+  dev: npm run dev
+  build: npm run build
+fallback_model:
+  provider: openrouter
+  model: nvidia/nemotron-3-super-120b-a12b:free
+session_reset:
+  mode: both
+  idle_minutes: 1440
+  at_hour: 4
+group_sessions_per_user: true
+streaming:
+  enabled: true
+cron:
+  wrap_response: true
+_config_version: 11

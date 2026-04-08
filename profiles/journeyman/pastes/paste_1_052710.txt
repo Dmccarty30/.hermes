@@ -1,0 +1,6 @@
+this is what im using
+
+ model: z-ai/glm-5v-turbo
+    provider: openrouter
+    base_url: https://openrouter.ai/api/v1
+    api_key: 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

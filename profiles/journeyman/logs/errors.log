@@ -1,0 +1,282 @@
+2026-04-05 21:08:26,926 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:08:26,928 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'
+2026-04-05 21:25:28,240 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer'
+2026-04-05 21:25:28,242 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher'
+2026-04-05 21:27:07,695 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:27:07,697 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'
+2026-04-05 21:27:51,585 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/engineer/skins'
+2026-04-05 21:27:51,587 ERROR tools.checkpoint_manager: Git executable not found: git init
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/tools/checkpoint_manager.py", line 107, in _run_git
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sweetpc/.hermes/~/.hermes/profiles/researcher/skins'
+2026-04-06 13:45:25,302 ERROR asyncio: unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<Application.run_async() done, defined at /home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py:620> exception=OSError(5, 'Input/output error')>
+Traceback (most recent call last):
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 714, in read_from_input_in_context
+    context.copy().run(read_from_input)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 690, in read_from_input
+    keys = self.input.read_keys()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/input/vt100.py", line 94, in read_keys
+    data = self.stdin_reader.read()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/input/posix_utils.py", line 87, in read
+    data = os.read(self.stdin_fd, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 7978, in _signal_handler
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 746, in _run_async
+    result = await f
+             ^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 751, in _run_async
+    self._redraw(render_as_done=True)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 543, in _redraw
+    self.context.copy().run(run_in_context)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 524, in run_in_context
+    self.renderer.render(self, self.layout, is_done=render_as_done)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/renderer.py", line 639, in render
+    height = layout.container.preferred_height(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/layout/containers.py", line 318, in preferred_height
+    dimensions = [
+                 ^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/layout/containers.py", line 319, in <listcomp>
+    c.preferred_height(width, max_available_height) for c in self._all_children
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/layout/containers.py", line 1607, in preferred_height
+    dimension=to_dimension(self.height),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/layout/dimension.py", line 193, in to_dimension
+    return to_dimension(value())
+                        ^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 7247, in _input_height
+    prompt_width = max(2, len(self._get_tui_prompt_text()))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 6569, in _get_tui_prompt_text
+    return "".join(text for _, text in self._get_tui_prompt_fragments())
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 6543, in _get_tui_prompt_fragments
+    symbol, state_suffix = self._get_tui_prompt_symbols()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 6511, in _get_tui_prompt_symbols
+    profile = get_active_profile_name()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/hermes_cli/profiles.py", line 712, in get_active_profile_name
+    default_resolved = _get_default_hermes_home().resolve()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/hermes_cli/profiles.py", line 127, in _get_default_hermes_home
+    return Path.home() / ".hermes"
+           ^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 914, in home
+    return cls("~").expanduser()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1386, in expanduser
+    return self._from_parts([homedir] + self._parts[1:])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 509, in _from_parts
+    drv, root, parts = self._parse_args(args)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 502, in _parse_args
+    return cls._flavour.parse_parts(parts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 91, in parse_parts
+    parsed.reverse()
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 7978, in _signal_handler
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 886, in run_async
+    return await _run_async(f)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 756, in _run_async
+    self.renderer.reset()
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/renderer.py", line 429, in reset
+    self.output.flush()
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/vt100.py", line 706, in flush
+    flush_stdout(self.stdout, data)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/flush_stdout.py", line 37, in flush_stdout
+    stdout.flush()
+OSError: [Errno 5] Input/output error
+2026-04-07 10:55:20,519 ERROR asyncio: unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<Application.run_async() done, defined at /home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py:620> exception=OSError(5, 'Input/output error')>
+Traceback (most recent call last):
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 1898, in _run_once
+    event_list = self._selector.select(timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.local/share/uv/python/cpython-3.11.9-linux-x86_64-gnu/lib/python3.11/selectors.py", line 468, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/cli.py", line 7978, in _signal_handler
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 746, in _run_async
+    result = await f
+             ^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 751, in _run_async
+    self._redraw(render_as_done=True)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 543, in _redraw
+    self.context.copy().run(run_in_context)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 524, in run_in_context
+    self.renderer.render(self, self.layout, is_done=render_as_done)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/renderer.py", line 726, in render
+    output.flush()
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/vt100.py", line 706, in flush
+    flush_stdout(self.stdout, data)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/flush_stdout.py", line 37, in flush_stdout
+    stdout.flush()
+OSError: [Errno 5] Input/output error
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 886, in run_async
+    return await _run_async(f)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/application/application.py", line 756, in _run_async
+    self.renderer.reset()
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/renderer.py", line 429, in reset
+    self.output.flush()
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/vt100.py", line 706, in flush
+    flush_stdout(self.stdout, data)
+  File "/home/sweetpc/.hermes/hermes-agent/venv/lib/python3.11/site-packages/prompt_toolkit/output/flush_stdout.py", line 37, in flush_stdout
+    stdout.flush()
+OSError: [Errno 5] Input/output error

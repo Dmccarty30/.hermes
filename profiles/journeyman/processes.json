@@ -1,0 +1,15 @@
+[
+  {
+    "session_id": "proc_1c27173b0833",
+    "command": "cd /mnt/c/Users/david/Desktop/ottomator-agents/ag-ui-rag-agent/agent && python3 agent.py",
+    "pid": 131636,
+    "cwd": "/mnt/c/Users/david/Desktop/ottomator-agents/ag-ui-rag-agent",
+    "started_at": 1775296358.5978556,
+    "task_id": "20260404_042637_1a3411",
+    "session_key": "",
+    "watcher_platform": "",
+    "watcher_chat_id": "",
+    "watcher_thread_id": "",
+    "watcher_interval": 0
+  }
+]

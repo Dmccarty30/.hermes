@@ -1,0 +1,159 @@
+# ============================================================================
+# Hermes Skin — Journeyman Agent
+# ============================================================================
+# Profile: I.B.E.W. Journeyman Specialist
+# Theme:   The IBEW seal — navy outer ring, crimson middle, gold center
+#          Founded November 28, 1891. Brotherhood, craft, excellence.
+#
+# COLOR LOGIC — mirrors the IBEW seal exactly:
+#   BLUE   = outer ring of the seal (border, frames, depth)
+#   RED    = middle ring of the seal (accent, active, energy)
+#   GOLD   = center of the seal (craft, brotherhood, the prize)
+#
+# Drop in ~/.hermes/skins/journeyman.yaml
+# Activate: /skin journeyman   OR   display.skin: journeyman in config.yaml
+# ============================================================================
+
+name: journeyman
+description: "Journeyman Agent — I.B.E.W. blue, crimson, and gold. Brotherhood, craft, excellence."
+
+# ── Colors ──────────────────────────────────────────────────────────────────
+# Three-color palette pulled directly from the IBEW insignia.
+# Blue is primary (the union banner), red is the accent ring,
+# gold is the discovery center — the craft itself.
+# Fully distinct from all other skins.
+# ─────────────────────────────────────────────────────────────────────────────
+colors:
+  banner_border: "#003DA5"          # Union blue — the IBEW primary color
+  banner_title: "#FFD700"           # Gold — craft, brotherhood, earned knowledge
+  banner_accent: "#C41E3A"          # Crimson red — the IBEW accent ring
+  banner_dim: "#001A5C"             # Deep navy — abyssal dark
+  banner_text: "#E8F0FF"            # Light ice blue — body text
+
+  ui_accent: "#C41E3A"              # Crimson — active elements, emphasis
+  ui_label: "#FFD700"               # Gold — labels
+  ui_ok: "#4caf50"                  # Green — safe, verified, code-compliant
+  ui_error: "#ef5350"               # Red — violations, failures
+  ui_warn: "#ffa726"                # Amber — caution, unverified
+
+  prompt: "#FFD700"                 # Gold — the journeyman's prompt
+  input_rule: "#003DA5"             # Union blue — input area rule
+
+  response_border: "#C41E3A"        # Crimson — response box border
+
+  session_label: "#FFD700"          # Gold — session label
+  session_border: "#002277"         # Dark navy — session border depth
+
+# ── Spinner ─────────────────────────────────────────────────────────────────
+# IBEW / electrical trade vocabulary throughout.
+# ⚡ is the identity symbol — the lightning bolt, the IBEW seal's core image.
+# ⌁ is the alternating current symbol — the signature of the electrical trade.
+# ✊ is the solidarity fist — brotherhood and collective action.
+# Verbs: what a journeyman actually does on the job and at the hall.
+# Wings: ⚡ pairs — 10 bolts in the IBEW seal = 10 original founders (1891).
+# ─────────────────────────────────────────────────────────────────────────────
+spinner:
+  waiting_faces:
+    - "(⚡)"
+    - "(⌁)"
+    - "(⊕)"
+    - "(✊)"
+    - "(◈)"
+  thinking_faces:
+    - "(⚡)"
+    - "(⌁)"
+    - "(✊)"
+    - "(⊕)"
+    - "(◉)"
+  thinking_verbs:
+    - "signing the book"
+    - "checking the board"
+    - "reading the NEC"
+    - "pulling the permit"
+    - "running conduit"
+    - "dispatching members"
+    - "calculating load"
+    - "reading blueprints"
+    - "checking bylaws"
+    - "calling the hall"
+    - "filing the grievance"
+    - "reading the CBA"
+  wings:
+    - - "⟪⚡"
+      - "⚡⟫"
+    - - "⟪⌁"
+      - "⌁⟫"
+    - - "⟪✊"
+      - "✊⟫"
+    - - "⟪⊕"
+      - "⊕⟫"
+
+# ── Branding ────────────────────────────────────────────────────────────────
+# Fully branded as "Journeyman Agent" — no Hermes references.
+# ⚡ is the signature symbol throughout, consistent with the IBEW lightning bolt.
+# Welcome echoes the SPARQ values: Safety, Professionalism, Accountability,
+#   Relationships, Quality.
+# ─────────────────────────────────────────────────────────────────────────────
+branding:
+  agent_name: "Journeyman Agent"
+  welcome: "Welcome to Journeyman Agent! Brotherhood, craft, excellence."
+  goodbye: "Stay safe on the job. ⚡"
+  response_label: " ⚡ Journeyman "
+  prompt_symbol: "⚡ ❯ "
+  help_header: "(⚡) I.B.E.W. Commands"
+
+# Tool output prefix — ╠ reads like a panel lineup / conduit run
+tool_prefix: "╠"
+
+# Tool emoji overrides — trade and union themed
+tool_emojis:
+  terminal: "⚡"
+  web_search: "⌁"
+  read_file: "📋"
+  write_file: "📝"
+  edit_file: "🔧"
+  execute_code: "⊕"
+
+# ── Banner Logo ──────────────────────────────────────────────────────────────
+# "JOURNEYMAN AGENT" in block font.
+# Gradient uses ALL THREE IBEW colors — unmistakably union:
+#   Row 1-2: Ice blue → bright blue  (the outer ring — union solidarity)
+#   Row 3:   Crimson red             (the middle ring — collective action)
+#   Row 4:   IBEW gold               (the center — craft and brotherhood)
+#   Row 5-6: Deep union blue         (the foundation — organized labor)
+# This is the only skin that uses a tricolor gradient, matching the seal.
+# ─────────────────────────────────────────────────────────────────────────────
+banner_logo: |
+  [bold #B8D4FF]     ██╗ ██████╗ ██╗   ██╗██████╗ ███╗   ██╗███████╗██╗   ██╗███╗   ███╗ █████╗ ███╗   ██╗       █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #4D94FF]     ██║██╔═══██╗██║   ██║██╔══██╗████╗  ██║██╔════╝╚██╗ ██╔╝████╗ ████║██╔══██╗████╗  ██║      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [#C41E3A]     ██║██║   ██║██║   ██║██████╔╝██╔██╗ ██║█████╗   ╚████╔╝ ██╔████╔██║███████║██╔██╗ ██║█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║   [/]
+  [#FFD700]██   ██║██║   ██║██║   ██║██╔══██╗██║╚██╗██║██╔══╝    ╚██╔╝  ██║╚██╔╝██║██╔══██║██║╚██╗██║╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║   [/]
+  [#003DA5]╚█████╔╝╚██████╔╝╚██████╔╝██║  ██║██║ ╚████║███████╗   ██║   ██║ ╚═╝ ██║██║  ██║██║ ╚████║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║   [/]
+  [#001A5C] ╚════╝  ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝   ╚═╝   ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝   [/]
+
+# ── Banner Hero ──────────────────────────────────────────────────────────────
+# The IBEW lightning fist — a clenched fist surrounded by radiating ⚡ bolts,
+# mirroring the official IBEW seal: 10 founders, 10 lightning bolts.
+#
+# COLOR STRUCTURE matches the seal exactly (outside → inside):
+#   ⚡ bolt ring rows 1-2, 8-9 : deep navy     (outer ring — union blue)
+#   ⚡ bolt ring rows 3-4, 6-7 : union blue    (transitioning inward)
+#   Row 4, 6                  : crimson red   (middle ring — collective action)
+#   Row 5 (widest/center)     : IBEW gold     (center — the craft itself)
+#
+# Gold lightning rod line below = the power line, the trade itself.
+# Tagline: "organized 1891." — honoring the ten founders.
+# ─────────────────────────────────────────────────────────────────────────────
+banner_hero: |
+  [#001A5C]⠀⠀⠀⠀⠀⚡⠀⠀⠀⠀⠀⠀⠀⚡⠀⠀⠀⠀⠀[/]
+  [#003DA5]⠀⠀⠀⚡⠀⠀⠀⣀⣤⣤⣄⠀⠀⠀⚡⠀⠀⠀[/]
+  [#1A6DD6]⠀⠀⚡⠀⠀⢀⣿⣿⣿⣿⣿⣿⡀⠀⠀⚡⠀⠀[/]
+  [#C41E3A]⠀⚡⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⚡⠀[/]
+  [#FFD700]⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀[/]
+  [#C41E3A]⠀⚡⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⠟⠀⠀⠀⚡⠀[/]
+  [#1A6DD6]⠀⠀⚡⠀⠀⠀⠙⢿⣿⣿⡿⠋⠀⠀⠀⚡⠀⠀[/]
+  [#003DA5]⠀⠀⠀⚡⠀⠀⠀⠀⠻⠏⠀⠀⠀⚡⠀⠀⠀[/]
+  [#001A5C]⠀⠀⠀⠀⠀⚡⠀⠀⠀⠀⠀⚡⠀⠀⠀⠀⠀[/]
+  [#FFD700]⠀⠀⠀⠀⚡⠀─ ─ ─ ─ ─⠀⚡⠀⠀⠀⠀[/]
+  [#001A5C]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [dim #001A5C]⠀⠀⠀⠀⠀⠀organized 1891.⠀⠀⠀⠀⠀⠀[/]

@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	worktree = /home/sweetpc/.hermes/hermes-agent
+[user]
+	email = hermes@local
+	name = Hermes Checkpoint

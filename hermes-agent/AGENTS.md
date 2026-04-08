@@ -10,7 +10,7 @@ source venv/bin/activate  # ALWAYS activate before running Python
 
 ## Project Structure
 
-```
+```bash
 hermes-agent/
 ├── run_agent.py          # AIAgent class — core conversation loop
 ├── model_tools.py        # Tool orchestration, _discover_tools(), handle_function_call()
@@ -67,7 +67,7 @@ hermes-agent/
 
 ## File Dependency Chain
 
-```
+```bash
 tools/registry.py  (no deps — imported by all tool files)
        ↑
 tools/*.py  (each calls registry.register() at import time)
@@ -155,21 +155,21 @@ CommandDef("mycommand", "Description of what it does", "Session",
            aliases=("mc",), args_hint="[arg]"),
 ```
 
-2. Add handler in `HermesCLI.process_command()` in `cli.py`:
+1. Add handler in `HermesCLI.process_command()` in `cli.py`:
 
 ```python
 elif canonical == "mycommand":
     self._handle_mycommand(cmd_original)
 ```
 
-3. If the command is available in the gateway, add a handler in `gateway/run.py`:
+1. If the command is available in the gateway, add a handler in `gateway/run.py`:
 
 ```python
 if canonical == "mycommand":
     return await self._handle_mycommand(event)
 ```
 
-4. For persistent settings, use `save_config_value()` in `cli.py`
+1. For persistent settings, use `save_config_value()` in `cli.py`
 
 **CommandDef fields:**
 

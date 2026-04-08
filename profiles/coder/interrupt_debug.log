@@ -1,2 +1,6 @@
 10:51:44 ENTER: queued interrupt msg='h', agent_running=True
 10:51:44 interrupt fired: msg='h', children=0, parent._interrupt=True
+07:22:11 interrupt fired: msg='hermes', children=0, parent._interrupt=True
+07:22:11 ENTER: queued interrupt msg='hermes', agent_running=True
+07:22:40 ENTER: queued interrupt msg="sorry, i didn't mean to send that. continue with what you we", agent_running=True
+07:22:40 interrupt fired: msg="sorry, i didn't mean to send that. continue with what you we", children=0, parent._interrupt=True
